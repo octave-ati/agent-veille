@@ -1,0 +1,865 @@
+{
+ "date": "2026-12-11",
+ "mode": "backfill",
+ "generated_at": "2026-12-22T19:52:37.229814+00:00",
+ "votes_observed_at": "2026-12-22T19:52:37.229814+00:00",
+ "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
+ "items": [
+  {
+   "id": "url:https://openai.com/index/introducing-gpt-6-3-astra",
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T18:57:48+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 1782,
+   "comments": 1010,
+   "discussion_url": "https://news.ycombinator.com/item?id=50857431",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "published": "2026-12-11T02:39:54+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 991,
+   "comments": 511,
+   "discussion_url": "https://news.ycombinator.com/item?id=50847856",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://twitter.com/echinaceous/status/2130878499208724658",
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "published": "2026-12-11T01:58:35+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 546,
+   "comments": 298,
+   "discussion_url": "https://news.ycombinator.com/item?id=50847550",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://twitter.com/jcenters/status/2131159012800626885",
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "published": "2026-12-11T16:36:22+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 532,
+   "comments": 367,
+   "discussion_url": "https://news.ycombinator.com/item?id=50855390",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "published": "2026-12-11T21:12:51+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 531,
+   "comments": 245,
+   "discussion_url": "https://news.ycombinator.com/item?id=50859326",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://tldr.tech/ai/2026-12-11",
+   "title": "SpaceX Colossus 3 💻, Anthropic R&D accelerates 📈, Gemini Transcribe 1 🎙️",
+   "url": "https://tldr.tech/ai/2026-12-11",
+   "published": "2026-12-11T00:00:00+00:00",
+   "source_id": "tldr_ai",
+   "source": "TLDR AI",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://dagster.io/blog/how-to-test-data-pipelines-in-python",
+   "title": "How to Test Data Pipelines in Python",
+   "url": "https://dagster.io/blog/how-to-test-data-pipelines-in-python",
+   "published": "2026-12-11T00:00:00+00:00",
+   "source_id": "dagster_blog",
+   "source": "Dagster blog",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "A pipeline breaks when its code is wrong or its data is wrong. Test the code with pytest and the data with asset checks, starting from one asset."
+  },
+  {
+   "id": "url:https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11T00:00:00+00:00",
+   "source_id": "openai_news",
+   "source": "OpenAI",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+  },
+  {
+   "id": "url:https://huggingface.co/blog/training-swarms-part-2",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "published": "2026-12-11T00:00:00+00:00",
+   "source_id": "hf_blog",
+   "source": "Hugging Face blog",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://huggingface.co/blog/hf-s3ream",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "published": "2026-12-11T00:00:00+00:00",
+   "source_id": "hf_blog",
+   "source": "Hugging Face blog",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.17810",
+   "title": "LISPA: LLM-Informed Soft Prior for Full-Space Compiler Autotuning",
+   "url": "https://arxiv.org/abs/2612.17810",
+   "published": "2026-12-11T00:44:25+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Modern compilers expose hundreds of optimization flags to tune the runtime performance of compiled programs, making manual identification of high-performing optimization sequences infeasible. As the number of flags grows, existing compiler autotuning methods increasingly struggle due to the exponential growth of the search space. Most existing approaches follow a prune-then-explore paradigm, where impactful-flag knowledge is used as a hard constraint to reduce the search space before optimization. However, such pruning is brittle: inaccurate flag identification can exclude promising regions, a"
+  },
+  {
+   "id": "arxiv:2612.17860",
+   "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+   "url": "https://arxiv.org/abs/2612.17860",
+   "published": "2026-12-11T02:05:55+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline combining small-model planning and selection with deterministic execution control and candidate compression. On MIMIC-IV, the strong harness raises Qwen3-1.7B candidate recall from 0.9105 to 0.9565 and reduces invalid-action terminations from 243 to zero. Direct recovery outperforms retries and duplicate blocking in retrieval. The strong harness also improves final medication-selection F1 over the minimal harnes"
+  },
+  {
+   "id": "arxiv:2612.17878",
+   "title": "HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents",
+   "url": "https://arxiv.org/abs/2612.17878",
+   "published": "2026-12-11T02:32:07+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Self-training improves a language agent by fine-tuning it on its own trajectories. Questions that the agent fails to solve provide no verified trajectories for self-training. Existing methods obtain verified trajectories for these questions through additional guidance derived from the agent's failed trajectories. However, deriving guidance from failed trajectories faces two challenges: where a trajectory fails and how to correct it. We introduce HARVEST, a self-training framework that guides the agent on each failed question by analogy to similar situations in its verified trajectories on othe"
+  },
+  {
+   "id": "arxiv:2612.18102",
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+   "url": "https://arxiv.org/abs/2612.18102",
+   "published": "2026-12-11T07:42:52+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate reposi"
+  },
+  {
+   "id": "arxiv:2612.18116",
+   "title": "Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements",
+   "url": "https://arxiv.org/abs/2612.18116",
+   "published": "2026-12-11T07:55:29+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "When a language model answers a question from official statistics, a wrong figure in the answer can mislead its reader. Proof-Carrying Numbers (PCN) addresses this by verifying each number shown against an authoritative record. However, a sentence can still give the wrong country or the wrong direction while every number in it is verified. In this paper, we propose Proof-Carrying Claims (PCC), which extends the guarantee from the number to the whole claim. In PCC, the model writes a claim frame, i.e., the shape of a sentence whose fact-bearing words are references to records or to declared rel"
+  },
+  {
+   "id": "arxiv:2612.18142",
+   "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?",
+   "url": "https://arxiv.org/abs/2612.18142",
+   "published": "2026-12-11T08:22:32+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Recent work has explored the potential of coding agents for programmatic image generation with an inspectable creation process. However, prior benchmarks for programmatic drawing focus on structured graphics (e.g., icons, diagrams, charts, and 3D scenes) and assess them with format-specific metrics. Consequently, they cannot directly compare coding agents against image generative models (IGMs), leaving open whether coding agents can take over the job of IGMs on open-ended, high-quality image synthesis and where their strengths and limitations lie. In this work, we introduce EaselBench, a 1,000"
+  },
+  {
+   "id": "arxiv:2612.18255",
+   "title": "Beyond Performance: Evaluating LLM Explanations and Errors in CrowdRE Requirement Classification",
+   "url": "https://arxiv.org/abs/2612.18255",
+   "published": "2026-12-11T09:57:59+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "CrowdRE leverages digital platforms to collect requirements from diverse stakeholders, but the resulting heterogeneous and unstructured data make manual classification labor-intensive and prone to errors. Although LLMs have shown promise in requirements classification, existing studies have primarily focused on classification performance, with limited attention to explanation quality and the reasoning failures underlying misclassifications. To address this gap, we systematically evaluate LLM-based CrowdRE sector classification by jointly examining classification performance, class separability"
+  },
+  {
+   "id": "arxiv:2612.18323",
+   "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+   "url": "https://arxiv.org/abs/2612.18323",
+   "published": "2026-12-11T10:50:41+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and execution requirements. We present ColorGUI, a production-oriented mobile GUI agent system built on the co-evolution of the model and Harness. The Harness coordinates knowledge-conditioned planning, stepwise action generation, and asynchronous memory compression, while automated failure-driven knowledge evolution improves task execution through validated standard operating procedures (SOPs) without updating model param"
+  },
+  {
+   "id": "arxiv:2612.18450",
+   "title": "ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks",
+   "url": "https://arxiv.org/abs/2612.18450",
+   "published": "2026-12-11T12:49:53+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Large language models have been used for a variety of software engineering tasks. Existing benchmarks assess these models mostly based on the correctness of their answers. However, such an assessment provides little information about why models produce correct or incorrect answers. In this paper, we present ReachabilityBench, a benchmark for investigating method reachability in Java programs. The benchmark consists of 1,232 Java classes and 46,656 method-reachability questions. We construct the Java programs from call graphs produced by a configurable generation algorithm. The algorithm contro"
+  },
+  {
+   "id": "url:https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation",
+   "title": "clickhousectl 1.0: rethinking how agents get cloud access",
+   "url": "https://clickhouse.com/blog/clickhousectl-1-0-agent-permission-negotiation",
+   "published": "2026-12-11T13:30:27+00:00",
+   "source_id": "clickhouse_blog",
+   "source": "ClickHouse blog",
+   "tier": 2,
+   "topics": [
+    "B",
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "clickhousectl 1.0 introduces permission negotiation for ClickHouse Cloud: coding agents discover the narrowest roles they need, request approval in your browser, and receive short-lived, scoped API keys automatically."
+  },
+  {
+   "id": "url:https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+   "title": "Advice for new people in ML",
+   "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+   "published": "2026-12-11T14:29:50+00:00",
+   "source_id": "interconnects",
+   "source": "Interconnects",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026."
+  },
+  {
+   "id": "arxiv:2612.18668",
+   "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+   "url": "https://arxiv.org/abs/2612.18668",
+   "published": "2026-12-11T15:17:25+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned mot"
+  },
+  {
+   "id": "url:https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+   "published": "2026-12-11T17:00:02+00:00",
+   "source_id": "google_research",
+   "source": "Google Research",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Health & Bioscience"
+  },
+  {
+   "id": "arxiv:2612.19018",
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "url": "https://arxiv.org/abs/2612.19018",
+   "published": "2026-12-11T18:56:09+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG"
+  },
+  {
+   "id": "arxiv:2612.19022",
+   "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+   "url": "https://arxiv.org/abs/2612.19022",
+   "published": "2026-12-11T18:57:36+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earli"
+  },
+  {
+   "id": "url:https://openai.com/index/introducing-gpt-6-3-astra",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00+00:00",
+   "source_id": "openai_news",
+   "source": "OpenAI",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+   "id": "arxiv:2612.19294",
+   "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+   "url": "https://arxiv.org/abs/2612.19294",
+   "published": "2026-12-11T19:20:42+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites (71%) fail a deeper check, and 32 produce wrong resul"
+  },
+  {
+   "id": "arxiv:2612.19340",
+   "title": "The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact",
+   "url": "https://arxiv.org/abs/2612.19340",
+   "published": "2026-12-11T20:07:22+00:00",
+   "source_id": "arxiv_qfin",
+   "source": "arXiv q-fin.TR LLM and agents",
+   "tier": 3,
+   "topics": [
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "An informed trader earns its information rent only if it understands how its own orders move the price. In Kyle (1985) that impact exists because the market maker reads order flow as a signal. We place reasoning language models in the insider's role and separate three steps that equilibrium analysis takes together: recognising that the market maker infers from orders, computing the price impact this implies, and choosing the optimal order given it. Given the impact coefficients, the model solves the four-round problem exactly or plays the exact myopic rule. Told only that a Bayesian market mak"
+  },
+  {
+   "id": "arxiv:2612.19375",
+   "title": "WAFFLE: Expressive Loop Control for Distributed Visual Dataflows",
+   "url": "https://arxiv.org/abs/2612.19375",
+   "published": "2026-12-11T20:51:39+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Workflows represented as directed acyclic graphs (DAGs) give analysts and AI agents a structured view of a data analysis. Analysts can build and inspect workflows through a graphical interface, while agents can use a large language model to reason about individual steps and their dependencies. Yet the rules for repeating part of a workflow can be difficult to express on the graph. For example, an analyst running k-means may want to try several cluster counts and stop when a quality score reaches a target. Many visual workflow systems provide specialized operators for different loop patterns an"
+  },
+  {
+   "id": "arxiv:2612.19497",
+   "title": "A Workforce Agent for Labor Market Question and Answering",
+   "url": "https://arxiv.org/abs/2612.19497",
+   "published": "2026-12-11T23:50:58+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "The global labor market is in constant flux, driven by technological advancement, demographic change, and evolving skill dynamics. These shifts intensify the complexity of workforce analysis, as organizations seek to answer nuanced, multi-step questions concerning hiring bottlenecks, competitive signals, emerging skill needs, and organizational redesign. Yet today's analytics remain dominated by fixed dashboards and coarse supply-demand views; they rarely handle open-ended queries or produce decision-ready answers with reproducible provenance. We introduce Ishara, a novel agentic system for wo"
+  }
+ ],
+ "sources": {
+  "latent_space": {
+   "ok": true,
+   "kept": 20,
+   "returned": 20,
+   "oldest": "2026-12-09T12:07:44+00:00",
+   "newest": "2026-12-22T03:18:21+00:00",
+   "frozen": false
+  },
+  "simon_willison": {
+   "ok": true,
+   "kept": 30,
+   "returned": 30,
+   "oldest": "2026-12-14T23:01:10+00:00",
+   "newest": "2026-12-21T23:59:32+00:00",
+   "frozen": false
+  },
+  "tldr_ai": {
+   "ok": true,
+   "kept": 12,
+   "returned": 20,
+   "oldest": "2026-11-25T00:00:00+00:00",
+   "newest": "2026-12-22T00:00:00+00:00",
+   "frozen": false
+  },
+  "data_eng_weekly": {
+   "ok": true,
+   "kept": 5,
+   "returned": 20,
+   "oldest": "2026-09-28T02:50:27+00:00",
+   "newest": "2026-12-21T03:11:15+00:00",
+   "frozen": false
+  },
+  "ae_roundup": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2026-05-10T15:00:58+00:00",
+   "newest": "2026-10-30T13:02:53+00:00",
+   "frozen": true
+  },
+  "import_ai": {
+   "ok": false
+  },
+  "interconnects": {
+   "ok": true,
+   "kept": 5,
+   "returned": 20,
+   "oldest": "2026-09-11T12:36:25+00:00",
+   "newest": "2026-12-19T14:24:43+00:00",
+   "frozen": false
+  },
+  "hamel": {
+   "ok": true,
+   "kept": 1,
+   "returned": 20,
+   "oldest": "2024-07-29T07:00:00+00:00",
+   "newest": "2026-12-17T08:00:00+00:00",
+   "frozen": false
+  },
+  "lilian_weng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 53,
+   "oldest": "2001-01-01T00:00:00+00:00",
+   "newest": "2026-07-04T00:00:00+00:00",
+   "frozen": true
+  },
+  "raschka": {
+   "ok": true,
+   "kept": 4,
+   "returned": 20,
+   "oldest": "2025-12-30T12:22:26+00:00",
+   "newest": "2026-12-21T23:10:40+00:00",
+   "frozen": false
+  },
+  "addy_osmani": {
+   "ok": false
+  },
+  "pragmatic_engineer": {
+   "ok": true,
+   "kept": 7,
+   "returned": 20,
+   "oldest": "2026-11-05T15:58:00+00:00",
+   "newest": "2026-12-22T15:35:03+00:00",
+   "frozen": false
+  },
+  "blef": {
+   "ok": false
+  },
+  "seattle_data_guy": {
+   "ok": false
+  },
+  "joe_reis": {
+   "ok": false
+  },
+  "dbt_blog": {
+   "ok": true,
+   "kept": 2,
+   "returned": 25,
+   "oldest": "2026-10-27T18:03:00+00:00",
+   "newest": "2026-12-22T19:17:00+00:00",
+   "frozen": false
+  },
+  "dagster_blog": {
+   "ok": true,
+   "kept": 7,
+   "returned": 184,
+   "oldest": "2021-11-16T00:00:00+00:00",
+   "newest": "2026-12-21T00:00:00+00:00",
+   "frozen": false
+  },
+  "clickhouse_blog": {
+   "ok": true,
+   "kept": 25,
+   "returned": 996,
+   "oldest": "2016-06-15T00:00:00+00:00",
+   "newest": "2026-12-22T16:34:02+00:00",
+   "frozen": false
+  },
+  "kx_blog": {
+   "ok": true,
+   "kept": 4,
+   "returned": 10,
+   "oldest": "2026-11-06T13:35:48+00:00",
+   "newest": "2026-12-18T13:26:47+00:00",
+   "frozen": false
+  },
+  "openai_news": {
+   "ok": true,
+   "kept": 43,
+   "returned": 1490,
+   "oldest": "2015-12-11T08:00:00+00:00",
+   "newest": "2026-12-22T19:00:00+00:00",
+   "frozen": false
+  },
+  "google_research": {
+   "ok": true,
+   "kept": 8,
+   "returned": 100,
+   "oldest": "2026-02-04T15:14:00+00:00",
+   "newest": "2026-12-22T15:57:40+00:00",
+   "frozen": false
+  },
+  "hf_blog": {
+   "ok": true,
+   "kept": 23,
+   "returned": 100,
+   "oldest": "2026-08-21T00:00:00+00:00",
+   "newest": "2026-12-21T18:12:39+00:00",
+   "frozen": false
+  },
+  "shopify_eng": {
+   "ok": true,
+   "kept": 1,
+   "returned": 447,
+   "oldest": "2010-10-15T13:00:00+00:00",
+   "newest": "2026-12-08T13:57:57+00:00",
+   "frozen": false
+  },
+  "airbnb_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-08-12T17:01:04+00:00",
+   "newest": "2026-11-17T18:01:03+00:00",
+   "frozen": true
+  },
+  "doordash_eng": {
+   "ok": false
+  },
+  "uber_eng": {
+   "ok": false
+  },
+  "ramp_eng": {
+   "ok": true,
+   "kept": 1,
+   "returned": 54,
+   "oldest": "2021-05-24T17:00:00+00:00",
+   "newest": "2026-12-17T12:00:00+00:00",
+   "frozen": false
+  },
+  "stripe_blog": {
+   "ok": true,
+   "kept": 3,
+   "returned": 10,
+   "oldest": "2026-11-23T00:00:00+00:00",
+   "newest": "2026-12-18T00:00:00+00:00",
+   "frozen": false
+  },
+  "citation_needed": {
+   "ok": true,
+   "kept": 1,
+   "returned": 15,
+   "oldest": "2026-08-31T16:24:45+00:00",
+   "newest": "2026-12-19T21:39:21+00:00",
+   "frozen": false
+  },
+  "gh_clickhouse": {
+   "ok": true,
+   "kept": 2,
+   "returned": 10,
+   "oldest": "2026-12-21T13:27:34+00:00",
+   "newest": "2026-12-22T19:07:34+00:00",
+   "frozen": false
+  },
+  "gh_dbt_core": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-10-14T07:41:52+00:00",
+   "newest": "2026-12-03T09:56:17+00:00",
+   "frozen": false
+  },
+  "gh_dagster": {
+   "ok": true,
+   "kept": 3,
+   "returned": 10,
+   "oldest": "2026-10-09T23:16:45+00:00",
+   "newest": "2026-12-18T23:10:13+00:00",
+   "frozen": false
+  },
+  "gh_freqtrade": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-03-30T17:13:11+00:00",
+   "newest": "2026-11-30T18:34:08+00:00",
+   "frozen": false
+  },
+  "gh_hummingbot": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2025-09-24T06:09:29+00:00",
+   "newest": "2026-11-18T13:37:49+00:00",
+   "frozen": true
+  },
+  "gh_jesse": {
+   "ok": true,
+   "kept": 3,
+   "returned": 10,
+   "oldest": "2026-11-03T14:41:46+00:00",
+   "newest": "2026-12-18T16:19:20+00:00",
+   "frozen": false
+  },
+  "gh_freqtrade_mcp": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  },
+  "hn": {
+   "ok": true,
+   "kept": 77,
+   "returned": 689,
+   "oldest": "2026-12-07T00:02:37+00:00",
+   "newest": "2026-12-22T18:13:58+00:00",
+   "frozen": false
+  },
+  "hf_papers": {
+   "ok": true,
+   "kept": 70,
+   "returned": 627,
+   "oldest": "2026-08-10T20:00:00+00:00",
+   "newest": "2026-12-20T19:00:00+00:00",
+   "frozen": false
+  },
+  "arxiv_se_agents": {
+   "ok": true,
+   "kept": 150,
+   "returned": 150,
+   "oldest": "2026-12-09T10:36:33+00:00",
+   "newest": "2026-12-21T18:53:11+00:00",
+   "frozen": false
+  },
+  "arxiv_ai_agents": {
+   "ok": true,
+   "kept": 89,
+   "returned": 89,
+   "oldest": "2026-12-07T08:41:15+00:00",
+   "newest": "2026-12-21T16:21:22+00:00",
+   "frozen": false
+  },
+  "arxiv_db": {
+   "ok": true,
+   "kept": 27,
+   "returned": 27,
+   "oldest": "2026-12-07T02:15:47+00:00",
+   "newest": "2026-12-21T01:13:14+00:00",
+   "frozen": false
+  },
+  "arxiv_qfin": {
+   "ok": true,
+   "kept": 1,
+   "returned": 1,
+   "oldest": "2026-12-11T20:07:22+00:00",
+   "newest": "2026-12-11T20:07:22+00:00",
+   "frozen": false
+  },
+  "lobsters": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-12-21T04:14:58-06:00",
+   "newest": "2026-12-22T13:48:24-06:00",
+   "frozen": false
+  },
+  "reddit_localllama": {
+   "ok": false
+  },
+  "reddit_dataeng": {
+   "ok": false
+  },
+  "reddit_algotrading": {
+   "ok": false
+  }
+ },
+ "errors": [
+  {
+   "source": "import_ai",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "addy_osmani",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "blef",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "seattle_data_guy",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "joe_reis",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "doordash_eng",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "uber_eng",
+   "error": "HTTPError: HTTP Error 406: Not Acceptable"
+  },
+  {
+   "source": "reddit_localllama",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit_dataeng",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit_algotrading",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}

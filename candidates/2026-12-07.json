@@ -1,0 +1,799 @@
+{
+ "date": "2026-12-07",
+ "mode": "backfill",
+ "generated_at": "2026-12-22T19:52:37.229814+00:00",
+ "votes_observed_at": "2026-12-22T19:52:37.229814+00:00",
+ "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
+ "items": [
+  {
+   "id": "url:https://cohere.com/blog/transcribe-2",
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "published": "2026-12-07T19:49:54+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 447,
+   "comments": 133,
+   "discussion_url": "https://news.ycombinator.com/item?id=50799662",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.cnas.org/publications/reports/sovereign-agents",
+   "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "published": "2026-12-07T03:10:45+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 159,
+   "comments": 131,
+   "discussion_url": "https://news.ycombinator.com/item?id=50790538",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+   "published": "2026-12-07T08:28:33+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 112,
+   "comments": 39,
+   "discussion_url": "https://news.ycombinator.com/item?id=50792703",
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.12838",
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "url": "https://arxiv.org/abs/2612.12838",
+   "published": "2026-12-07T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 87,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.12838",
+   "excerpt": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks i"
+  },
+  {
+   "id": "arxiv:2612.10994",
+   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+   "url": "https://arxiv.org/abs/2612.10994",
+   "published": "2026-12-07T07:52:03+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 70,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.10994",
+   "excerpt": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an interm"
+  },
+  {
+   "id": "arxiv:2612.13699",
+   "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+   "url": "https://arxiv.org/abs/2612.13699",
+   "published": "2026-12-07T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 38,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.13699",
+   "excerpt": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and stro"
+  },
+  {
+   "id": "arxiv:2612.11116",
+   "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+   "url": "https://arxiv.org/abs/2612.11116",
+   "published": "2026-12-07T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 36,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.11116",
+   "excerpt": "GUI agents complete tasks by grounding each instruction to a click. Each click sets up the screen for the next step, so one wrong click can derail the whole task. An agent must therefore know not only where to click but also when not to click. However, existing grounding benchmarks focus on target localization and test refusal only when the target is missing, not when it is visible but blocked by a dialog or disabled. We introduce ClickWise, a benchmark of 3,473 instruction-screenshot pairs from 97 real applications, to evaluate grounding on actionability: a model should click a target if it i"
+  },
+  {
+   "id": "arxiv:2612.13678",
+   "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+   "url": "https://arxiv.org/abs/2612.13678",
+   "published": "2026-12-07T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 23,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.13678",
+   "excerpt": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictab"
+  },
+  {
+   "id": "arxiv:2612.13684",
+   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+   "url": "https://arxiv.org/abs/2612.13684",
+   "published": "2026-12-07T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 20,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.13684",
+   "excerpt": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To ou"
+  },
+  {
+   "id": "url:https://tldr.tech/ai/2026-12-07",
+   "title": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
+   "url": "https://tldr.tech/ai/2026-12-07",
+   "published": "2026-12-07T00:00:00+00:00",
+   "source_id": "tldr_ai",
+   "source": "TLDR AI",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://dagster.io/blog/airflow-3-assets-vs-dagster",
+   "title": "Airflow 3 has assets now. What’s still different about Dagster?",
+   "url": "https://dagster.io/blog/airflow-3-assets-vs-dagster",
+   "published": "2026-12-07T00:00:00+00:00",
+   "source_id": "dagster_blog",
+   "source": "Dagster blog",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Run the same orders pipeline in Airflow 3 and Dagster. See where a late batch and a failed dbt test show up, then safely repair one day of data."
+  },
+  {
+   "id": "url:https://clickhouse.com/blog/whats-new-in-clickstack-november-2026",
+   "title": "What’s new in ClickStack - November",
+   "url": "https://clickhouse.com/blog/whats-new-in-clickstack-november-2026",
+   "published": "2026-12-07T00:00:00+00:00",
+   "source_id": "clickhouse_blog",
+   "source": "ClickHouse blog",
+   "tier": 2,
+   "topics": [
+    "B",
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "November’s ClickStack updates bring RED metrics to trace search, generally available ad hoc filters, reusable dashboards, expanded MCP tools, and faster alerting."
+  },
+  {
+   "id": "url:https://huggingface.co/blog/harness-adapters-for-all",
+   "title": "Harness Adapters for All, Now!",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "published": "2026-12-07T00:00:00+00:00",
+   "source_id": "hf_blog",
+   "source": "Hugging Face blog",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.10198",
+   "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
+   "url": "https://arxiv.org/abs/2612.10198",
+   "published": "2026-12-07T02:15:47+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Semantic AISQL queries are increasingly used to analyze mltimodal data at scale by combining relational operators with semantic operators, in which semantic operators send requests to large language model (LLM) endpoints. As a result, in semantic queries, model inference dominate the execution cost, especially when a plan repeats requests or evaluates inputs that later operators discard. We present SWAN-AISQL, a query engine built as a DuckDB extension. At planning time, the optimizer uses semijoin reduction, limit pushdown, and semantic filter pull-up to restrict inference to rows that surviv"
+  },
+  {
+   "id": "arxiv:2612.10222",
+   "title": "Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes",
+   "url": "https://arxiv.org/abs/2612.10222",
+   "published": "2026-12-07T02:40:32+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Big-data agents must distinguish a plausible diagnosis from a supported cause, and a successful tool call from a completed task. We present a domain-specialized agent deployed at ByteDance that makes these distinctions through evidence, plan, and outcome contracts instantiated from versioned domain knowledge. To ground these checks, engine-aware adapters retain bounded observations and access to their sources. Condition-linked feedback routes missing evidence to acquisition and defective claims or plans to bounded revision. Scoped human decisions authorize effects or adjudicate policy-eligible"
+  },
+  {
+   "id": "url:https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
+   "title": "Data Engineering Weekly #299",
+   "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
+   "published": "2026-12-07T04:31:01+00:00",
+   "source_id": "data_eng_weekly",
+   "source": "Data Engineering Weekly",
+   "tier": 1,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "The Weekly Data Engineering Newsletter"
+  },
+  {
+   "id": "arxiv:2612.11850",
+   "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+   "url": "https://arxiv.org/abs/2612.11850",
+   "published": "2026-12-07T08:41:15+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents are billed per token, and most of those tokens are chosen not by the model but by the harness around it. Yet little is documented about what a cost problem looks like from inside a shipping agent. We measure what the harness does to cost in puq code, our production terminal coding agent developed by XON. The measurements cover 504 test-graded multi-turn benchmark sessions, single-turn task runs and same-model comparisons with five other agents. A harness has two kinds of lever. Optimizations are fixed rules, such as cache layout and digests of tool output. Decisions are made by a"
+  },
+  {
+   "id": "arxiv:2612.10717",
+   "title": "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance",
+   "url": "https://arxiv.org/abs/2612.10717",
+   "published": "2026-12-07T09:51:34+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "AI agents increasingly query and modify enterprise databases, requiring access governance across context retrieval, SQL verification, and execution. Existing tools enforce permissions or block unsafe requests, but rarely guide an agent's next step, recheck policies after confirmation or approval, or report runtime restrictions in a structured form. We present an extension to Alibaba Cloud Data Management Service (DMS) that governs database access across four stages: agent authentication, safe generation, the SQL verification cycle, and safe execution. DMS authenticates the agent, resolves the "
+  },
+  {
+   "id": "url:https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem",
+   "title": "Browser Automation as a Code Optimization Problem",
+   "url": "https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem",
+   "published": "2026-12-07T12:00:00+00:00",
+   "source_id": "ramp_eng",
+   "source": "Ramp Builders",
+   "tier": 2,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "How we made our browser agent faster and cheaper by having it write code instead of clicking, then letting other agents optimize that code, with an optimizer that throws out its own lucky wins."
+  },
+  {
+   "id": "arxiv:2612.11081",
+   "title": "SHARD: Sub-Transformer Harnessing for Adaptive Resource-Aware Deployment",
+   "url": "https://arxiv.org/abs/2612.11081",
+   "published": "2026-12-07T13:44:54+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Edge AI systems must deliver on-device inference under strict latency, energy, and memory constraints while adapting to dynamically varying resource budgets at runtime. Vision Transformers (ViTs) achieve state-of-the-art accuracy, but their fixed compute and memory demands hinder edge deployment. We propose SHARD, a sub-transformer harnessing framework that converts a pretrained ViT into a hierarchy of nested sub-transformers for resource-aware adaptive inference. SHARD introduces Head-Aware Sharding, which preserves all attention heads while proportionally scaling their embedding subspaces, m"
+  },
+  {
+   "id": "arxiv:2612.11103",
+   "title": "RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design",
+   "url": "https://arxiv.org/abs/2612.11103",
+   "published": "2026-12-07T13:50:16+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Robot-use agents (RUAs) built on large language models solve diverse manipulation tasks without task-specific training, but remain too slow for practical deployment: a single episode often takes tens of minutes, with roughly 80% of total time spent in single-stream token decoding. Optimizing the agent harness alone cannot deliver deployable speed without dedicated low-latency serving. We therefore co-design both the accelerator and the agent harness around this memory-bandwidth bottleneck. On the chip side, we design RUAcc-3D, a realizable 3D-stacked accelerator placing DRAM directly above 128"
+  },
+  {
+   "id": "arxiv:2612.11350",
+   "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+   "url": "https://arxiv.org/abs/2612.11350",
+   "published": "2026-12-07T15:54:42+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown promising results in fuzzing, most LLM-based and agentic fuzzers still either require customized fuzzing workflows or rely on traditional AFL-style fuzzing engines as an integral component. In this paper, we ask: how do modern coding agents perform on fully autonomous software fuzzing? To this end, we build SWE-Fuzz, a s"
+  },
+  {
+   "id": "arxiv:2612.11517",
+   "title": "TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering",
+   "url": "https://arxiv.org/abs/2612.11517",
+   "published": "2026-12-07T17:16:22+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Long-running autonomous agents maintain evolving memory across dense embeddings, document attributes, sparse text, and entity-relationship graphs. When an application coordinates separate vector, document, and graph stores, each retrieval stage crosses an API boundary and each store manages its own recovery and memory budget. We present TriviumDB, an embedded Rust storage engine that unifies vector, graph, sparse-text, and document storage under a single NodeId identity, a shared write-ahead log, and a 64 KiB-aligned index container. TriviumDB pairs hot QuIVer SM-L2 routing and optional center"
+  },
+  {
+   "id": "arxiv:2612.11649",
+   "title": "The Case for Synthesizing Dataset-Specific Indexes",
+   "url": "https://arxiv.org/abs/2612.11649",
+   "published": "2026-12-07T18:39:25+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "A longstanding theme in the design of index data structures is specialization: exploiting properties of the workload, dataset, and operating environment to achieve better performance. However, most existing index structures only specialize within constrained human-defined design spaces (e.g., fitting CDF models in learned indexes, or selecting node sizes in an adaptive radix tree). Recent advances in large language models (LLMs) offer an opportunity to take this specialization to the extreme: can we automatically synthesize an entire index implementation tailored to an individual dataset? We p"
+  },
+  {
+   "id": "arxiv:2612.11688",
+   "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+   "url": "https://arxiv.org/abs/2612.11688",
+   "published": "2026-12-07T18:54:03+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy's execution match by 10.0 points for Claude Sonnet 5.5 and 2.9 for GPT-5.4 (all conditions), and by "
+  },
+  {
+   "id": "url:https://www.interconnects.ai/p/rsis-human-factors",
+   "title": "RSI's human factors",
+   "url": "https://www.interconnects.ai/p/rsis-human-factors",
+   "published": "2026-12-07T22:01:39+00:00",
+   "source_id": "interconnects",
+   "source": "Interconnects",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "How human emotions, organizations, and contributions are under-appreciated by the AI industry."
+  }
+ ],
+ "sources": {
+  "latent_space": {
+   "ok": true,
+   "kept": 20,
+   "returned": 20,
+   "oldest": "2026-12-09T12:07:44+00:00",
+   "newest": "2026-12-22T03:18:21+00:00",
+   "frozen": false
+  },
+  "simon_willison": {
+   "ok": true,
+   "kept": 30,
+   "returned": 30,
+   "oldest": "2026-12-14T23:01:10+00:00",
+   "newest": "2026-12-21T23:59:32+00:00",
+   "frozen": false
+  },
+  "tldr_ai": {
+   "ok": true,
+   "kept": 12,
+   "returned": 20,
+   "oldest": "2026-11-25T00:00:00+00:00",
+   "newest": "2026-12-22T00:00:00+00:00",
+   "frozen": false
+  },
+  "data_eng_weekly": {
+   "ok": true,
+   "kept": 5,
+   "returned": 20,
+   "oldest": "2026-09-28T02:50:27+00:00",
+   "newest": "2026-12-21T03:11:15+00:00",
+   "frozen": false
+  },
+  "ae_roundup": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2026-05-10T15:00:58+00:00",
+   "newest": "2026-10-30T13:02:53+00:00",
+   "frozen": true
+  },
+  "import_ai": {
+   "ok": false
+  },
+  "interconnects": {
+   "ok": true,
+   "kept": 5,
+   "returned": 20,
+   "oldest": "2026-09-11T12:36:25+00:00",
+   "newest": "2026-12-19T14:24:43+00:00",
+   "frozen": false
+  },
+  "hamel": {
+   "ok": true,
+   "kept": 1,
+   "returned": 20,
+   "oldest": "2024-07-29T07:00:00+00:00",
+   "newest": "2026-12-17T08:00:00+00:00",
+   "frozen": false
+  },
+  "lilian_weng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 53,
+   "oldest": "2001-01-01T00:00:00+00:00",
+   "newest": "2026-07-04T00:00:00+00:00",
+   "frozen": true
+  },
+  "raschka": {
+   "ok": true,
+   "kept": 4,
+   "returned": 20,
+   "oldest": "2025-12-30T12:22:26+00:00",
+   "newest": "2026-12-21T23:10:40+00:00",
+   "frozen": false
+  },
+  "addy_osmani": {
+   "ok": false
+  },
+  "pragmatic_engineer": {
+   "ok": true,
+   "kept": 7,
+   "returned": 20,
+   "oldest": "2026-11-05T15:58:00+00:00",
+   "newest": "2026-12-22T15:35:03+00:00",
+   "frozen": false
+  },
+  "blef": {
+   "ok": false
+  },
+  "seattle_data_guy": {
+   "ok": false
+  },
+  "joe_reis": {
+   "ok": false
+  },
+  "dbt_blog": {
+   "ok": true,
+   "kept": 2,
+   "returned": 25,
+   "oldest": "2026-10-27T18:03:00+00:00",
+   "newest": "2026-12-22T19:17:00+00:00",
+   "frozen": false
+  },
+  "dagster_blog": {
+   "ok": true,
+   "kept": 7,
+   "returned": 184,
+   "oldest": "2021-11-16T00:00:00+00:00",
+   "newest": "2026-12-21T00:00:00+00:00",
+   "frozen": false
+  },
+  "clickhouse_blog": {
+   "ok": true,
+   "kept": 25,
+   "returned": 996,
+   "oldest": "2016-06-15T00:00:00+00:00",
+   "newest": "2026-12-22T16:34:02+00:00",
+   "frozen": false
+  },
+  "kx_blog": {
+   "ok": true,
+   "kept": 4,
+   "returned": 10,
+   "oldest": "2026-11-06T13:35:48+00:00",
+   "newest": "2026-12-18T13:26:47+00:00",
+   "frozen": false
+  },
+  "openai_news": {
+   "ok": true,
+   "kept": 43,
+   "returned": 1490,
+   "oldest": "2015-12-11T08:00:00+00:00",
+   "newest": "2026-12-22T19:00:00+00:00",
+   "frozen": false
+  },
+  "google_research": {
+   "ok": true,
+   "kept": 8,
+   "returned": 100,
+   "oldest": "2026-02-04T15:14:00+00:00",
+   "newest": "2026-12-22T15:57:40+00:00",
+   "frozen": false
+  },
+  "hf_blog": {
+   "ok": true,
+   "kept": 23,
+   "returned": 100,
+   "oldest": "2026-08-21T00:00:00+00:00",
+   "newest": "2026-12-21T18:12:39+00:00",
+   "frozen": false
+  },
+  "shopify_eng": {
+   "ok": true,
+   "kept": 1,
+   "returned": 447,
+   "oldest": "2010-10-15T13:00:00+00:00",
+   "newest": "2026-12-08T13:57:57+00:00",
+   "frozen": false
+  },
+  "airbnb_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-08-12T17:01:04+00:00",
+   "newest": "2026-11-17T18:01:03+00:00",
+   "frozen": true
+  },
+  "doordash_eng": {
+   "ok": false
+  },
+  "uber_eng": {
+   "ok": false
+  },
+  "ramp_eng": {
+   "ok": true,
+   "kept": 1,
+   "returned": 54,
+   "oldest": "2021-05-24T17:00:00+00:00",
+   "newest": "2026-12-17T12:00:00+00:00",
+   "frozen": false
+  },
+  "stripe_blog": {
+   "ok": true,
+   "kept": 3,
+   "returned": 10,
+   "oldest": "2026-11-23T00:00:00+00:00",
+   "newest": "2026-12-18T00:00:00+00:00",
+   "frozen": false
+  },
+  "citation_needed": {
+   "ok": true,
+   "kept": 1,
+   "returned": 15,
+   "oldest": "2026-08-31T16:24:45+00:00",
+   "newest": "2026-12-19T21:39:21+00:00",
+   "frozen": false
+  },
+  "gh_clickhouse": {
+   "ok": true,
+   "kept": 2,
+   "returned": 10,
+   "oldest": "2026-12-21T13:27:34+00:00",
+   "newest": "2026-12-22T19:07:34+00:00",
+   "frozen": false
+  },
+  "gh_dbt_core": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-10-14T07:41:52+00:00",
+   "newest": "2026-12-03T09:56:17+00:00",
+   "frozen": false
+  },
+  "gh_dagster": {
+   "ok": true,
+   "kept": 3,
+   "returned": 10,
+   "oldest": "2026-10-09T23:16:45+00:00",
+   "newest": "2026-12-18T23:10:13+00:00",
+   "frozen": false
+  },
+  "gh_freqtrade": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-03-30T17:13:11+00:00",
+   "newest": "2026-11-30T18:34:08+00:00",
+   "frozen": false
+  },
+  "gh_hummingbot": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2025-09-24T06:09:29+00:00",
+   "newest": "2026-11-18T13:37:49+00:00",
+   "frozen": true
+  },
+  "gh_jesse": {
+   "ok": true,
+   "kept": 3,
+   "returned": 10,
+   "oldest": "2026-11-03T14:41:46+00:00",
+   "newest": "2026-12-18T16:19:20+00:00",
+   "frozen": false
+  },
+  "gh_freqtrade_mcp": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  },
+  "hn": {
+   "ok": true,
+   "kept": 77,
+   "returned": 689,
+   "oldest": "2026-12-07T00:02:37+00:00",
+   "newest": "2026-12-22T18:13:58+00:00",
+   "frozen": false
+  },
+  "hf_papers": {
+   "ok": true,
+   "kept": 70,
+   "returned": 627,
+   "oldest": "2026-08-10T20:00:00+00:00",
+   "newest": "2026-12-20T19:00:00+00:00",
+   "frozen": false
+  },
+  "arxiv_se_agents": {
+   "ok": true,
+   "kept": 150,
+   "returned": 150,
+   "oldest": "2026-12-09T10:36:33+00:00",
+   "newest": "2026-12-21T18:53:11+00:00",
+   "frozen": false
+  },
+  "arxiv_ai_agents": {
+   "ok": true,
+   "kept": 89,
+   "returned": 89,
+   "oldest": "2026-12-07T08:41:15+00:00",
+   "newest": "2026-12-21T16:21:22+00:00",
+   "frozen": false
+  },
+  "arxiv_db": {
+   "ok": true,
+   "kept": 27,
+   "returned": 27,
+   "oldest": "2026-12-07T02:15:47+00:00",
+   "newest": "2026-12-21T01:13:14+00:00",
+   "frozen": false
+  },
+  "arxiv_qfin": {
+   "ok": true,
+   "kept": 1,
+   "returned": 1,
+   "oldest": "2026-12-11T20:07:22+00:00",
+   "newest": "2026-12-11T20:07:22+00:00",
+   "frozen": false
+  },
+  "lobsters": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-12-21T04:14:58-06:00",
+   "newest": "2026-12-22T13:48:24-06:00",
+   "frozen": false
+  },
+  "reddit_localllama": {
+   "ok": false
+  },
+  "reddit_dataeng": {
+   "ok": false
+  },
+  "reddit_algotrading": {
+   "ok": false
+  }
+ },
+ "errors": [
+  {
+   "source": "import_ai",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "addy_osmani",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "blef",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "seattle_data_guy",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "joe_reis",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "doordash_eng",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "uber_eng",
+   "error": "HTTPError: HTTP Error 406: Not Acceptable"
+  },
+  {
+   "source": "reddit_localllama",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit_dataeng",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "reddit_algotrading",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  }
+ ]
+}
