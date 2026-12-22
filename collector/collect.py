@@ -40,11 +40,11 @@ ARXIV_API = "https://export.arxiv.org/api/query"
 
 # ---------------------------------------------------------------- http
 
-def http_get(url, retries=2):
+def http_get(url, retries=2, headers=None):
     last = None
     for attempt in range(retries + 1):
         req = urllib.request.Request(
-            url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip"})
+            url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip", **(headers or {})})
         try:
             with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as resp:
                 raw = resp.read()
@@ -58,8 +58,8 @@ def http_get(url, retries=2):
     raise last
 
 
-def http_json(url):
-    return json.loads(http_get(url).decode("utf-8", "replace"))
+def http_json(url, headers=None):
+    return json.loads(http_get(url, headers=headers).decode("utf-8", "replace"))
 
 
 # ---------------------------------------------------------------- text and dates
@@ -195,8 +195,30 @@ def fetch_feed(src, start, end):
     return items, stats
 
 
+def github_release_entries(repo, start, max_pages):
+    """Releases newest first through the REST API, stopping once older than the window."""
+    headers = {"Accept": "application/vnd.github+json"}
+    if os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    entries = []
+    for page in range(1, max_pages + 1):
+        rows = http_json(f"https://api.github.com/repos/{repo}/releases?per_page=100&page={page}", headers)
+        for r in rows:
+            if r.get("draft"):
+                continue
+            entries.append({"title": r.get("name") or r.get("tag_name") or "", "url": r.get("html_url", ""),
+                            "date": parse_date(r.get("published_at")), "body": clean(r.get("body"))})
+        dated = [e["date"] for e in entries if e["date"]]
+        if len(rows) < 100 or (dated and min(dated) < start):
+            break
+    return entries
+
+
 def fetch_github_releases(src, start, end):
-    entries = parse_atom(ET.fromstring(http_get(f"https://github.com/{src['repo']}/releases.atom")))
+    try:
+        entries = github_release_entries(src["repo"], start, src.get("max_pages", 5))
+    except Exception:  # noqa: BLE001 - API rate limit: fall back to the public feed
+        entries = parse_atom(ET.fromstring(http_get(f"https://github.com/{src['repo']}/releases.atom")))
     stats = depth_stats([e["date"] for e in entries])
     tag_rx = re.compile(src["tag_filter"]) if src.get("tag_filter") else None
     items = []
@@ -272,14 +294,22 @@ def fetch_hf_papers(src, start, end):
 
 def fetch_arxiv(src, start, end):
     window = f"submittedDate:[{start:%Y%m%d%H%M} TO {(end - timedelta(minutes=1)):%Y%m%d%H%M}]"
-    url = ARXIV_API + "?" + urllib.parse.urlencode({
-        "search_query": f"({src['query']}) AND {window}",
-        "sortBy": "submittedDate", "sortOrder": "descending",
-        "max_results": src.get("max_results", 150),
-    })
-    root = ET.fromstring(http_get(url))
+    page_size, cap = 100, src.get("max_results", 1000)
+    entries, offset = [], 0
+    while offset < cap:
+        url = ARXIV_API + "?" + urllib.parse.urlencode({
+            "search_query": f"({src['query']}) AND {window}",
+            "sortBy": "submittedDate", "sortOrder": "descending",
+            "start": offset, "max_results": page_size,
+        })
+        page = ET.fromstring(http_get(url)).findall(f"{ATOM}entry")
+        entries.extend(page)
+        time.sleep(3.1)  # arXiv asks for at least 3 seconds between requests
+        if len(page) < page_size:
+            break
+        offset += page_size
     items, dates = [], []
-    for e in root.findall(f"{ATOM}entry"):
+    for e in entries:
         stamp = parse_date(e.findtext(f"{ATOM}published"))
         dates.append(stamp)
         abs_url = (e.findtext(f"{ATOM}id") or "").strip()
@@ -291,8 +321,9 @@ def fetch_arxiv(src, start, end):
             "excerpt": clean(e.findtext(f"{ATOM}summary")),
             "event_key": f"arxiv:{pid}",
         })
-    time.sleep(3.1)  # arXiv asks for at least 3 seconds between requests
-    return items, depth_stats(dates)
+    stats = depth_stats(dates)
+    stats["capped"] = len(entries) >= cap
+    return items, stats
 
 
 FETCHERS = {
@@ -315,6 +346,9 @@ def collect(config, start, end):
         if not src.get("enabled", True):
             continue
         sid = src["id"]
+        if src["type"] == "weekly_read":
+            sources[sid] = {"ok": True, "weekly_read": src["url"], "why": src.get("why", "")}
+            continue
         try:
             got, stats = FETCHERS[src["type"]](src, start, end)
         except Exception as exc:  # noqa: BLE001

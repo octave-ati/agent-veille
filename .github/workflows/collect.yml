@@ -57,6 +57,7 @@ jobs:
         env:
           FROM: ${{ steps.mode.outputs.from }}
           TO: ${{ steps.mode.outputs.to }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           ARGS=""
           if [ -n "$FROM" ]; then ARGS="--from $FROM"; fi

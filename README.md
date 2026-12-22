@@ -40,3 +40,7 @@ Vote counts are as observed when the file was generated. In backfill files they'
 ## Credits
 
 Parts of `collector/collect.py` are adapted from [joyce04/ai-curation-skills](https://github.com/joyce04/ai-curation-skills) (MIT licence). See `NOTICE`.
+
+## Weekly-read sources
+
+Some sites refuse requests from GitHub's servers (Substack, Reddit) or have no working feed (Uber, DoorDash). They are listed in `sources.json` with `"type": "weekly_read"`. The collector does not fetch them; it records them in each day's `sources` block, and the weekly curation run reads those pages directly.
