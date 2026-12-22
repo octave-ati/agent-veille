@@ -1,0 +1,82 @@
+{
+  "_doc": "Sources and topics for the veille collector. Topics A-F match the design. 'topics': 'route' means the item is kept only if it matches a topic's keywords. A fixed list means every item is kept with those topics. Every address is checked by each run: failures appear in errors[], and stale feeds are flagged as frozen.",
+  "daily_lookback_days": 3,
+  "frozen_after_days": 30,
+  "topics": {
+    "A": {
+      "name": "Frontier models for developers",
+      "keywords": ["gpt-6", "gpt-5", "claude", "opus", "sonnet", "fable", "gemini", "deepseek", "qwen", "mistral", "llama", "kimi", "glm", "grok", "swe-bench", "terminal-bench", "frontier model", "open-weight", "open weights", "model release", "coding benchmark", "leaderboard"]
+    },
+    "B": {
+      "name": "Agent and harness engineering",
+      "keywords": ["agent", "agents", "agentic", "harness", "coding agent", "claude code", "codex", "cursor", "mcp", "model context protocol", "evals", "eval", "llm-as-a-judge", "llm judge", "context engineering", "context window", "compaction", "tool use", "tool calling", "sandbox", "subagent", "subagents", "agent skills", "prompt injection", "self-improving"]
+    },
+    "C": {
+      "name": "Agents in the data development cycle",
+      "keywords": ["dbt", "dagster", "clickhouse", "text-to-sql", "text to sql", "nl2sql", "data engineering", "data engineer", "data pipeline", "data pipelines", "data quality", "data lineage", "lineage", "airflow", "duckdb", "data warehouse", "semantic layer", "analytics engineering", "data contract", "data contracts"]
+    },
+    "D": {
+      "name": "Agents for business use cases",
+      "keywords": ["case study", "customer support agent", "support agent", "agents in production", "agent in production", "how we built", "lessons from deploying", "enterprise agent", "enterprise agents", "back office", "sales agent", "operations agent", "deployed agents", "ai agents at"]
+    },
+    "E": {
+      "name": "Your stack",
+      "keywords": ["clickhouse", "dbt", "dagster", "kdb", "kdb+", "kdb-x", "kx systems", "q language"]
+    },
+    "F": {
+      "name": "AI agents for crypto trading",
+      "keywords": ["crypto trading", "trading agent", "trading agents", "trading bot", "trading bots", "algorithmic trading", "algotrading", "freqtrade", "hummingbot", "jesse", "market making", "backtest", "backtesting", "defi agent", "onchain agent", "llm trading", "quantitative trading"]
+    }
+  },
+  "sources": [
+    {"id": "latent_space", "name": "Latent Space and AINews", "type": "feed", "url": "https://www.latent.space/feed", "tier": 1, "topics": ["A", "B", "D"]},
+    {"id": "simon_willison", "name": "Simon Willison", "type": "feed", "url": "https://simonwillison.net/atom/everything/", "tier": 1, "topics": ["A", "B"]},
+    {"id": "tldr_ai", "name": "TLDR AI", "type": "feed", "url": "https://tldr.tech/api/rss/ai", "tier": 1, "topics": ["A", "B", "D"]},
+    {"id": "data_eng_weekly", "name": "Data Engineering Weekly", "type": "feed", "url": "https://www.dataengineeringweekly.com/feed", "tier": 1, "topics": ["C", "E"]},
+    {"id": "ae_roundup", "name": "The Analytics Engineering Roundup", "type": "feed", "url": "https://roundup.getdbt.com/feed", "tier": 1, "topics": ["C", "E"]},
+
+    {"id": "import_ai", "name": "Import AI", "type": "feed", "url": "https://importai.substack.com/feed", "tier": 2, "topics": ["A", "B"]},
+    {"id": "interconnects", "name": "Interconnects", "type": "feed", "url": "https://www.interconnects.ai/feed", "tier": 2, "topics": ["A", "B"]},
+    {"id": "hamel", "name": "Hamel Husain", "type": "feed", "url": "https://hamel.dev/index.xml", "tier": 2, "topics": ["B"]},
+    {"id": "lilian_weng", "name": "Lilian Weng", "type": "feed", "url": "https://lilianweng.github.io/index.xml", "tier": 2, "topics": ["B"]},
+    {"id": "raschka", "name": "Sebastian Raschka", "type": "feed", "url": "https://magazine.sebastianraschka.com/feed", "tier": 2, "topics": ["A", "B"]},
+    {"id": "addy_osmani", "name": "Addy Osmani", "type": "feed", "url": "https://addyo.substack.com/feed", "tier": 2, "topics": ["B"]},
+    {"id": "pragmatic_engineer", "name": "Pragmatic Engineer", "type": "feed", "url": "https://newsletter.pragmaticengineer.com/feed", "tier": 2, "topics": ["B", "D"]},
+    {"id": "blef", "name": "Blef (Christophe Blefari)", "type": "feed", "url": "https://www.blef.fr/rss/", "tier": 2, "topics": ["C"]},
+    {"id": "seattle_data_guy", "name": "SeattleDataGuy", "type": "feed", "url": "https://seattledataguy.substack.com/feed", "tier": 2, "topics": ["C"]},
+    {"id": "joe_reis", "name": "Joe Reis", "type": "feed", "url": "https://joereis.substack.com/feed", "tier": 2, "topics": ["C"]},
+    {"id": "dbt_blog", "name": "dbt Labs blog", "type": "feed", "url": "https://www.getdbt.com/blog/rss.xml", "tier": 2, "topics": ["C", "E"]},
+    {"id": "dagster_blog", "name": "Dagster blog", "type": "feed", "url": "https://dagster.io/blog/rss.xml", "tier": 2, "topics": ["C", "E"]},
+    {"id": "clickhouse_blog", "name": "ClickHouse blog", "type": "feed", "url": "https://clickhouse.com/rss.xml", "tier": 2, "topics": ["C", "E"]},
+    {"id": "kx_blog", "name": "KX blog", "type": "feed", "url": "https://kx.com/feed/", "tier": 2, "topics": ["E"]},
+    {"id": "openai_news", "name": "OpenAI", "type": "feed", "url": "https://openai.com/news/rss.xml", "tier": 2, "topics": ["A", "B"]},
+    {"id": "google_research", "name": "Google Research", "type": "feed", "url": "https://research.google/blog/rss/", "tier": 2, "topics": ["A", "B"]},
+    {"id": "hf_blog", "name": "Hugging Face blog", "type": "feed", "url": "https://huggingface.co/blog/feed.xml", "tier": 2, "topics": ["A", "B"]},
+    {"id": "shopify_eng", "name": "Shopify Engineering", "type": "feed", "url": "https://shopify.engineering/blog.atom", "tier": 2, "topics": "route"},
+    {"id": "airbnb_eng", "name": "Airbnb Tech", "type": "feed", "url": "https://medium.com/feed/airbnb-engineering", "tier": 2, "topics": "route"},
+    {"id": "doordash_eng", "name": "DoorDash Engineering", "type": "feed", "url": "https://careersatdoordash.com/engineering-blog/feed/", "tier": 2, "topics": "route"},
+    {"id": "uber_eng", "name": "Uber Engineering", "type": "feed", "url": "https://www.uber.com/blog/engineering/rss/", "tier": 2, "topics": "route"},
+    {"id": "ramp_eng", "name": "Ramp Builders", "type": "feed", "url": "https://builders.ramp.com/rss.xml", "tier": 2, "topics": "route"},
+    {"id": "stripe_blog", "name": "Stripe blog", "type": "feed", "url": "https://stripe.com/blog/feed.rss", "tier": 2, "topics": "route"},
+    {"id": "citation_needed", "name": "Citation Needed (counterpoints only)", "type": "feed", "url": "https://www.citationneeded.news/rss/", "tier": 2, "topics": ["F"]},
+
+    {"id": "gh_clickhouse", "name": "ClickHouse releases (26.8 LTS)", "type": "github_releases", "repo": "ClickHouse/ClickHouse", "tag_filter": "26\\.8\\.", "tier": 2, "topics": ["E"]},
+    {"id": "gh_dbt_core", "name": "dbt-core releases", "type": "github_releases", "repo": "dbt-labs/dbt-core", "tier": 2, "topics": ["E"]},
+    {"id": "gh_dagster", "name": "Dagster releases", "type": "github_releases", "repo": "dagster-io/dagster", "tier": 2, "topics": ["E"]},
+    {"id": "gh_freqtrade", "name": "Freqtrade releases", "type": "github_releases", "repo": "freqtrade/freqtrade", "tier": 2, "topics": ["F"]},
+    {"id": "gh_hummingbot", "name": "Hummingbot releases", "type": "github_releases", "repo": "hummingbot/hummingbot", "tier": 2, "topics": ["F"]},
+    {"id": "gh_jesse", "name": "Jesse releases", "type": "github_releases", "repo": "jesse-ai/jesse", "tier": 2, "topics": ["F"]},
+    {"id": "gh_freqtrade_mcp", "name": "freqtrade-mcp releases", "type": "github_releases", "repo": "kukapay/freqtrade-mcp", "tier": 2, "topics": ["F"]},
+
+    {"id": "hn", "name": "Hacker News", "type": "hn", "min_points": 100, "max_pages": 10, "tier": 3, "topics": "route"},
+    {"id": "hf_papers", "name": "Hugging Face daily papers", "type": "hf_papers", "min_upvotes": 20, "tier": 3, "topics": "route"},
+    {"id": "arxiv_se_agents", "name": "arXiv cs.SE agents", "type": "arxiv", "query": "cat:cs.SE AND (ti:agent OR ti:agents OR ti:agentic OR ti:LLM)", "max_results": 150, "tier": 3, "topics": ["B"]},
+    {"id": "arxiv_ai_agents", "name": "arXiv cs.AI and cs.CL agent evaluation", "type": "arxiv", "query": "(cat:cs.AI OR cat:cs.CL) AND (ti:\"coding agent\" OR ti:\"coding agents\" OR ti:harness OR ti:\"agent evaluation\" OR ti:\"LLM-as-a-judge\" OR ti:\"context engineering\")", "max_results": 150, "tier": 3, "topics": ["B"]},
+    {"id": "arxiv_db", "name": "arXiv cs.DB LLM and agents", "type": "arxiv", "query": "cat:cs.DB AND (ti:LLM OR ti:agent OR ti:agents OR ti:\"text-to-SQL\" OR abs:\"large language model\")", "max_results": 100, "tier": 3, "topics": ["C"]},
+    {"id": "arxiv_qfin", "name": "arXiv q-fin.TR LLM and agents", "type": "arxiv", "query": "cat:q-fin.TR AND (abs:LLM OR abs:agent OR abs:agents OR abs:\"language model\" OR abs:\"reinforcement learning\")", "max_results": 100, "tier": 3, "topics": ["F"]},
+    {"id": "lobsters", "name": "Lobsters", "type": "feed", "url": "https://lobste.rs/rss", "tier": 3, "topics": "route"},
+    {"id": "reddit_localllama", "name": "r/LocalLLaMA", "type": "feed", "url": "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=week", "tier": 3, "topics": "route"},
+    {"id": "reddit_dataeng", "name": "r/dataengineering", "type": "feed", "url": "https://www.reddit.com/r/dataengineering/top/.rss?t=week", "tier": 3, "topics": "route"},
+    {"id": "reddit_algotrading", "name": "r/algotrading", "type": "feed", "url": "https://www.reddit.com/r/algotrading/top/.rss?t=week", "tier": 3, "topics": "route"}
+  ]
+}
