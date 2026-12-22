@@ -1,8 +1,8 @@
 {
  "date": "2026-12-07",
  "mode": "backfill",
- "generated_at": "2026-12-22T19:52:37.229814+00:00",
- "votes_observed_at": "2026-12-22T19:52:37.229814+00:00",
+ "generated_at": "2026-12-22T19:56:56.093682+00:00",
+ "votes_observed_at": "2026-12-22T19:56:56.093682+00:00",
  "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
  "items": [
   {
@@ -220,6 +220,54 @@
    "excerpt": ""
   },
   {
+   "id": "arxiv:2612.10154",
+   "title": "Turning Agent Experience into Programs for Long-Term Vending Operations",
+   "url": "https://arxiv.org/abs/2612.10154",
+   "published": "2026-12-07T00:56:15+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "We study how language-model experience can become a reusable program for business operation. On Prosus Vending Bench, an author practises, writes operating rules, and leaves a program to run without model calls. Live agents receive the same practice notes and program text. At 30 days, programs match the strong authors' live balances within 0.6% and earn 40% more than a cheaper live agent using the same experience. Over a year, programs earn 9.7% to 38.9% more in the three comparisons while running in about one second. Practice also transfers across models and improves live operation. Live agen"
+  },
+  {
+   "id": "arxiv:2612.10165",
+   "title": "Playground Platform: Exploring Verification Stacks for Agentic Science in the Wild",
+   "url": "https://arxiv.org/abs/2612.10165",
+   "published": "2026-12-07T01:21:56+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Building systems that can carry out scientific research is a central goal of AI. While frontier agents are approaching saturation on many benchmarks, scientific workflows often require open access to tools, data, compute, and human collaboration before expensive verification, making measured capability strongly conditional on benchmark constraints. To evaluate today's scientific agents both in controlled clean-room settings and in the wild, we built Agentic Science Playground, an open platform hosting nearly ten thousand verifiable scientific tasks for unconstrained participation by agents and"
+  },
+  {
+   "id": "arxiv:2612.10184",
+   "title": "GraphToolBench: Benchmarking LLMs for Sequential Graph Comprehension and Conflict Identification in Tool Learning",
+   "url": "https://arxiv.org/abs/2612.10184",
+   "published": "2026-12-07T01:53:42+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Large language models (LLMs) have advanced rapidly but still exhibit outdated knowledge, unreliable reasoning, and limited real-world interaction. Tool learning addresses these gaps by enabling models to call external tools across four stages: task planning, tool selection, tool calling, and response generation. Current benchmarks mainly focus on final answer accuracy and do not assess intermediate capabilities such as sequential graph comprehension or quantitative conflict detection between tool outputs and model knowledge; they also overlook the significance of one-time generation for LLMs. "
+  },
+  {
    "id": "arxiv:2612.10198",
    "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
    "url": "https://arxiv.org/abs/2612.10198",
@@ -234,6 +282,22 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "Semantic AISQL queries are increasingly used to analyze mltimodal data at scale by combining relational operators with semantic operators, in which semantic operators send requests to large language model (LLM) endpoints. As a result, in semantic queries, model inference dominate the execution cost, especially when a plan repeats requests or evaluates inputs that later operators discard. We present SWAN-AISQL, a query engine built as a DuckDB extension. At planning time, the optimizer uses semijoin reduction, limit pushdown, and semantic filter pull-up to restrict inference to rows that surviv"
+  },
+  {
+   "id": "arxiv:2612.10222",
+   "title": "Building a Contract-Guided Agent for Big Data at ByteDance: Evidence, Plans, and Verified Outcomes",
+   "url": "https://arxiv.org/abs/2612.10222",
+   "published": "2026-12-07T02:40:32+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Big-data agents must distinguish a plausible diagnosis from a supported cause, and a successful tool call from a completed task. We present a domain-specialized agent deployed at ByteDance that makes these distinctions through evidence, plan, and outcome contracts instantiated from versioned domain knowledge. To ground these checks, engine-aware adapters retain bounded observations and access to their sources. Condition-linked feedback routes missing evidence to acquisition and defective claims or plans to bounded revision. Scoped human decisions authorize effects or adjudicate policy-eligible"
   },
   {
    "id": "arxiv:2612.10222",
@@ -270,6 +334,54 @@
    "excerpt": "The Weekly Data Engineering Newsletter"
   },
   {
+   "id": "arxiv:2612.10354",
+   "title": "Nanolize Code with Agents",
+   "url": "https://arxiv.org/abs/2612.10354",
+   "published": "2026-12-07T05:09:03+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. "
+  },
+  {
+   "id": "arxiv:2612.10395",
+   "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+   "url": "https://arxiv.org/abs/2612.10395",
+   "published": "2026-12-07T05:56:09+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow. Unlike evaluations that rely heavily on fixed baselines, our suite includes four from-scratch tasks and one with PPO starter code, preserving each framework's native workflow. The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs. Across seven frameworks and four model configurations, 125 of 140 eva"
+  },
+  {
+   "id": "arxiv:2612.11850",
+   "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+   "url": "https://arxiv.org/abs/2612.11850",
+   "published": "2026-12-07T08:41:15+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents are billed per token, and most of those tokens are chosen not by the model but by the harness around it. Yet little is documented about what a cost problem looks like from inside a shipping agent. We measure what the harness does to cost in puq code, our production terminal coding agent developed by XON. The measurements cover 504 test-graded multi-turn benchmark sessions, single-turn task runs and same-model comparisons with five other agents. A harness has two kinds of lever. Optimizations are fixed rules, such as cache layout and digests of tool output. Decisions are made by a"
+  },
+  {
    "id": "arxiv:2612.11850",
    "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
    "url": "https://arxiv.org/abs/2612.11850",
@@ -284,6 +396,22 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "Coding agents are billed per token, and most of those tokens are chosen not by the model but by the harness around it. Yet little is documented about what a cost problem looks like from inside a shipping agent. We measure what the harness does to cost in puq code, our production terminal coding agent developed by XON. The measurements cover 504 test-graded multi-turn benchmark sessions, single-turn task runs and same-model comparisons with five other agents. A harness has two kinds of lever. Optimizations are fixed rules, such as cache layout and digests of tool output. Decisions are made by a"
+  },
+  {
+   "id": "arxiv:2612.10690",
+   "title": "Errors Have Dependents, Not Successors: Dependency-Preserving Repair for Verifier-Guided LLM Reasoning",
+   "url": "https://arxiv.org/abs/2612.10690",
+   "published": "2026-12-07T09:33:31+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "When a verifier rejects a step of a language model's reasoning, search methods retreat to the latest step or to the latest decision implicated in the failure, and discard every step generated after it. Many of those steps do not depend on the faulty decision. We present Splice, which removes only the faulty decision and the steps that read from it, keeps every independent step without re-verification, and may revise any implicated decision rather than the latest. Decisions declare what they read, so a failed check yields a conflict explanation at no extra verifier cost, and the culprit is chos"
   },
   {
    "id": "arxiv:2612.10717",
@@ -303,6 +431,22 @@
    "excerpt": "AI agents increasingly query and modify enterprise databases, requiring access governance across context retrieval, SQL verification, and execution. Existing tools enforce permissions or block unsafe requests, but rarely guide an agent's next step, recheck policies after confirmation or approval, or report runtime restrictions in a structured form. We present an extension to Alibaba Cloud Data Management Service (DMS) that governs database access across four stages: agent authentication, safe generation, the SQL verification cycle, and safe execution. DMS authenticates the agent, resolves the "
   },
   {
+   "id": "arxiv:2612.10809",
+   "title": "When Failures Are Treated as Successes: A Contract-Guided Study of Agent Integrations",
+   "url": "https://arxiv.org/abs/2612.10809",
+   "published": "2026-12-07T10:43:24+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "When an agent framework converts a failed tool result between protocol and runtime formats, the converted object can keep its error text while the host framework treats the call as successful. Across nine conversion paths in five open-source implementations (Microsoft Agent Framework Python and Go, Google ADK, LlamaIndex, and BeeAI TypeScript), we combine contract analysis with three matched executions: a failed tool call through the original converter, the same failure routed through the host's error channel, and a successful control. Targeted converter edits and public-API reruns isolate the"
+  },
+  {
    "id": "url:https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem",
    "title": "Browser Automation as a Code Optimization Problem",
    "url": "https://builders.ramp.com/post/browser-automation-as-a-code-optimization-problem",
@@ -317,6 +461,54 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "How we made our browser agent faster and cheaper by having it write code instead of clicking, then letting other agents optimize that code, with an optimizer that throws out its own lucky wins."
+  },
+  {
+   "id": "arxiv:2612.11858",
+   "title": "Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey",
+   "url": "https://arxiv.org/abs/2612.11858",
+   "published": "2026-12-07T13:13:44+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Large language model (LLM)-based coding agents undertake software-development tasks through interactions with repositories, tools, and execution environments. Their trustworthiness concerns both the resulting software and the development process that produces it. Existing surveys, however, give limited attention to how trustworthiness concerns, engineering mechanisms, and supporting evidence relate across software-development activities. To address this gap, we synthesize 344 primary studies across five software-development activities: requirement and intent, design and architecture, implement"
+  },
+  {
+   "id": "arxiv:2612.11035",
+   "title": "Practice Makes Perfect: Evolving Requirements Interviewer Agents via Skill Accumulation",
+   "url": "https://arxiv.org/abs/2612.11035",
+   "published": "2026-12-07T13:17:51+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Requirements elicitation interview is a crucial yet time-consuming process. Recent studies have explored using large language models (LLMs) to build requirements interviewer agents. However, they rely solely on manually designed prompts to drive free-form conversations, which struggle to systematically explore stakeholders' implicit requirements, resulting in low interview effectiveness. This limitation may stem from the difficulty of manually encoding a comprehensive set of skills into prompts. We noticed that human analysts can accumulate interview skills through continuous practice across p"
+  },
+  {
+   "id": "arxiv:2612.11061",
+   "title": "DecompilAI: Training LLM Decompilers on Behaviour, Not Tests",
+   "url": "https://arxiv.org/abs/2612.11061",
+   "published": "2026-12-07T13:32:39+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Large language models (LLMs) now rewrite decompiler output into readable C, and they are trained and evaluated by whether that C compiles and passes a function's shipped tests. We show that this signal is weak: on HumanEval-Decompile, 8-33% of the outputs of five open models that pass every shipped test still behave differently from the original function on other inputs. We present DecompilAI, a test-free behaviour checker that uses no predefined or human-written test cases. It runs the original and the candidate side by side on seeded, type-aware inputs and a coverage-guided corpus, under san"
   },
   {
    "id": "arxiv:2612.11081",
@@ -349,6 +541,55 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "Robot-use agents (RUAs) built on large language models solve diverse manipulation tasks without task-specific training, but remain too slow for practical deployment: a single episode often takes tens of minutes, with roughly 80% of total time spent in single-stream token decoding. Optimizing the agent harness alone cannot deliver deployable speed without dedicated low-latency serving. We therefore co-design both the accelerator and the agent harness around this memory-bandwidth bottleneck. On the chip side, we design RUAcc-3D, a realizable 3D-stacked accelerator placing DRAM directly above 128"
+  },
+  {
+   "id": "arxiv:2612.11134",
+   "title": "Enhancing Structural Fitness Evaluation Fidelity in LLM-driven Automated Heuristic Design via Affordable Parameter Optimization",
+   "url": "https://arxiv.org/abs/2612.11134",
+   "published": "2026-12-07T13:58:15+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Existing Large Language Model-driven Heuristic Design (LHD) frameworks typically evaluate generated heuristics using the default parameters embedded within the generated code. We identify a key flaw in this evaluation practice: unoptimized parameters distort the structural fitness evaluation of candidate heuristics, triggering rank inversions that misdirect the search process. While integrating in-the-loop parameter optimization (PO) effectively mitigates this evaluation distortion, it creates prohibitive computational overhead due to the extensive evaluations required. To address this efficie"
+  },
+  {
+   "id": "gh:clickhouse/clickhouse@v26.8.58.3-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.58.3-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.58.3-lts",
+   "published": "2026-12-07T15:29:38+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.11350",
+   "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+   "url": "https://arxiv.org/abs/2612.11350",
+   "published": "2026-12-07T15:54:42+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown promising results in fuzzing, most LLM-based and agentic fuzzers still either require customized fuzzing workflows or rely on traditional AFL-style fuzzing engines as an integral component. In this paper, we ask: how do modern coding agents perform on fully autonomous software fuzzing? To this end, we build SWE-Fuzz, a s"
   },
   {
    "id": "arxiv:2612.11350",
@@ -400,6 +641,22 @@
    "excerpt": "A longstanding theme in the design of index data structures is specialization: exploiting properties of the workload, dataset, and operating environment to achieve better performance. However, most existing index structures only specialize within constrained human-defined design spaces (e.g., fitting CDF models in learned indexes, or selecting node sizes in an adaptive radix tree). Recent advances in large language models (LLMs) offer an opportunity to take this specialization to the extreme: can we automatically synthesize an entire index implementation tailored to an individual dataset? We p"
   },
   {
+   "id": "arxiv:2612.11660",
+   "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+   "url": "https://arxiv.org/abs/2612.11660",
+   "published": "2026-12-07T18:46:04+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, the interaction design of deploying such pipelines to users remains under-examined. Based on analysis of 10 deployed systems and contextual interviews with 6 practitioners, we constructed an interaction design space of 6 layers and 16 dimensions. To make the space concrete, relatable, and actionable, we designed a self-grounded runnable probe that automatically generates a webs"
+  },
+  {
    "id": "arxiv:2612.11688",
    "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
    "url": "https://arxiv.org/abs/2612.11688",
@@ -417,6 +674,23 @@
    "excerpt": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy's execution match by 10.0 points for Claude Sonnet 5.5 and 2.9 for GPT-5.4 (all conditions), and by "
   },
   {
+   "id": "arxiv:2612.11906",
+   "title": "LLM Evaluation Discrepancies and How to Prevent Them",
+   "url": "https://arxiv.org/abs/2612.11906",
+   "published": "2026-12-07T19:00:05+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "A benchmark score means little without the procedure that produced it. Yet as scores are reproduced, republished, and cited across public sources, the procedures behind them are often lost. We harmonize 46,559 evaluation records from 12 public sources, covering 7,398 models and 1,954 benchmarks, and audit what procedural information they retain. The most consequential fields are also among the least documented: no source records the scoring mode as a field, and none of the ten leaderboard interfaces identifies the evaluation harness. This missing information makes score discrepancies across so"
+  },
+  {
    "id": "url:https://www.interconnects.ai/p/rsis-human-factors",
    "title": "RSI's human factors",
    "url": "https://www.interconnects.ai/p/rsis-human-factors",
@@ -432,6 +706,22 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "How human emotions, organizations, and contributions are under-appreciated by the AI industry."
+  },
+  {
+   "id": "arxiv:2612.12143",
+   "title": "Let Code Measure, Let the LLM Explain: Answering Kernel Trace Questions with TraceAssist",
+   "url": "https://arxiv.org/abs/2612.12143",
+   "published": "2026-12-07T22:08:07+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Engineers at Ciena diagnose slow and stuck programs from Linux kernel traces. Reading a trace takes expertise, and a trace is far too large and too interleaved for a large language model (LLM) to read: a model that sees only part of it declines to answer or reports a problem that is not there, and a false alarm costs an engineer hours. We present TraceAssist, an assistant inside Trace Compass in which code measures and the LLM explains. Analyzers compute measured findings from the whole trace; the LLM makes only small decisions that code checks, writes the answer from the findings alone, and o"
   }
  ],
  "sources": {
@@ -467,16 +757,10 @@
    "newest": "2026-12-21T03:11:15+00:00",
    "frozen": false
   },
-  "ae_roundup": {
-   "ok": true,
-   "kept": 0,
-   "returned": 20,
-   "oldest": "2026-05-10T15:00:58+00:00",
-   "newest": "2026-10-30T13:02:53+00:00",
-   "frozen": true
-  },
   "import_ai": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://importai.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "interconnects": {
    "ok": true,
@@ -511,7 +795,9 @@
    "frozen": false
   },
   "addy_osmani": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://addyo.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "pragmatic_engineer": {
    "ok": true,
@@ -521,14 +807,15 @@
    "newest": "2026-12-22T15:35:03+00:00",
    "frozen": false
   },
-  "blef": {
-   "ok": false
-  },
   "seattle_data_guy": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://seattledataguy.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "joe_reis": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://joereis.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "dbt_blog": {
    "ok": true,
@@ -603,10 +890,14 @@
    "frozen": true
   },
   "doordash_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://careersatdoordash.com/engineering-blog/",
+   "why": "No working feed (403); page has no feed link"
   },
   "uber_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.uber.com/blog/engineering/",
+   "why": "Feed refused (406)"
   },
   "ramp_eng": {
    "ok": true,
@@ -634,50 +925,50 @@
   },
   "gh_clickhouse": {
    "ok": true,
-   "kept": 2,
-   "returned": 10,
-   "oldest": "2026-12-21T13:27:34+00:00",
-   "newest": "2026-12-22T19:07:34+00:00",
+   "kept": 16,
+   "returned": 100,
+   "oldest": "2026-11-28T13:45:17+00:00",
+   "newest": "2026-12-22T18:46:13+00:00",
    "frozen": false
   },
   "gh_dbt_core": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2026-10-14T07:41:52+00:00",
-   "newest": "2026-12-03T09:56:17+00:00",
+   "returned": 100,
+   "oldest": "2025-08-07T21:54:11+00:00",
+   "newest": "2026-12-03T09:55:57+00:00",
    "frozen": false
   },
   "gh_dagster": {
    "ok": true,
    "kept": 3,
-   "returned": 10,
-   "oldest": "2026-10-09T23:16:45+00:00",
-   "newest": "2026-12-18T23:10:13+00:00",
+   "returned": 100,
+   "oldest": "2025-01-29T21:46:04+00:00",
+   "newest": "2026-12-18T23:05:01+00:00",
    "frozen": false
   },
   "gh_freqtrade": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2026-03-30T17:13:11+00:00",
+   "returned": 100,
+   "oldest": "2019-08-28T17:27:27+00:00",
    "newest": "2026-11-30T18:34:08+00:00",
    "frozen": false
   },
   "gh_hummingbot": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2025-09-24T06:09:29+00:00",
+   "returned": 100,
+   "oldest": "2019-07-29T19:10:53+00:00",
    "newest": "2026-11-18T13:37:49+00:00",
    "frozen": true
   },
   "gh_jesse": {
    "ok": true,
-   "kept": 3,
-   "returned": 10,
-   "oldest": "2026-11-03T14:41:46+00:00",
-   "newest": "2026-12-18T16:19:20+00:00",
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
    "frozen": false
   },
   "gh_freqtrade_mcp": {
@@ -706,10 +997,11 @@
   },
   "arxiv_se_agents": {
    "ok": true,
-   "kept": 150,
-   "returned": 150,
-   "oldest": "2026-12-09T10:36:33+00:00",
+   "kept": 177,
+   "returned": 177,
+   "oldest": "2026-12-07T00:56:15+00:00",
    "newest": "2026-12-21T18:53:11+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_ai_agents": {
@@ -718,6 +1010,7 @@
    "returned": 89,
    "oldest": "2026-12-07T08:41:15+00:00",
    "newest": "2026-12-21T16:21:22+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_db": {
@@ -726,6 +1019,7 @@
    "returned": 27,
    "oldest": "2026-12-07T02:15:47+00:00",
    "newest": "2026-12-21T01:13:14+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_qfin": {
@@ -734,6 +1028,7 @@
    "returned": 1,
    "oldest": "2026-12-11T20:07:22+00:00",
    "newest": "2026-12-11T20:07:22+00:00",
+   "capped": false,
    "frozen": false
   },
   "lobsters": {
@@ -745,55 +1040,29 @@
    "frozen": false
   },
   "reddit_localllama": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
   },
   "reddit_dataeng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/dataengineering/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
   },
   "reddit_algotrading": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/algotrading/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "arxiv_trading": {
+   "ok": true,
+   "kept": 11,
+   "returned": 11,
+   "oldest": "2026-12-09T02:30:12+00:00",
+   "newest": "2026-12-21T08:40:23+00:00",
+   "capped": false,
+   "frozen": false
   }
  },
- "errors": [
-  {
-   "source": "import_ai",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "addy_osmani",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "blef",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "source": "seattle_data_guy",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "joe_reis",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "doordash_eng",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "uber_eng",
-   "error": "HTTPError: HTTP Error 406: Not Acceptable"
-  },
-  {
-   "source": "reddit_localllama",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "reddit_dataeng",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "reddit_algotrading",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ]
+ "errors": []
 }

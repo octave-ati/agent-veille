@@ -1,8 +1,8 @@
 {
  "date": "2026-12-08",
  "mode": "backfill",
- "generated_at": "2026-12-22T19:52:37.229814+00:00",
- "votes_observed_at": "2026-12-22T19:52:37.229814+00:00",
+ "generated_at": "2026-12-22T19:56:56.093682+00:00",
+ "votes_observed_at": "2026-12-22T19:56:56.093682+00:00",
  "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
  "items": [
   {
@@ -159,6 +159,22 @@
    "title": "Coding Agents (Don't) Adhere to Process Requirements",
    "url": "https://arxiv.org/abs/2612.12229",
    "published": "2026-12-08T00:07:03+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Software development builds on shared processes that turn past experience into guidance for everyday work. For example, reproducing a bug before editing and checking it again after a repair helps developers establish what failed and whether their changes addressed it. As coding agents take over development tasks, they also need to follow the processes specified for their work. Yet current evaluation (e.g., checking a patch against tests) does not establish that the agent followed those processes. This motivates us to conduct a study of such process requirements and agents' adherence to them. W"
+  },
+  {
+   "id": "arxiv:2612.12229",
+   "title": "Coding Agents (Don't) Adhere to Process Requirements",
+   "url": "https://arxiv.org/abs/2612.12229",
+   "published": "2026-12-08T00:07:03+00:00",
    "source_id": "arxiv_ai_agents",
    "source": "arXiv cs.AI and cs.CL agent evaluation",
    "tier": 3,
@@ -185,6 +201,22 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "Consumer agentic health advocacy applications rely on medical ambient AI scribes to faithfully capture the most clinically relevant information from audio recordings. Standard Automatic Speech Recognition metrics like Word Error Rate (WER) treat all errors equally, and does not distinguish clinically benign phrasing variations from critical medical errors that could introduce misleading information to downstream agents and potentially cause harm. We present a pair of LLM-as-a-Judge metrics tailored for clinical conversations: Critical Medical Word Error (CMWE) capturing errors that alter the c"
+  },
+  {
+   "id": "arxiv:2612.12419",
+   "title": "A Typestate-Guided Agent with Multi-Dimensional Kernel Knowledge for Cost-Effective Bug Detection",
+   "url": "https://arxiv.org/abs/2612.12419",
+   "published": "2026-12-08T03:47:36+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Detecting bugs in the Linux kernel remains challenging. Traditional static analysis scales to the entire kernel but often produces false positives because it cannot capture kernel-specific semantic information. LLM-based agents can reason about such information, but applying them to the Linux kernel is expensive and may require processing substantial irrelevant context. We present KernelSleuth, a typestate-guided agent with multi-dimensional kernel knowledge for cost-effective Linux bug detection. It collects information from source code, comments, documentation, and build information to const"
   },
   {
    "id": "arxiv:2612.12444",
@@ -253,6 +285,38 @@
    "excerpt": "An LLM agent is shaped not only by its language model, but also by the harness that runs it: the control logic that decides what context the model sees, which proposed commands are executed, when to call the model again, and when to stop. These decisions are central to long-horizon agent performance, yet existing harnesses are typically hand-engineered or obtained through search over harness programs, and remain fixed after deployment. We introduce HarnessNet, a neural feedback controller that learns the harness while keeping the LLM frozen. At each step, HarnessNet reads the interaction histo"
   },
   {
+   "id": "arxiv:2612.12648",
+   "title": "From LLM Reasoning to Verified Behavior: Execution-Grounded Specification Induction for Compatibility Auditing",
+   "url": "https://arxiv.org/abs/2612.12648",
+   "published": "2026-12-08T07:39:47+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Large language models (LLMs) can reason about software behavior from documentation and source code, but their conclusions are difficult to check when requirements are implicit. In compatibility auditing, test suites encode behavioral expectations in individual tests, while direct LLM auditing can report differences that the systems do not exhibit. We present SysAudit, an LLM-agent framework for execution-grounded specification induction and compatibility auditing. SysAudit independently infers a specification for each implementation, expressing each claim as a condition and an expected observa"
+  },
+  {
+   "id": "arxiv:2612.12651",
+   "title": "Measuring the Mistakes: Evaluating Code Hallucinations in LLMs",
+   "url": "https://arxiv.org/abs/2612.12651",
+   "published": "2026-12-08T07:41:10+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Large Language Models (LLMs) have shown strong capabilities in generating code from natural language, leading to their widespread adoption in modern software development through tools such as GitHub Copilot, Cursor, and Codex. However, these models are prone to generating code that often appears functional but deviates from the user's intended requirement, a phenomenon known as code hallucination. Previous works on code hallucination have primarily examined code generation tasks, leaving other coding tasks underexplored. In this work, we conduct a systematic study of code hallucinations across"
+  },
+  {
    "id": "url:https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
@@ -268,6 +332,39 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+  },
+  {
+   "id": "arxiv:2612.12725",
+   "title": "What Makes an Agent Skill Effective?",
+   "url": "https://arxiv.org/abs/2612.12725",
+   "published": "2026-12-08T08:25:06+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Agent skills, short natural-language documents that a coding agent reads before it begins work, are now distributed publicly in large numbers, yet they are written by intuition, and there is little evidence on which of their parts improve performance. We present a controlled leave-one-out ablation of skill components. For each task, one skill with four sections (procedure, examples, validation and recovery advice) is written, and six conditions are derived from it mechanically: the full skill, four variants that each omit exactly one section, and a no-skill baseline. We evaluate Claude Haiku 4"
+  },
+  {
+   "id": "arxiv:2612.13150",
+   "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+   "url": "https://arxiv.org/abs/2612.13150",
+   "published": "2026-12-08T13:18:06+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative repository search and code inspection. Traditional code retrieval-augmented generation (RAG) must build an index for each repository and update it as code changes, which incurs substantial overhead. Instead, agentic code retrieval commonly runs grep directly on the current working tree, so searches reflect edits without index maintenance. However, grep returns unranked results that can introduce substantial irrelevant context and increase token consumption. We p"
   },
   {
    "id": "url:https://shopify.engineering/rust",
@@ -286,6 +383,22 @@
    "excerpt": "How we took a fleet of AI agents from 20 passing specs to 80 billion requests a day."
   },
   {
+   "id": "arxiv:2612.13254",
+   "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+   "url": "https://arxiv.org/abs/2612.13254",
+   "published": "2026-12-08T14:17:54+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce Spec2Repo to evaluate the ability of language models to generate code"
+  },
+  {
    "id": "arxiv:2612.13274",
    "title": "Agentic Parsing: Reading CSV Files the Way Humans Do",
    "url": "https://arxiv.org/abs/2612.13274",
@@ -301,6 +414,39 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "CSV parsing typically works as follows: infer a dialect, identify a header, and decode records. However, real-world CSV files routinely violate the structural assumptions underlying this abstraction. Metadata blocks, hierarchical headers, schema drift, footnotes, and combinations of these errors break the CSV structure and lead to semantically incorrect tables. We therefore re-envision CSV parsing as a semantic reconstruction task: recovering the relational table implied by the evidence contained within a file. To this end, we introduce CSVStorm, a benchmark comprising 68 CSV files with realis"
+  },
+  {
+   "id": "gh:clickhouse/clickhouse@v26.8.59.11-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.59.11-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.59.11-lts",
+   "published": "2026-12-08T15:04:12+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.13801",
+   "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+   "url": "https://arxiv.org/abs/2612.13801",
+   "published": "2026-12-08T16:46:40+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency -- accepted work per unit of scarce resource under a non-inferiority quality gate -- across three human-centered layers: Token Efficiency (eliminating quadratic context re-reading), Attention Efficiency (fre"
   },
   {
    "id": "arxiv:2612.13801",
@@ -452,16 +598,10 @@
    "newest": "2026-12-21T03:11:15+00:00",
    "frozen": false
   },
-  "ae_roundup": {
-   "ok": true,
-   "kept": 0,
-   "returned": 20,
-   "oldest": "2026-05-10T15:00:58+00:00",
-   "newest": "2026-10-30T13:02:53+00:00",
-   "frozen": true
-  },
   "import_ai": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://importai.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "interconnects": {
    "ok": true,
@@ -496,7 +636,9 @@
    "frozen": false
   },
   "addy_osmani": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://addyo.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "pragmatic_engineer": {
    "ok": true,
@@ -506,14 +648,15 @@
    "newest": "2026-12-22T15:35:03+00:00",
    "frozen": false
   },
-  "blef": {
-   "ok": false
-  },
   "seattle_data_guy": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://seattledataguy.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "joe_reis": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://joereis.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "dbt_blog": {
    "ok": true,
@@ -588,10 +731,14 @@
    "frozen": true
   },
   "doordash_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://careersatdoordash.com/engineering-blog/",
+   "why": "No working feed (403); page has no feed link"
   },
   "uber_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.uber.com/blog/engineering/",
+   "why": "Feed refused (406)"
   },
   "ramp_eng": {
    "ok": true,
@@ -619,50 +766,50 @@
   },
   "gh_clickhouse": {
    "ok": true,
-   "kept": 2,
-   "returned": 10,
-   "oldest": "2026-12-21T13:27:34+00:00",
-   "newest": "2026-12-22T19:07:34+00:00",
+   "kept": 16,
+   "returned": 100,
+   "oldest": "2026-11-28T13:45:17+00:00",
+   "newest": "2026-12-22T18:46:13+00:00",
    "frozen": false
   },
   "gh_dbt_core": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2026-10-14T07:41:52+00:00",
-   "newest": "2026-12-03T09:56:17+00:00",
+   "returned": 100,
+   "oldest": "2025-08-07T21:54:11+00:00",
+   "newest": "2026-12-03T09:55:57+00:00",
    "frozen": false
   },
   "gh_dagster": {
    "ok": true,
    "kept": 3,
-   "returned": 10,
-   "oldest": "2026-10-09T23:16:45+00:00",
-   "newest": "2026-12-18T23:10:13+00:00",
+   "returned": 100,
+   "oldest": "2025-01-29T21:46:04+00:00",
+   "newest": "2026-12-18T23:05:01+00:00",
    "frozen": false
   },
   "gh_freqtrade": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2026-03-30T17:13:11+00:00",
+   "returned": 100,
+   "oldest": "2019-08-28T17:27:27+00:00",
    "newest": "2026-11-30T18:34:08+00:00",
    "frozen": false
   },
   "gh_hummingbot": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2025-09-24T06:09:29+00:00",
+   "returned": 100,
+   "oldest": "2019-07-29T19:10:53+00:00",
    "newest": "2026-11-18T13:37:49+00:00",
    "frozen": true
   },
   "gh_jesse": {
    "ok": true,
-   "kept": 3,
-   "returned": 10,
-   "oldest": "2026-11-03T14:41:46+00:00",
-   "newest": "2026-12-18T16:19:20+00:00",
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
    "frozen": false
   },
   "gh_freqtrade_mcp": {
@@ -691,10 +838,11 @@
   },
   "arxiv_se_agents": {
    "ok": true,
-   "kept": 150,
-   "returned": 150,
-   "oldest": "2026-12-09T10:36:33+00:00",
+   "kept": 177,
+   "returned": 177,
+   "oldest": "2026-12-07T00:56:15+00:00",
    "newest": "2026-12-21T18:53:11+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_ai_agents": {
@@ -703,6 +851,7 @@
    "returned": 89,
    "oldest": "2026-12-07T08:41:15+00:00",
    "newest": "2026-12-21T16:21:22+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_db": {
@@ -711,6 +860,7 @@
    "returned": 27,
    "oldest": "2026-12-07T02:15:47+00:00",
    "newest": "2026-12-21T01:13:14+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_qfin": {
@@ -719,6 +869,7 @@
    "returned": 1,
    "oldest": "2026-12-11T20:07:22+00:00",
    "newest": "2026-12-11T20:07:22+00:00",
+   "capped": false,
    "frozen": false
   },
   "lobsters": {
@@ -730,55 +881,29 @@
    "frozen": false
   },
   "reddit_localllama": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
   },
   "reddit_dataeng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/dataengineering/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
   },
   "reddit_algotrading": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/algotrading/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "arxiv_trading": {
+   "ok": true,
+   "kept": 11,
+   "returned": 11,
+   "oldest": "2026-12-09T02:30:12+00:00",
+   "newest": "2026-12-21T08:40:23+00:00",
+   "capped": false,
+   "frozen": false
   }
  },
- "errors": [
-  {
-   "source": "import_ai",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "addy_osmani",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "blef",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "source": "seattle_data_guy",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "joe_reis",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "doordash_eng",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "uber_eng",
-   "error": "HTTPError: HTTP Error 406: Not Acceptable"
-  },
-  {
-   "source": "reddit_localllama",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "reddit_dataeng",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "reddit_algotrading",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ]
+ "errors": []
 }

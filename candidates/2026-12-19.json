@@ -1,8 +1,8 @@
 {
  "date": "2026-12-19",
  "mode": "backfill",
- "generated_at": "2026-12-22T19:52:37.229814+00:00",
- "votes_observed_at": "2026-12-22T19:52:37.229814+00:00",
+ "generated_at": "2026-12-22T19:56:56.093682+00:00",
+ "votes_observed_at": "2026-12-22T19:56:56.093682+00:00",
  "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
  "items": [
   {
@@ -81,7 +81,7 @@
     "B"
    ],
    "votes": 116,
-   "comments": 31,
+   "comments": 32,
    "discussion_url": "https://news.ycombinator.com/item?id=50967147",
    "excerpt": ""
   },
@@ -151,6 +151,38 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "Why do coding agents that saturate single-issue benchmarks drift over months of maintenance? We pair a single-practitioner study over 15 active months (18.44 GiB of Cursor, Claude Code, Codex, and Antigravity traces, N = 28 projects) with 210 controlled multi-repository runs and examine this gap through the verification-stopping asymmetry: harnesses return local execution errors automatically, yet stop once a model claims open-world completeness. In the field, 79.63% of surviving code files remain uncommitted (92.96% of LOC in two workspaces), and 3/16 tested projects contain 222 read_text()/m"
+  },
+  {
+   "id": "arxiv:2612.31948",
+   "title": "How Much Do You Earn as a Stock Trader? Investment Performance, Trading Costs, and the Implicit Wage of Individual Investors",
+   "url": "https://arxiv.org/abs/2612.31948",
+   "published": "2026-12-19T04:57:09+00:00",
+   "source_id": "arxiv_trading",
+   "source": "arXiv LLM and RL trading agents",
+   "tier": 3,
+   "topics": [
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "People who trade their own stocks supply both the capital and the labor. How much do they earn for the work? We compare what an investor ends up with after expenses with what she would have had by leaving her investments alone. Dividing the difference by the additional hours spent on trading gives her implicit hourly wage. Published studies using brokerage records can compare investment outcomes, but the records do not show how many hours investors worked. We use simulations to examine what those hours might pay under different assumptions about forecasting ability, trading costs, and trading "
+  },
+  {
+   "id": "arxiv:2612.32000",
+   "title": "TradeFL: Coordinating Resource Trade-offs in Federated Edge Systems",
+   "url": "https://arxiv.org/abs/2612.32000",
+   "published": "2026-12-19T06:13:56+00:00",
+   "source_id": "arxiv_trading",
+   "source": "arXiv LLM and RL trading agents",
+   "tier": 3,
+   "topics": [
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Federated edge systems combine decisions about client participation, model adaptation, and execution placement, but independently optimized decisions can conflict over shared memory, compute, energy, and network capacity. We present TradeFL, a runtime that coordinates these decisions through a common interface describing their resource demands, dependencies, and mandatory requirements. TradeFL combines compatible alternatives, rejects those predicted to violate resource or deployment constraints, and ranks the remainder by expected utility minus dynamically priced resource cost. After executio"
   },
   {
    "id": "url:https://latent.space/p/ainews-gpt-live-1-2",
@@ -269,6 +301,23 @@
    "excerpt": "Large language model-based coding agents resolve repository-level software engineering tasks through long-horizon autonomous execution. During such executions, they are prone to process defects that undermine both task resolution and the value of the resulting trajectories as training data. Human developers already mitigate such defects by intervening at runtime, but manual intervention is difficult to scale. To automate and scale it, we can introduce dedicated sub-agents to monitor the rollout, diagnose process defects, and perform remediations. A straightforward remediation is to inject a gu"
   },
   {
+   "id": "gh:clickhouse/clickhouse@v26.8.70.13-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.70.13-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.70.13-lts",
+   "published": "2026-12-19T15:51:34+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
    "id": "arxiv:2612.32574",
    "title": "IRCOMPASS: LLVM Pass Optimization through Hierarchical Agents and IR Reanalysis",
    "url": "https://arxiv.org/abs/2612.32574",
@@ -368,16 +417,10 @@
    "newest": "2026-12-21T03:11:15+00:00",
    "frozen": false
   },
-  "ae_roundup": {
-   "ok": true,
-   "kept": 0,
-   "returned": 20,
-   "oldest": "2026-05-10T15:00:58+00:00",
-   "newest": "2026-10-30T13:02:53+00:00",
-   "frozen": true
-  },
   "import_ai": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://importai.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "interconnects": {
    "ok": true,
@@ -412,7 +455,9 @@
    "frozen": false
   },
   "addy_osmani": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://addyo.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "pragmatic_engineer": {
    "ok": true,
@@ -422,14 +467,15 @@
    "newest": "2026-12-22T15:35:03+00:00",
    "frozen": false
   },
-  "blef": {
-   "ok": false
-  },
   "seattle_data_guy": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://seattledataguy.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "joe_reis": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://joereis.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "dbt_blog": {
    "ok": true,
@@ -504,10 +550,14 @@
    "frozen": true
   },
   "doordash_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://careersatdoordash.com/engineering-blog/",
+   "why": "No working feed (403); page has no feed link"
   },
   "uber_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.uber.com/blog/engineering/",
+   "why": "Feed refused (406)"
   },
   "ramp_eng": {
    "ok": true,
@@ -535,50 +585,50 @@
   },
   "gh_clickhouse": {
    "ok": true,
-   "kept": 2,
-   "returned": 10,
-   "oldest": "2026-12-21T13:27:34+00:00",
-   "newest": "2026-12-22T19:07:34+00:00",
+   "kept": 16,
+   "returned": 100,
+   "oldest": "2026-11-28T13:45:17+00:00",
+   "newest": "2026-12-22T18:46:13+00:00",
    "frozen": false
   },
   "gh_dbt_core": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2026-10-14T07:41:52+00:00",
-   "newest": "2026-12-03T09:56:17+00:00",
+   "returned": 100,
+   "oldest": "2025-08-07T21:54:11+00:00",
+   "newest": "2026-12-03T09:55:57+00:00",
    "frozen": false
   },
   "gh_dagster": {
    "ok": true,
    "kept": 3,
-   "returned": 10,
-   "oldest": "2026-10-09T23:16:45+00:00",
-   "newest": "2026-12-18T23:10:13+00:00",
+   "returned": 100,
+   "oldest": "2025-01-29T21:46:04+00:00",
+   "newest": "2026-12-18T23:05:01+00:00",
    "frozen": false
   },
   "gh_freqtrade": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2026-03-30T17:13:11+00:00",
+   "returned": 100,
+   "oldest": "2019-08-28T17:27:27+00:00",
    "newest": "2026-11-30T18:34:08+00:00",
    "frozen": false
   },
   "gh_hummingbot": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2025-09-24T06:09:29+00:00",
+   "returned": 100,
+   "oldest": "2019-07-29T19:10:53+00:00",
    "newest": "2026-11-18T13:37:49+00:00",
    "frozen": true
   },
   "gh_jesse": {
    "ok": true,
-   "kept": 3,
-   "returned": 10,
-   "oldest": "2026-11-03T14:41:46+00:00",
-   "newest": "2026-12-18T16:19:20+00:00",
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
    "frozen": false
   },
   "gh_freqtrade_mcp": {
@@ -607,10 +657,11 @@
   },
   "arxiv_se_agents": {
    "ok": true,
-   "kept": 150,
-   "returned": 150,
-   "oldest": "2026-12-09T10:36:33+00:00",
+   "kept": 177,
+   "returned": 177,
+   "oldest": "2026-12-07T00:56:15+00:00",
    "newest": "2026-12-21T18:53:11+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_ai_agents": {
@@ -619,6 +670,7 @@
    "returned": 89,
    "oldest": "2026-12-07T08:41:15+00:00",
    "newest": "2026-12-21T16:21:22+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_db": {
@@ -627,6 +679,7 @@
    "returned": 27,
    "oldest": "2026-12-07T02:15:47+00:00",
    "newest": "2026-12-21T01:13:14+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_qfin": {
@@ -635,6 +688,7 @@
    "returned": 1,
    "oldest": "2026-12-11T20:07:22+00:00",
    "newest": "2026-12-11T20:07:22+00:00",
+   "capped": false,
    "frozen": false
   },
   "lobsters": {
@@ -646,55 +700,29 @@
    "frozen": false
   },
   "reddit_localllama": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
   },
   "reddit_dataeng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/dataengineering/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
   },
   "reddit_algotrading": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/algotrading/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "arxiv_trading": {
+   "ok": true,
+   "kept": 11,
+   "returned": 11,
+   "oldest": "2026-12-09T02:30:12+00:00",
+   "newest": "2026-12-21T08:40:23+00:00",
+   "capped": false,
+   "frozen": false
   }
  },
- "errors": [
-  {
-   "source": "import_ai",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "addy_osmani",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "blef",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "source": "seattle_data_guy",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "joe_reis",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "doordash_eng",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "uber_eng",
-   "error": "HTTPError: HTTP Error 406: Not Acceptable"
-  },
-  {
-   "source": "reddit_localllama",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "reddit_dataeng",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "reddit_algotrading",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ]
+ "errors": []
 }

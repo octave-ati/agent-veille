@@ -1,8 +1,8 @@
 {
  "date": "2026-12-10",
  "mode": "backfill",
- "generated_at": "2026-12-22T19:52:37.229814+00:00",
- "votes_observed_at": "2026-12-22T19:52:37.229814+00:00",
+ "generated_at": "2026-12-22T19:56:56.093682+00:00",
+ "votes_observed_at": "2026-12-22T19:56:56.093682+00:00",
  "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
  "items": [
   {
@@ -500,6 +500,23 @@
    "excerpt": ""
   },
   {
+   "id": "gh:clickhouse/clickhouse@v26.8.61.11-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.61.11-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.61.11-lts",
+   "published": "2026-12-10T11:34:15+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
    "id": "url:https://openai.com/policies/au-privacy-information",
    "title": "Additional privacy information for Australian users",
    "url": "https://openai.com/policies/au-privacy-information",
@@ -634,6 +651,23 @@
    "excerpt": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation"
   },
   {
+   "id": "arxiv:2612.32070",
+   "title": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
+   "url": "https://arxiv.org/abs/2612.32070",
+   "published": "2026-12-10T16:30:10+00:00",
+   "source_id": "arxiv_trading",
+   "source": "arXiv LLM and RL trading agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Economists know little about how AI agents form prices. Yet developers are releasing millions of agents to engage in various forms of exchange across the web. To study these new agentic markets, we need some basis for modeling their behavior. We propose a harness that lets us compare AI agents' behavior with that of zero-intelligence traders under the same conditions. We start from them because they make clear that institutional rules determine much of market behavior. One of our core questions is whether rules similarly determine AI agent behavior. Most of the rationality in zero-intelligence"
+  },
+  {
    "id": "url:https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
    "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
@@ -670,7 +704,7 @@
    "id": "gh:dagster-io/dagster@1.13.33",
    "title": "dagster-io/dagster 1.13.33 (core) / 0.29.33 (libraries)",
    "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.33",
-   "published": "2026-12-10T17:46:55+00:00",
+   "published": "2026-12-10T17:41:41+00:00",
    "source_id": "gh_dagster",
    "source": "Dagster releases",
    "tier": 2,
@@ -681,7 +715,7 @@
    "votes": null,
    "comments": null,
    "discussion_url": null,
-   "excerpt": "New Improved the performance of asset backfill ticks and run submission, which now make fewer database queries per run. Dagster no longer reloads a run from the database after most run status changes. (Thanks, @HynekBlaha !) [dg] dg list components now lists the components from dagster-census , dagster-databricks , dagster-omni , dagster-polytomic , dagster-sigma and dagster-tableau . [ui] The asset catalog no longer polls for asset records that have no current definition. They now refresh when the page reloads, or every 10 minutes. [helm] Deployments in the Dagster Helm chart now accept a pri"
+   "excerpt": "### New - Improved the performance of asset backfill ticks and run submission, which now make fewer database queries per run. - Dagster no longer reloads a run from the database after most run status changes. (Thanks, [@HynekBlaha](https://github.com/HynekBlaha)!) - [dg] `dg list components` now lists the components from `dagster-census`, `dagster-databricks`, `dagster-omni`, `dagster-polytomic`, `dagster-sigma` and `dagster-tableau`. - [ui] The asset catalog no longer polls for asset records that have no current definition. They now refresh when the page reloads, or every 10 minutes. - [helm]"
   },
   {
    "id": "arxiv:2612.17228",
@@ -817,16 +851,10 @@
    "newest": "2026-12-21T03:11:15+00:00",
    "frozen": false
   },
-  "ae_roundup": {
-   "ok": true,
-   "kept": 0,
-   "returned": 20,
-   "oldest": "2026-05-10T15:00:58+00:00",
-   "newest": "2026-10-30T13:02:53+00:00",
-   "frozen": true
-  },
   "import_ai": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://importai.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "interconnects": {
    "ok": true,
@@ -861,7 +889,9 @@
    "frozen": false
   },
   "addy_osmani": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://addyo.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "pragmatic_engineer": {
    "ok": true,
@@ -871,14 +901,15 @@
    "newest": "2026-12-22T15:35:03+00:00",
    "frozen": false
   },
-  "blef": {
-   "ok": false
-  },
   "seattle_data_guy": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://seattledataguy.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "joe_reis": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://joereis.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "dbt_blog": {
    "ok": true,
@@ -953,10 +984,14 @@
    "frozen": true
   },
   "doordash_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://careersatdoordash.com/engineering-blog/",
+   "why": "No working feed (403); page has no feed link"
   },
   "uber_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.uber.com/blog/engineering/",
+   "why": "Feed refused (406)"
   },
   "ramp_eng": {
    "ok": true,
@@ -984,50 +1019,50 @@
   },
   "gh_clickhouse": {
    "ok": true,
-   "kept": 2,
-   "returned": 10,
-   "oldest": "2026-12-21T13:27:34+00:00",
-   "newest": "2026-12-22T19:07:34+00:00",
+   "kept": 16,
+   "returned": 100,
+   "oldest": "2026-11-28T13:45:17+00:00",
+   "newest": "2026-12-22T18:46:13+00:00",
    "frozen": false
   },
   "gh_dbt_core": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2026-10-14T07:41:52+00:00",
-   "newest": "2026-12-03T09:56:17+00:00",
+   "returned": 100,
+   "oldest": "2025-08-07T21:54:11+00:00",
+   "newest": "2026-12-03T09:55:57+00:00",
    "frozen": false
   },
   "gh_dagster": {
    "ok": true,
    "kept": 3,
-   "returned": 10,
-   "oldest": "2026-10-09T23:16:45+00:00",
-   "newest": "2026-12-18T23:10:13+00:00",
+   "returned": 100,
+   "oldest": "2025-01-29T21:46:04+00:00",
+   "newest": "2026-12-18T23:05:01+00:00",
    "frozen": false
   },
   "gh_freqtrade": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2026-03-30T17:13:11+00:00",
+   "returned": 100,
+   "oldest": "2019-08-28T17:27:27+00:00",
    "newest": "2026-11-30T18:34:08+00:00",
    "frozen": false
   },
   "gh_hummingbot": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2025-09-24T06:09:29+00:00",
+   "returned": 100,
+   "oldest": "2019-07-29T19:10:53+00:00",
    "newest": "2026-11-18T13:37:49+00:00",
    "frozen": true
   },
   "gh_jesse": {
    "ok": true,
-   "kept": 3,
-   "returned": 10,
-   "oldest": "2026-11-03T14:41:46+00:00",
-   "newest": "2026-12-18T16:19:20+00:00",
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
    "frozen": false
   },
   "gh_freqtrade_mcp": {
@@ -1056,10 +1091,11 @@
   },
   "arxiv_se_agents": {
    "ok": true,
-   "kept": 150,
-   "returned": 150,
-   "oldest": "2026-12-09T10:36:33+00:00",
+   "kept": 177,
+   "returned": 177,
+   "oldest": "2026-12-07T00:56:15+00:00",
    "newest": "2026-12-21T18:53:11+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_ai_agents": {
@@ -1068,6 +1104,7 @@
    "returned": 89,
    "oldest": "2026-12-07T08:41:15+00:00",
    "newest": "2026-12-21T16:21:22+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_db": {
@@ -1076,6 +1113,7 @@
    "returned": 27,
    "oldest": "2026-12-07T02:15:47+00:00",
    "newest": "2026-12-21T01:13:14+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_qfin": {
@@ -1084,6 +1122,7 @@
    "returned": 1,
    "oldest": "2026-12-11T20:07:22+00:00",
    "newest": "2026-12-11T20:07:22+00:00",
+   "capped": false,
    "frozen": false
   },
   "lobsters": {
@@ -1095,55 +1134,29 @@
    "frozen": false
   },
   "reddit_localllama": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
   },
   "reddit_dataeng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/dataengineering/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
   },
   "reddit_algotrading": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/algotrading/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "arxiv_trading": {
+   "ok": true,
+   "kept": 11,
+   "returned": 11,
+   "oldest": "2026-12-09T02:30:12+00:00",
+   "newest": "2026-12-21T08:40:23+00:00",
+   "capped": false,
+   "frozen": false
   }
  },
- "errors": [
-  {
-   "source": "import_ai",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "addy_osmani",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "blef",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "source": "seattle_data_guy",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "joe_reis",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "doordash_eng",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "uber_eng",
-   "error": "HTTPError: HTTP Error 406: Not Acceptable"
-  },
-  {
-   "source": "reddit_localllama",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "reddit_dataeng",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "reddit_algotrading",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ]
+ "errors": []
 }

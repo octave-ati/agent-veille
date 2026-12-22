@@ -1,8 +1,8 @@
 {
  "date": "2026-12-15",
  "mode": "backfill",
- "generated_at": "2026-12-22T19:52:37.229814+00:00",
- "votes_observed_at": "2026-12-22T19:52:37.229814+00:00",
+ "generated_at": "2026-12-22T19:56:56.093682+00:00",
+ "votes_observed_at": "2026-12-22T19:56:56.093682+00:00",
  "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
  "items": [
   {
@@ -694,6 +694,23 @@
    "excerpt": "A benchmark grader is a verifier: every reported success is a claim the grader certified. For tool-using agents scored by deterministic checks on a final state, a checker that examines too little of that state turns some wrong outcomes into reported successes, and those hide among the passes. We report an audit of one such grader on an 800-scenario benchmark for non-linear video editing, conducted during benchmark development after the evaluation runs had been collected. The audit modifies stored reference trajectories in five ways and asks whether the grader still passes them; a modification "
   },
   {
+   "id": "gh:clickhouse/clickhouse@v26.8.66.20-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.66.20-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.66.20-lts",
+   "published": "2026-12-15T15:01:18+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
    "id": "arxiv:2612.24625",
    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
    "url": "https://arxiv.org/abs/2612.24625",
@@ -878,6 +895,23 @@
    "excerpt": "An agent update can pass fresh-start tests yet attach saved research to the wrong request when an interrupted workflow resumes. We investigate this failure using native LangGraph checkpoints, two research applications, and fixed model and service responses. In Open Deep Research, changing dispatch order preserves fresh behavior but misassigns research during partial recovery. The parent attaches valid tool-call identifiers after recovering the wrong child results, so checking those identifiers misses the error. Across five dispatch reorderings and six partial-completion patterns in one three-t"
   },
   {
+   "id": "gh:dagster-io/dagster@1.13.34",
+   "title": "dagster-io/dagster 1.13.34 (core) / 0.29.34 (libraries)",
+   "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.34",
+   "published": "2026-12-15T19:43:42+00:00",
+   "source_id": "gh_dagster",
+   "source": "Dagster releases",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "### New - [ui] The Tokens tab and the Provisioning page now show when each token was last used. ### Security - Fixed an issue in `dagster-cloud`, `dagster-cloud-cli`, `dagster-dg-cli`, and `dagster-rest-resources` where short-lived presigned Amazon S3 URLs could appear in logs and error messages when certain file transfers failed or were retried. See the following security advisories for affected versions, potential impact, and upgrade instructions: - [GHSA-qvwh-82p5-wch3](https://github.com/dagster-io/dagster/security/advisories/GHSA-qvwh-82p5-wch3) — Dagster+ Serverless workflows (High). - ["
+  },
+  {
    "id": "url:https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes",
    "title": "A deep-dive into exactly-once ingestion in Kafka ClickPipes",
    "url": "https://clickhouse.com/blog/a-deep-dive-into-exactly-once-ingestion-in-kafka-clickpipes",
@@ -926,23 +960,6 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "Agent performance increasingly depends on the harness that surrounds a language model, and a recent position holds that hand-designed harness presets are a crutch for weak models that strong models will outgrow. Many organisations, however, must run small language models locally, on commodity CPUs, against proprietary data whose schema and semantics no pretrained model has seen. We argue that in this regime the crutch is the point: harness engineering is a deliberate capacity substitute that moves every decision with a deterministic specification out of the model and into inspectable software."
-  },
-  {
-   "id": "gh:dagster-io/dagster@1.13.34",
-   "title": "dagster-io/dagster 1.13.34 (core) / 0.29.34 (libraries)",
-   "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.34",
-   "published": "2026-12-15T21:37:14+00:00",
-   "source_id": "gh_dagster",
-   "source": "Dagster releases",
-   "tier": 2,
-   "topics": [
-    "C",
-    "E"
-   ],
-   "votes": null,
-   "comments": null,
-   "discussion_url": null,
-   "excerpt": "New [ui] The Tokens tab and the Provisioning page now show when each token was last used. Security Fixed an issue in dagster-cloud , dagster-cloud-cli , dagster-dg-cli , and dagster-rest-resources where short-lived presigned Amazon S3 URLs could appear in logs and error messages when certain file transfers failed or were retried. See the following security advisories for affected versions, potential impact, and upgrade instructions: GHSA-qvwh-82p5-wch3 — Dagster+ Serverless workflows (High). GHSA-rh7c-vh57-5v55 — Dagster+ Hybrid and Serverless workflows (Medium). Removed the orjson dependency "
   },
   {
    "id": "url:https://latent.space/p/harbor",
@@ -1064,16 +1081,10 @@
    "newest": "2026-12-21T03:11:15+00:00",
    "frozen": false
   },
-  "ae_roundup": {
-   "ok": true,
-   "kept": 0,
-   "returned": 20,
-   "oldest": "2026-05-10T15:00:58+00:00",
-   "newest": "2026-10-30T13:02:53+00:00",
-   "frozen": true
-  },
   "import_ai": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://importai.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "interconnects": {
    "ok": true,
@@ -1108,7 +1119,9 @@
    "frozen": false
   },
   "addy_osmani": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://addyo.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "pragmatic_engineer": {
    "ok": true,
@@ -1118,14 +1131,15 @@
    "newest": "2026-12-22T15:35:03+00:00",
    "frozen": false
   },
-  "blef": {
-   "ok": false
-  },
   "seattle_data_guy": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://seattledataguy.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "joe_reis": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://joereis.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
   },
   "dbt_blog": {
    "ok": true,
@@ -1200,10 +1214,14 @@
    "frozen": true
   },
   "doordash_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://careersatdoordash.com/engineering-blog/",
+   "why": "No working feed (403); page has no feed link"
   },
   "uber_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.uber.com/blog/engineering/",
+   "why": "Feed refused (406)"
   },
   "ramp_eng": {
    "ok": true,
@@ -1231,50 +1249,50 @@
   },
   "gh_clickhouse": {
    "ok": true,
-   "kept": 2,
-   "returned": 10,
-   "oldest": "2026-12-21T13:27:34+00:00",
-   "newest": "2026-12-22T19:07:34+00:00",
+   "kept": 16,
+   "returned": 100,
+   "oldest": "2026-11-28T13:45:17+00:00",
+   "newest": "2026-12-22T18:46:13+00:00",
    "frozen": false
   },
   "gh_dbt_core": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2026-10-14T07:41:52+00:00",
-   "newest": "2026-12-03T09:56:17+00:00",
+   "returned": 100,
+   "oldest": "2025-08-07T21:54:11+00:00",
+   "newest": "2026-12-03T09:55:57+00:00",
    "frozen": false
   },
   "gh_dagster": {
    "ok": true,
    "kept": 3,
-   "returned": 10,
-   "oldest": "2026-10-09T23:16:45+00:00",
-   "newest": "2026-12-18T23:10:13+00:00",
+   "returned": 100,
+   "oldest": "2025-01-29T21:46:04+00:00",
+   "newest": "2026-12-18T23:05:01+00:00",
    "frozen": false
   },
   "gh_freqtrade": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2026-03-30T17:13:11+00:00",
+   "returned": 100,
+   "oldest": "2019-08-28T17:27:27+00:00",
    "newest": "2026-11-30T18:34:08+00:00",
    "frozen": false
   },
   "gh_hummingbot": {
    "ok": true,
    "kept": 0,
-   "returned": 10,
-   "oldest": "2025-09-24T06:09:29+00:00",
+   "returned": 100,
+   "oldest": "2019-07-29T19:10:53+00:00",
    "newest": "2026-11-18T13:37:49+00:00",
    "frozen": true
   },
   "gh_jesse": {
    "ok": true,
-   "kept": 3,
-   "returned": 10,
-   "oldest": "2026-11-03T14:41:46+00:00",
-   "newest": "2026-12-18T16:19:20+00:00",
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
    "frozen": false
   },
   "gh_freqtrade_mcp": {
@@ -1303,10 +1321,11 @@
   },
   "arxiv_se_agents": {
    "ok": true,
-   "kept": 150,
-   "returned": 150,
-   "oldest": "2026-12-09T10:36:33+00:00",
+   "kept": 177,
+   "returned": 177,
+   "oldest": "2026-12-07T00:56:15+00:00",
    "newest": "2026-12-21T18:53:11+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_ai_agents": {
@@ -1315,6 +1334,7 @@
    "returned": 89,
    "oldest": "2026-12-07T08:41:15+00:00",
    "newest": "2026-12-21T16:21:22+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_db": {
@@ -1323,6 +1343,7 @@
    "returned": 27,
    "oldest": "2026-12-07T02:15:47+00:00",
    "newest": "2026-12-21T01:13:14+00:00",
+   "capped": false,
    "frozen": false
   },
   "arxiv_qfin": {
@@ -1331,6 +1352,7 @@
    "returned": 1,
    "oldest": "2026-12-11T20:07:22+00:00",
    "newest": "2026-12-11T20:07:22+00:00",
+   "capped": false,
    "frozen": false
   },
   "lobsters": {
@@ -1342,55 +1364,29 @@
    "frozen": false
   },
   "reddit_localllama": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
   },
   "reddit_dataeng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/dataengineering/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
   },
   "reddit_algotrading": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/algotrading/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "arxiv_trading": {
+   "ok": true,
+   "kept": 11,
+   "returned": 11,
+   "oldest": "2026-12-09T02:30:12+00:00",
+   "newest": "2026-12-21T08:40:23+00:00",
+   "capped": false,
+   "frozen": false
   }
  },
- "errors": [
-  {
-   "source": "import_ai",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "addy_osmani",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "blef",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "source": "seattle_data_guy",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "joe_reis",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "doordash_eng",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "uber_eng",
-   "error": "HTTPError: HTTP Error 406: Not Acceptable"
-  },
-  {
-   "source": "reddit_localllama",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "reddit_dataeng",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "reddit_algotrading",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
-  }
- ]
+ "errors": []
 }
