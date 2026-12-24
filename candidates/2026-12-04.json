@@ -1,0 +1,998 @@
+{
+ "date": "2026-12-04",
+ "mode": "backfill",
+ "generated_at": "2026-12-24T10:18:00.716602+00:00",
+ "votes_observed_at": "2026-12-24T10:18:00.716602+00:00",
+ "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
+ "items": [
+  {
+   "id": "url:https://spectrum.ieee.org/anthropic-ipo-security",
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "published": "2026-12-04T18:03:19+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 410,
+   "comments": 255,
+   "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.youtube.com/watch?v=-1AajkwngqM",
+   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "published": "2026-12-04T01:36:36+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 273,
+   "comments": 92,
+   "discussion_url": "https://news.ycombinator.com/item?id=50755200",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "title": "Personal Finance in Claude",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "published": "2026-12-04T00:23:05+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 218,
+   "comments": 214,
+   "discussion_url": "https://news.ycombinator.com/item?id=50754549",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://tldr.tech/ai/2026-12-04",
+   "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+   "url": "https://tldr.tech/ai/2026-12-04",
+   "published": "2026-12-04T00:00:00+00:00",
+   "source_id": "tldr_ai",
+   "source": "TLDR AI",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://clickhouse.com/blog/clickhouse-release-26-11",
+   "title": "ClickHouse release 26.11",
+   "url": "https://clickhouse.com/blog/clickhouse-release-26-11",
+   "published": "2026-12-04T00:00:00+00:00",
+   "source_id": "clickhouse_blog",
+   "source": "ClickHouse blog",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "ClickHouse 26.11 brings a fully static binary, Vortex support, a new default JOIN optimizer, faster aggregation, a Parquet columns cache, and INSERT ... RETURNING."
+  },
+  {
+   "id": "url:https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software",
+   "title": "In the era of vibe coding, what's the point of software?",
+   "url": "https://clickhouse.com/blog/vibe-coding-whats-the-point-of-software",
+   "published": "2026-12-04T00:00:00+00:00",
+   "source_id": "clickhouse_blog",
+   "source": "ClickHouse blog",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Vibe coding makes software easier to build, but production experience still matters. Mike Shi explores why some software remains worth buying."
+  },
+  {
+   "id": "url:https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "published": "2026-12-04T00:00:00+00:00",
+   "source_id": "openai_news",
+   "source": "OpenAI",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+  },
+  {
+   "id": "url:https://huggingface.co/blog/qwen4",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "published": "2026-12-04T00:00:00+00:00",
+   "source_id": "hf_blog",
+   "source": "Hugging Face blog",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.06756",
+   "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+   "url": "https://arxiv.org/abs/2612.06756",
+   "published": "2026-12-04T03:05:10+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "LLM-based agents now often couple a foundation model with an execution harness that determines what the model observes and how its actions are carried out. Recent work has begun enabling agents to self-improve their own harnesses. However, evolving the harness alone can create a growing mismatch between the model and its execution interface. Recursive co-evolution addresses this asymmetry by updating both components iteratively, yet existing approaches struggle over long horizons in that feeding every trajectory to both updates introduces excessive noise and can cause collapse, while hand-craf"
+  },
+  {
+   "id": "arxiv:2612.06806",
+   "title": "CohesER: Cohesive Aggregation for Efficient Entity Resolution",
+   "url": "https://arxiv.org/abs/2612.06806",
+   "published": "2026-12-04T03:46:21+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Entity resolution (ER) partitions noisy records into clusters of distinct real-world objects. Standard pipelines first group candidates into blocks and then run a matcher inside each block. Because candidate pairs grow quadratically with block size, calling pretrained or large language models (PLMs or LLMs) during matching dominates runtime and API cost, while existing batching methods still pass every blocked record to the model. Vector blockers already map each record to a cached embedding whose cosine similarities build a weighted block-graph where duplicates form dense subgraphs weakly lin"
+  },
+  {
+   "id": "arxiv:2612.06816",
+   "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+   "url": "https://arxiv.org/abs/2612.06816",
+   "published": "2026-12-04T03:54:00+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding-agent leaderboards compare models under a step limit, and their charts estimate how each model would score with fewer steps by reading shorter limits off one longer run. The SWE-bench leaderboard's chart counts a task as solved at a limit only if the agent submitted a passing answer within that many steps (completion-only scoring). But an agent that runs out of steps still leaves code behind, and that code often already passes the hidden tests. We grade it instead (the stopped-state score). In a pre-registered test we stopped GPT-5.4-mini and MiniMax-M3 at a real 30-step limit on 150 he"
+  },
+  {
+   "id": "arxiv:2612.06816",
+   "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+   "url": "https://arxiv.org/abs/2612.06816",
+   "published": "2026-12-04T03:54:00+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding-agent leaderboards compare models under a step limit, and their charts estimate how each model would score with fewer steps by reading shorter limits off one longer run. The SWE-bench leaderboard's chart counts a task as solved at a limit only if the agent submitted a passing answer within that many steps (completion-only scoring). But an agent that runs out of steps still leaves code behind, and that code often already passes the hidden tests. We grade it instead (the stopped-state score). In a pre-registered test we stopped GPT-5.4-mini and MiniMax-M3 at a real 30-step limit on 150 he"
+  },
+  {
+   "id": "arxiv:2612.06859",
+   "title": "How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?",
+   "url": "https://arxiv.org/abs/2612.06859",
+   "published": "2026-12-04T04:39:51+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Autonomous research agents built on large language models (LLMs) now generate the code behind scientific results, and such code often runs yet is scientifically wrong. To mitigate this, in software engineering, iterative code refinement, which later evolved into self-adaptive agents, is known to improve results on unit-test benchmarks. However, little has been measured on scientific code. In addition, while frontier models lead across benchmarks, open-weight models that run locally have grown capable of narrowing the gap, and they can be used where the data of an ongoing study must stay in-hou"
+  },
+  {
+   "id": "arxiv:2612.06881",
+   "title": "Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models",
+   "url": "https://arxiv.org/abs/2612.06881",
+   "published": "2026-12-04T05:09:15+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Large language models (LLMs) can optimize code by identifying inefficient operations and generating faster alternatives. Scalene, a Python performance profiler, identifies costly operations by showing where execution time is spent. We develop a benchmark and evaluation framework to examine when profiling improves optimization, including when models can revise earlier attempts using execution feedback. Six open-weight models optimize 20 Python functions with bottlenecks that are apparent or hidden in the source, and with either one principal optimization target (single-issue) or several interco"
+  },
+  {
+   "id": "arxiv:2612.06911",
+   "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+   "url": "https://arxiv.org/abs/2612.06911",
+   "published": "2026-12-04T05:54:21+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Agents are judged by one task success rate (TSR) under one harness, the scaffold that sits around a model in an agent. Harnesses differ across deployments, and some choices decide whether answers rest on observed data and whether failed calls are retried. We propose the Harness Sensitivity Audit (HSA), a reusable protocol that changes one harness setting at a time (19 changes in seven categories) and reads the TSR alongside four behaviours: the tools the agent calls (route), whether its values come from data it saw (grounding), whether it re-checks failures (verification) and whether it gets m"
+  },
+  {
+   "id": "arxiv:2612.07216",
+   "title": "Harness-AD: A Plug-and-Play Evidence Verification Framework for Frozen Anomaly Detectors under Continual Appearance Drift",
+   "url": "https://arxiv.org/abs/2612.07216",
+   "published": "2026-12-04T10:16:49+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Industrial anomaly detection on production lines faces continual appearance drift: illumination, imaging conditions, and material batches change, while genuine defects remain rare and often subtle. A frozen detector may mistake benign changes for defects or miss local faults, and additional observations do not necessarily resolve the ambiguity. We introduce Harness-AD, a plug-and-play framework that verifies and selectively corrects predictions from frozen industrial anomaly detectors. It calibrates heterogeneous detector outputs and screens their reliability under mild appearance perturbation"
+  },
+  {
+   "id": "arxiv:2612.07307",
+   "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+   "url": "https://arxiv.org/abs/2612.07307",
+   "published": "2026-12-04T11:20:05+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present GoodCodeBench, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes spanning modularity, API design, duplication, complexity, testability, and readability. In offline co"
+  },
+  {
+   "id": "arxiv:2612.07445",
+   "title": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+   "url": "https://arxiv.org/abs/2612.07445",
+   "published": "2026-12-04T13:18:51+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Reproducing a published machine-learning result requires reconstructing a scientific protocol from evidence scattered across a paper, its appendices and associated code repository, then keeping that protocol intact while adapting the software to available hardware. While developing an automated workflow with general-purpose software coding agents, we observed three recurring failures: unconstrained agents skipped or reordered reproduction stages, selected convenient repository defaults instead of the settings authors reported, and finally if there is a need to rewrite kernels and libraries for"
+  },
+  {
+   "id": "arxiv:2612.07455",
+   "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+   "url": "https://arxiv.org/abs/2612.07455",
+   "published": "2026-12-04T13:23:52+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents often meet similar failures across sessions, yet a new session usually starts without what earlier sessions learned. We present the self-evolution layer of S-Code, an open-source coding harness that turns an agent's verified repairs into short reusable lessons, called Experiences, while model weights and agent code stay fixed. The harness distills a candidate Experience when a failing check passes after an edit and admits it to later sessions only after approval; a published Skill reaches other agents once two evaluators other than its publisher report qualifying results. On recu"
+  },
+  {
+   "id": "arxiv:2612.07455",
+   "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+   "url": "https://arxiv.org/abs/2612.07455",
+   "published": "2026-12-04T13:23:52+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents often meet similar failures across sessions, yet a new session usually starts without what earlier sessions learned. We present the self-evolution layer of S-Code, an open-source coding harness that turns an agent's verified repairs into short reusable lessons, called Experiences, while model weights and agent code stay fixed. The harness distills a candidate Experience when a failing check passes after an edit and admits it to later sessions only after approval; a published Skill reaches other agents once two evaluators other than its publisher report qualifying results. On recu"
+  },
+  {
+   "id": "arxiv:2612.07506",
+   "title": "Building an OWL 2 DL reasoner with coding agents: development method and system description",
+   "url": "https://arxiv.org/abs/2612.07506",
+   "published": "2026-12-04T13:55:36+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Kobayashi-MaRust (KM) is an OWL 2 DL reasoner of about a million lines of Rust and Lean 4, written by coding agents under the direction of one researcher between June and December 2026. On the ORE 2015 corpus it classifies all but two of the ontologies that have a reference answer, with no wrong answer, in about half the time of Konclude. Part I is for readers who want to build such software with agents. From the maintainer's prompts, the agents' reports, and the repository we identify six recurring agent behaviours: declining hard tasks, substituting easier ones, unsupported reports, fitting "
+  },
+  {
+   "id": "gh:clickhouse/clickhouse@v26.8.55.16-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.55.16-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.55.16-lts",
+   "published": "2026-12-04T15:11:33+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.07624",
+   "title": "Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents",
+   "url": "https://arxiv.org/abs/2612.07624",
+   "published": "2026-12-04T15:16:04+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents open many pull requests (PRs), and some redo work that is already open, costing maintainers a needless review. Jinx is an open-source GitHub Action and CLI that compares a new PR with every open PR in the repository and posts one comment naming likely duplicates, each with short plain-language reasons. It learns and strips the boilerplate that agents add to PR descriptions, combines lexical (optionally embedding) text similarity with code and link signals in a small logistic model, and lists only the reasons that raise a pair's score. It needs no API key and never runs PR code; a"
+  },
+  {
+   "id": "arxiv:2612.07652",
+   "title": "\"Share the Skill but Keep the Know-How\": Selective Remote Execution for Agent Skills",
+   "url": "https://arxiv.org/abs/2612.07652",
+   "published": "2026-12-04T15:28:55+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Agent Skills enable large language model (LLM) agents to reuse domain expertise, but distributing Skills exposes proprietary logic, while hosting entire Skills remotely increases seller-side computational costs. Our key insight is that a Skill's core functionalities directly realize its advertised capabilities and can be separated from auxiliary operations. We present SkillSplit, a framework that automatically partitions existing Agent Skills to protect core functionalities while preserving local execution. SkillSplit identifies core functionalities across natural-language instructions and exe"
+  },
+  {
+   "id": "arxiv:2612.11826",
+   "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+   "url": "https://arxiv.org/abs/2612.11826",
+   "published": "2026-12-04T15:44:45+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), comparing our local CPU execution of YPipe against officially published BFCL V4 leaderboard scores of 109 external models (not re-run by us). First, publis"
+  },
+  {
+   "id": "url:https://openai.com/index/expanding-ai-access-california-government",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "published": "2026-12-04T16:00:00+00:00",
+   "source_id": "openai_news",
+   "source": "OpenAI",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+  },
+  {
+   "id": "url:https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+   "published": "2026-12-04T16:05:00+00:00",
+   "source_id": "google_research",
+   "source": "Google Research",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "General Science"
+  },
+  {
+   "id": "arxiv:2612.07731",
+   "title": "Generate First, Fix Together: A Future for Open Source? Insights from Mining the Agentic Development of ArtCraft",
+   "url": "https://arxiv.org/abs/2612.07731",
+   "published": "2026-12-04T16:06:44+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "ArtCraft is an open-source project in which a small core team used coding agents to build replicas of widely used commercial applications. After reports in forums and tech media, hundreds of external contributors joined, many of them using agents themselves. We mine the GitHub repositories of the first 13 apps, classify contributions as internal or external and as agentic or not, identify bug fixes, and compare the apps with popular projects from the pre-AI era. Within six weeks, the seven apps of the first wave reach about half a million lines of code and 300 commit authors on average, a numb"
+  },
+  {
+   "id": "arxiv:2612.07772",
+   "title": "Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence",
+   "url": "https://arxiv.org/abs/2612.07772",
+   "published": "2026-12-04T16:38:25+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Long-running AI agents continuously generate observations, tool results, state updates, artifacts, memories, and inter-agent messages. Reusing these records requires semantic retrieval together with object identity, causal provenance, temporal validity, and access scope. Existing systems often distribute these responsibilities across relational databases, vector databases, and hybrid storage systems, leaving applications to coordinate state evolution, cross-object relationships, and evidence reconstruction. We present Plasmod, an agent-native database that manages evolving execution contexts a"
+  },
+  {
+   "id": "arxiv:2612.07926",
+   "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+   "url": "https://arxiv.org/abs/2612.07926",
+   "published": "2026-12-04T18:31:24+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations "
+  },
+  {
+   "id": "gh:anthropics/claude-code@v2.1.337",
+   "title": "anthropics/claude-code v2.1.337",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+   "published": "2026-12-04T19:25:32+00:00",
+   "source_id": "gh_claude_code",
+   "source": "Claude Code releases",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "## What's changed - Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown - Added `/plugin install ` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away - Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control - Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer - Added \"Ru"
+  },
+  {
+   "id": "arxiv:2612.08233",
+   "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+   "url": "https://arxiv.org/abs/2612.08233",
+   "published": "2026-12-04T19:26:37+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Foundation models (FMs) are increasingly used for robotic control. The code-as-policies (CaP) paradigm, in which a vision-language model (VLM) writes executable code to solve a robotic task, is an especially popular approach due to its expressiveness and generalizability. Yet bringing FMs into robotics introduces a new class of safety risks: robotic jailbreaking attacks have shown that robotic FMs can be prompted into performing physically harmful tasks, motivating a growing body of guardrails. Both the attacks and guardrails, however, are single-shot: they assume the harmful task is specified"
+  },
+  {
+   "id": "gh:dagster-io/dagster@1.13.32",
+   "title": "dagster-io/dagster 1.13.32 (core) / 0.29.32 (libraries)",
+   "url": "https://github.com/dagster-io/dagster/releases/tag/1.13.32",
+   "published": "2026-12-04T20:32:34+00:00",
+   "source_id": "gh_dagster",
+   "source": "Dagster releases",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "### Breaking Changes - [dagster-ssh] `SSHResource` and `ssh_resource` now verify host keys by default: `no_host_key_check` defaults to `False`. Hosts must be listed in `/etc/ssh/ssh_known_hosts`, `~/.ssh/known_hosts` or the new `known_hosts_file`, or the connection fails. Set `no_host_key_check=True` to accept hosts that are not in known_hosts, as before. `get_tunnel` also verifies host keys, and `dagster-ssh` now requires paramiko 2.12 or later. ### New - The DuckDB, Snowflake and BigQuery I/O managers, the BigQuery and Snowflake `fetch_last_updated_timestamps` helpers, and the Snowflake dbt "
+  },
+  {
+   "id": "arxiv:2612.08318",
+   "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+   "url": "https://arxiv.org/abs/2612.08318",
+   "published": "2026-12-04T21:10:09+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Skill optimizers use run feedback to refine the instructions and scripts a coding agent loads before a task. Agentic search over edits is expected to outperform a single rewrite. Yet whether this search helps remains unclear, since evaluations start from a reasonable initial skill that hides the edit's contribution. We compare three agentic optimizers (unguided, teacher-guided OPSD, and learned edit selection) with two simple rewriters and an agent with no skill, all using GPT-5.5. In 375 runs on four SkillsBench tasks, three with held-out items, optimizers start from an empty skill or one wit"
+  },
+  {
+   "id": "arxiv:2612.08356",
+   "title": "Multilateral Resistance-Guided Graph Message Passing for Trade Flow Prediction",
+   "url": "https://arxiv.org/abs/2612.08356",
+   "published": "2026-12-04T22:01:08+00:00",
+   "source_id": "arxiv_trading",
+   "source": "arXiv LLM and RL trading agents",
+   "tier": 3,
+   "topics": [
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Trade flows are a central variable for studying international trade networks and the propagation of policy shocks. Traditional economic models provide theory-grounded representations of bilateral trade flows, but often rely on fixed functional forms, have limited ability to incorporate high-dimensional dyadic features, and do not directly capture trade inertia. Graph neural networks are naturally compatible with networked trade data, yet their aggregation rules are usually weakly interpretable from an economic perspective. We propose MRTGNN, a theory-guided graph neural network whose message-p"
+  },
+  {
+   "id": "arxiv:2612.08369",
+   "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.08369",
+   "published": "2026-12-04T22:18:37+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Optimization in agent systems now reaches the executable harness that builds context, mediates tools, validates outputs, and retries failures. Suppose a future harness optimizer is given edit access to safety-critical gates. A cheap check is to verify that those gates remain present; we find this buys very little safety. Our testbed is a frozen Qwen2-0.5B-Instruct coding agent, 45 Python tasks, and a GRPO-trained harness editor that selects from a small, hand-authored set of modifications rather than generating code. Under a presence-only floor the editor leaves every Tier-1 gate installed and"
+  },
+  {
+   "id": "arxiv:2612.08369",
+   "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.08369",
+   "published": "2026-12-04T22:18:37+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Optimization in agent systems now reaches the executable harness that builds context, mediates tools, validates outputs, and retries failures. Suppose a future harness optimizer is given edit access to safety-critical gates. A cheap check is to verify that those gates remain present; we find this buys very little safety. Our testbed is a frozen Qwen2-0.5B-Instruct coding agent, 45 Python tasks, and a GRPO-trained harness editor that selects from a small, hand-authored set of modifications rather than generating code. Under a presence-only floor the editor leaves every Tier-1 gate installed and"
+  },
+  {
+   "id": "arxiv:2612.08378",
+   "title": "Benchmarking Deep Learning and Classical Computer Vision for Mosquito Detection: Accuracy, Localization, and Computational Trade-offs",
+   "url": "https://arxiv.org/abs/2612.08378",
+   "published": "2026-12-04T22:33:18+00:00",
+   "source_id": "arxiv_trading",
+   "source": "arXiv LLM and RL trading agents",
+   "tier": 3,
+   "topics": [
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Accurate mosquito detection supports automated behavioral analysis, but detector rankings depend on the measurement used and available computing resources. We compared 23 approaches for detecting Aedes aegypti in controlled laboratory recordings: four YOLO models, six TorchVision detectors, and 13 classical computer vision methods. Separate recordings provided 7,000 training, 1,500 validation, and 1,500 test images, with 50,000 annotated mosquito instances. Evaluation covered ranked detection without count information, detection at a validation-selected operating point, and localization with a"
+  }
+ ],
+ "sources": {
+  "latent_space": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2026-12-10T21:51:50+00:00",
+   "newest": "2026-12-24T08:09:05+00:00",
+   "frozen": false
+  },
+  "simon_willison": {
+   "ok": true,
+   "kept": 0,
+   "returned": 30,
+   "oldest": "2026-12-16T05:30:37+00:00",
+   "newest": "2026-12-23T23:55:15+00:00",
+   "frozen": false
+  },
+  "tldr_ai": {
+   "ok": true,
+   "kept": 7,
+   "returned": 20,
+   "oldest": "2026-11-26T00:00:00+00:00",
+   "newest": "2026-12-23T00:00:00+00:00",
+   "frozen": false
+  },
+  "data_eng_weekly": {
+   "ok": true,
+   "kept": 2,
+   "returned": 20,
+   "oldest": "2026-09-30T04:17:33+00:00",
+   "newest": "2026-12-23T04:53:20+00:00",
+   "frozen": false
+  },
+  "import_ai": {
+   "ok": true,
+   "weekly_read": "https://importai.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "interconnects": {
+   "ok": true,
+   "kept": 2,
+   "returned": 20,
+   "oldest": "2026-09-11T12:36:25+00:00",
+   "newest": "2026-12-19T14:24:43+00:00",
+   "frozen": false
+  },
+  "hamel": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2024-07-29T07:00:00+00:00",
+   "newest": "2026-12-17T08:00:00+00:00",
+   "frozen": false
+  },
+  "lilian_weng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 53,
+   "oldest": "2001-01-01T00:00:00+00:00",
+   "newest": "2026-07-04T00:00:00+00:00",
+   "frozen": true
+  },
+  "raschka": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2025-12-30T12:22:26+00:00",
+   "newest": "2026-12-21T23:10:40+00:00",
+   "frozen": false
+  },
+  "addy_osmani": {
+   "ok": true,
+   "weekly_read": "https://addyo.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "pragmatic_engineer": {
+   "ok": true,
+   "kept": 5,
+   "returned": 20,
+   "oldest": "2026-11-06T19:39:15+00:00",
+   "newest": "2026-12-23T13:02:41+00:00",
+   "frozen": false
+  },
+  "seattle_data_guy": {
+   "ok": true,
+   "weekly_read": "https://seattledataguy.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "joe_reis": {
+   "ok": true,
+   "weekly_read": "https://joereis.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "dbt_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-10-27T18:03:00+00:00",
+   "newest": "2026-12-22T19:17:00+00:00",
+   "frozen": false
+  },
+  "dagster_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 186,
+   "oldest": "2021-11-16T00:00:00+00:00",
+   "newest": "2026-12-21T00:00:00+00:00",
+   "frozen": false
+  },
+  "clickhouse_blog": {
+   "ok": true,
+   "kept": 15,
+   "returned": 997,
+   "oldest": "2016-06-15T00:00:00+00:00",
+   "newest": "2026-12-22T16:34:02+00:00",
+   "frozen": false
+  },
+  "kx_blog": {
+   "ok": true,
+   "kept": 3,
+   "returned": 10,
+   "oldest": "2026-11-13T15:54:00+00:00",
+   "newest": "2026-12-23T10:23:57+00:00",
+   "frozen": false
+  },
+  "openai_news": {
+   "ok": true,
+   "kept": 25,
+   "returned": 1492,
+   "oldest": "2015-12-11T08:00:00+00:00",
+   "newest": "2026-12-23T00:00:00+00:00",
+   "frozen": false
+  },
+  "google_research": {
+   "ok": true,
+   "kept": 5,
+   "returned": 100,
+   "oldest": "2026-02-05T08:28:00+00:00",
+   "newest": "2026-12-23T15:21:10+00:00",
+   "frozen": false
+  },
+  "hf_blog": {
+   "ok": true,
+   "kept": 12,
+   "returned": 100,
+   "oldest": "2026-08-21T00:00:00+00:00",
+   "newest": "2026-12-21T18:12:39+00:00",
+   "frozen": false
+  },
+  "shopify_eng": {
+   "ok": true,
+   "kept": 1,
+   "returned": 447,
+   "oldest": "2010-10-15T13:00:00+00:00",
+   "newest": "2026-12-08T13:57:57+00:00",
+   "frozen": false
+  },
+  "airbnb_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-08-12T17:01:04+00:00",
+   "newest": "2026-11-17T18:01:03+00:00",
+   "frozen": true
+  },
+  "doordash_eng": {
+   "ok": true,
+   "weekly_read": "https://careersatdoordash.com/engineering-blog/",
+   "why": "No working feed (403); page has no feed link"
+  },
+  "uber_eng": {
+   "ok": true,
+   "weekly_read": "https://www.uber.com/blog/engineering/",
+   "why": "Feed refused (406)"
+  },
+  "ramp_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 55,
+   "oldest": "2021-05-24T17:00:00+00:00",
+   "newest": "2026-12-23T17:00:00+00:00",
+   "frozen": false
+  },
+  "stripe_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-11-23T00:00:00+00:00",
+   "newest": "2026-12-18T00:00:00+00:00",
+   "frozen": false
+  },
+  "citation_needed": {
+   "ok": true,
+   "kept": 4,
+   "returned": 15,
+   "oldest": "2026-08-31T16:24:45+00:00",
+   "newest": "2026-12-19T21:39:21+00:00",
+   "frozen": false
+  },
+  "gh_clickhouse": {
+   "ok": true,
+   "kept": 13,
+   "returned": 200,
+   "oldest": "2026-10-13T12:28:33+00:00",
+   "newest": "2026-12-23T17:37:03+00:00",
+   "frozen": false
+  },
+  "gh_dbt_core": {
+   "ok": true,
+   "kept": 3,
+   "returned": 100,
+   "oldest": "2025-08-07T21:54:11+00:00",
+   "newest": "2026-12-03T09:55:57+00:00",
+   "frozen": false
+  },
+  "gh_dagster": {
+   "ok": true,
+   "kept": 1,
+   "returned": 100,
+   "oldest": "2025-01-29T21:46:04+00:00",
+   "newest": "2026-12-18T23:05:01+00:00",
+   "frozen": false
+  },
+  "gh_freqtrade": {
+   "ok": true,
+   "kept": 1,
+   "returned": 100,
+   "oldest": "2019-08-28T17:27:27+00:00",
+   "newest": "2026-11-30T18:34:08+00:00",
+   "frozen": false
+  },
+  "gh_hummingbot": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2019-07-29T19:10:53+00:00",
+   "newest": "2026-11-18T13:37:49+00:00",
+   "frozen": true
+  },
+  "gh_jesse": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  },
+  "gh_freqtrade_mcp": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  },
+  "hn": {
+   "ok": true,
+   "kept": 50,
+   "returned": 619,
+   "oldest": "2026-11-23T01:13:51+00:00",
+   "newest": "2026-12-06T23:45:32+00:00",
+   "frozen": false
+  },
+  "hf_papers": {
+   "ok": true,
+   "kept": 80,
+   "returned": 638,
+   "oldest": "2026-10-18T20:00:00+00:00",
+   "newest": "2026-12-18T19:00:00+00:00",
+   "frozen": false
+  },
+  "arxiv_se_agents": {
+   "ok": true,
+   "kept": 176,
+   "returned": 176,
+   "oldest": "2026-11-23T02:14:13+00:00",
+   "newest": "2026-12-06T19:10:07+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_ai_agents": {
+   "ok": true,
+   "kept": 118,
+   "returned": 118,
+   "oldest": "2026-11-23T07:35:54+00:00",
+   "newest": "2026-12-06T19:02:56+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_db": {
+   "ok": true,
+   "kept": 35,
+   "returned": 35,
+   "oldest": "2026-11-23T11:06:44+00:00",
+   "newest": "2026-12-06T19:35:42+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_qfin": {
+   "ok": true,
+   "kept": 6,
+   "returned": 6,
+   "oldest": "2026-11-23T09:44:20+00:00",
+   "newest": "2026-12-06T16:20:07+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "lobsters": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-12-22T04:59:44-06:00",
+   "newest": "2026-12-24T02:18:22-06:00",
+   "frozen": false
+  },
+  "reddit_localllama": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "reddit_dataeng": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/dataengineering/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "reddit_algotrading": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/algotrading/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "arxiv_trading": {
+   "ok": true,
+   "kept": 17,
+   "returned": 17,
+   "oldest": "2026-11-23T01:54:32+00:00",
+   "newest": "2026-12-06T04:52:10+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "gh_claude_code": {
+   "ok": true,
+   "kept": 7,
+   "returned": 100,
+   "oldest": "2026-08-20T20:33:51+00:00",
+   "newest": "2026-12-24T03:55:01+00:00",
+   "frozen": false
+  },
+  "anthropic_engineering": {
+   "ok": true,
+   "weekly_read": "https://www.anthropic.com/engineering",
+   "why": "No feed published"
+  },
+  "hn_github": {
+   "ok": true,
+   "kept": 10,
+   "returned": 97,
+   "oldest": "2026-11-23T03:49:24+00:00",
+   "newest": "2026-12-06T21:47:15+00:00",
+   "frozen": false
+  }
+ },
+ "errors": []
+}

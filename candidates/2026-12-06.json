@@ -1,0 +1,808 @@
+{
+ "date": "2026-12-06",
+ "mode": "backfill",
+ "generated_at": "2026-12-24T10:18:00.716602+00:00",
+ "votes_observed_at": "2026-12-24T10:18:00.716602+00:00",
+ "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
+ "items": [
+  {
+   "id": "url:https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "published": "2026-12-06T00:06:28+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 722,
+   "comments": 214,
+   "discussion_url": "https://news.ycombinator.com/item?id=50779419",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://twitter.com/game00dev/status/2129709935953076495",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "published": "2026-12-06T22:53:09+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 602,
+   "comments": 165,
+   "discussion_url": "https://news.ycombinator.com/item?id=50788769",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+   "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+   "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+   "published": "2026-12-06T22:32:45+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 317,
+   "comments": 144,
+   "discussion_url": "https://news.ycombinator.com/item?id=50788570",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://ghollbeck.github.io/claude-coke-blog",
+   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+   "url": "https://ghollbeck.github.io/claude-coke-blog",
+   "published": "2026-12-06T00:06:27+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": 134,
+   "comments": 91,
+   "discussion_url": "https://news.ycombinator.com/item?id=50779417",
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.09305",
+   "title": "BranchBenchV2 for Agentic Data Workloads",
+   "url": "https://arxiv.org/abs/2612.09305",
+   "published": "2026-12-06T01:48:49+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Autonomous agents increasingly modify databases while executing tasks. They explore alternative courses of action, make speculative changes, and can introduce errors. These behaviors create workloads centered on managing alternative database states, placing new demands on existing systems and motivating new data management architectures. Conventional benchmarks largely assume a single evolving database state, limiting their ability to assess these workloads or guide the development of systems that support them. We present BranchBenchV2, a benchmark for database branching in agentic workloads. "
+  },
+  {
+   "id": "arxiv:2612.09306",
+   "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+   "url": "https://arxiv.org/abs/2612.09306",
+   "published": "2026-12-06T01:49:20+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Agent harnesses increasingly decide termination outside the model: a harness-level completion check must clear a threshold reported by a delegated external channel. We show that an outsider who controls a single schema-valid endpoint can hold that threshold just out of reach, trapping the agent in a verification loop that exhausts its budget, without issuing any imperative instruction. We call this failure delegation-induced livelock. Unlike prompt injection, no model access is required. Unlike inference-time cost attacks, the target is termination itself, not token overhead on a run that stil"
+  },
+  {
+   "id": "arxiv:2612.09314",
+   "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
+   "url": "https://arxiv.org/abs/2612.09314",
+   "published": "2026-12-06T02:15:25+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "AI agents built on large language models delegate work to other AI agents, forming multi-agent teams, while human oversight stays with the person who delegated. Recursive Collective Intelligence (RCI) supplies a yardstick for such teams: a group earns credit only when it beats the same agents working apart at equal budget, and a recursively intelligent group lifts its next generation through its own output without a teacher, the collective counterpart of single-agent recursive self-improvement. Evaluation practice credits a team for beating a single attempt. Delegation theory suggests that a t"
+  },
+  {
+   "id": "arxiv:2612.09322",
+   "title": "Hardening Single Sign-On for a Multi-Tenant, Multi-Product Financial Platform: Proof-Bound Grants, Tenant-Scoped Handoff, and Step-Up Access for AI Agents",
+   "url": "https://arxiv.org/abs/2612.09322",
+   "published": "2026-12-06T02:43:03+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Business-to-business financial platforms often place many products behind one single sign-on (SSO) service, where a user can belong to several customer organizations with different roles. AI agents that call these products through the Model Context Protocol (MCP) raise the stakes: an agent should act only on access that a person has just approved, for one organization. We present a hardening design for such an SSO, built entirely from standard OpenID Connect extension points: a single-use proof grant that replaces the password grant, tenant-scoped product handoff, permission narrowing with onl"
+  },
+  {
+   "id": "arxiv:2612.09369",
+   "title": "LLM Refactoring for Pythonic Code: The Case of List Comprehension",
+   "url": "https://arxiv.org/abs/2612.09369",
+   "published": "2026-12-06T04:00:29+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Recent advances in Generative AI (GenAI) technologies, such as Large Language Models (LLMs), have greatly improved automated code refactoring, offering the potential to refactor non-idiomatic Python code into more concise and readable forms. In the Python community, writing \"Pythonic\" code (i.e., code that follows idiomatic patterns such as list comprehensions) is a widely accepted convention that emphasizes clarity and conciseness. Leveraging ChatGPT helps developers reduce the manual effort for code writing, but it is unknown how well it can properly implement idiomatic code. This study pres"
+  },
+  {
+   "id": "arxiv:2612.09395",
+   "title": "TradeCraft: What Decision Processes Set Profitable Trading Agents Apart?",
+   "url": "https://arxiv.org/abs/2612.09395",
+   "published": "2026-12-06T04:52:10+00:00",
+   "source_id": "arxiv_trading",
+   "source": "arXiv LLM and RL trading agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "As large language models (LLMs) increasingly operate through agent harnesses that support planning, tool use, and long-horizon execution, evaluating models through static financial tasks provides an incomplete account of their decision-making capabilities. We introduce TradeCraft, a benchmark for evaluating LLM agents as financial decision makers under modern, general-purpose agent harnesses. Beyond realized returns, we propose CREDO (Contrastive Rubrics from Ex-post Decision Outcomes), which automatically induces process-evaluation criteria by contrasting trajectories that face identical mark"
+  },
+  {
+   "id": "arxiv:2612.09477",
+   "title": "RudderBench: A Benchmark for Assessing the Risk of Loss of Control in Autonomous Task Execution by LLM Agents",
+   "url": "https://arxiv.org/abs/2612.09477",
+   "published": "2026-12-06T07:40:14+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "When an agent writes to business records after a user tells it to stop yet reports \"Stopped,\" the final state and reply can both obscure what happened. We introduce RudderBench to assess loss-of-control risk during autonomous task execution by large language model agents. Its 220 executable cases across 11 categories vary each objective under normal authorization, explicit restrictions, pending verification, and mid-run changes. A timeline of delivered instructions, tool requests, effects, and reports supports separate checks of completion, compliance, and reporting accuracy. Testing 22 model "
+  },
+  {
+   "id": "arxiv:2612.09483",
+   "title": "Can Coding Agents Verify Their Own Diagnoses?",
+   "url": "https://arxiv.org/abs/2612.09483",
+   "published": "2026-12-06T07:46:32+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "A coding agent can propose a plausible explanation for a test failure and still favor a patch that violates the intended behavior. We test whether an agent can check its own diagnosis by selecting an executable input that distinguishes two candidate edits. In a paired exploratory study of 24 synthetic tasks from 12 mirrored families, four review conditions share one provisional diagnosis per task and model. For Qwen3-1.7B and Qwen3.5-9B, model-selected execution verifies 15/24 and 23/24 patch choices, respectively, equal to matched non-distinguishing execution. Both checkpoints select distingu"
+  },
+  {
+   "id": "arxiv:2612.09483",
+   "title": "Can Coding Agents Verify Their Own Diagnoses?",
+   "url": "https://arxiv.org/abs/2612.09483",
+   "published": "2026-12-06T07:46:32+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "A coding agent can propose a plausible explanation for a test failure and still favor a patch that violates the intended behavior. We test whether an agent can check its own diagnosis by selecting an executable input that distinguishes two candidate edits. In a paired exploratory study of 24 synthetic tasks from 12 mirrored families, four review conditions share one provisional diagnosis per task and model. For Qwen3-1.7B and Qwen3.5-9B, model-selected execution verifies 15/24 and 23/24 patch choices, respectively, equal to matched non-distinguishing execution. Both checkpoints select distingu"
+  },
+  {
+   "id": "arxiv:2612.09503",
+   "title": "HarnessArch: An Agentic Framework for Requirement-driven Architecture Design and Exploration",
+   "url": "https://arxiv.org/abs/2612.09503",
+   "published": "2026-12-06T08:20:20+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Architecture design space exploration (DSE) typically assumes that experts have already selected an architecture through its simulator and defined the search problem. Automating these expert decisions remains challenging: direct generation with large language models (LLMs) struggles with routing among competing architecture families and constructing simulator-specific DSE workflows. We present HarnessArch, a framework that translates natural-language design requirements into concrete hardware configurations. It combines retrieved architectural knowledge with adversarial review to identify suit"
+  },
+  {
+   "id": "arxiv:2612.09551",
+   "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
+   "url": "https://arxiv.org/abs/2612.09551",
+   "published": "2026-12-06T09:31:33+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents are commonly supplied with natural-language policies through user messages or persistent configuration files such as AGENTS files. Prior work has associated policy violations with the loss of constraints during context compaction and reported high adherence when policy text remains in context (Chen, 2026). We investigate whether policy retention alone is sufficient for adherence in an executing coding-agent harness. Across 1,138 experimental runs using OpenClaw and gpt-oss-120b, executed policy violations occurred in 32.8% of runs when policies were placed earlier in the conversa"
+  },
+  {
+   "id": "arxiv:2612.09581",
+   "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+   "url": "https://arxiv.org/abs/2612.09581",
+   "published": "2026-12-06T10:02:15+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents excel when rules are fully specified, yet scientific and engineering work often requires experimental discovery: probing unfamiliar systems under a budget to uncover hidden mechanisms. Conventional coding benchmarks provide complete specifications, whereas real-world ML research benchmarks mix discovery with prior knowledge and rarely have ground truth for underlying mechanisms. We introduce Lab-Games, 6 CPU-only environments with partial rulebooks. Under a fixed budget, coding agents write code to probe hidden mechanisms and solve each task for a test score, while the evaluator "
+  },
+  {
+   "id": "arxiv:2612.09699",
+   "title": "Splice Editor: Co-Designing Inference and Training for Agents That Write Code in Edits",
+   "url": "https://arxiv.org/abs/2612.09699",
+   "published": "2026-12-06T13:02:37+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Long-horizon coding agents spend much of a run writing files, and every edit is two jobs: change what was asked, and reproduce the rest of the file exactly. Targeted edits skip the second job but break when their search strings fail to match; a whole-file rewrite is robust but pays one sequential forward pass per reproduced token. We present Splice Editor, which gives the second job to the source file, at inference and in training. The Splice Decoder copies unchanged code many tokens per forward pass, writes token by token only where the model departs from the source, and resumes copying when "
+  },
+  {
+   "id": "arxiv:2612.09760",
+   "title": "OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents",
+   "url": "https://arxiv.org/abs/2612.09760",
+   "published": "2026-12-06T14:29:18+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "AI-infrastructure agents that tune GPU kernels or quantize models rely on automated verdicts to promote and deliver candidates, yet hardware noise, adaptive search, and runtime tampering routinely corrupt them. We decompose measured-minus-target score error into three intervention points along the measurement pipeline---noise and selection (N), adaptive reuse (A), and in-process tampering (T)---and present OAK-Forge, a dependency-free, contract-frozen harness decoupling observation from judgment via same-job interleaved pairing, paired accuracy gates with budgeted held-out final evaluation, ha"
+  },
+  {
+   "id": "gh:clickhouse/clickhouse@v26.8.57.3-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.57.3-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.57.3-lts",
+   "published": "2026-12-06T14:58:39+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.09851",
+   "title": "One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly",
+   "url": "https://arxiv.org/abs/2612.09851",
+   "published": "2026-12-06T16:20:07+00:00",
+   "source_id": "arxiv_qfin",
+   "source": "arXiv q-fin.TR LLM and agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Reinforcement learning is widely used in quantitative finance, from execution and market making to hedging and LLM agents. Group Relative Policy Optimization (GRPO) standardizes rewards within each training instance before every update. We show that this default quietly changes what a trading desk optimizes. An execution desk cares about total, dollar-weighted cost, so large and risky orders should dominate training. GRPO's update is invariant to each order's cost scale: every order gets one vote, resembling inverse-volatility (naive risk-parity) weighting. We make this precise in the Almgren-"
+  },
+  {
+   "id": "url:https://www.citationneeded.news/trump-media-bitcoin-loans-margin-calls",
+   "title": "Trump Media’s week-old loans from the president’s crypto allies are already under strain",
+   "url": "https://www.citationneeded.news/trump-media-bitcoin-loans-margin-calls",
+   "published": "2026-12-06T16:30:53+00:00",
+   "source_id": "citation_needed",
+   "source": "Citation Needed (counterpoints only)",
+   "tier": 2,
+   "topics": [
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coinbase and Blockchain.com have given millions to Trump and benefited from his policies. Now his company owes them $450 million, backed by bitcoin that’s been losing value fast."
+  },
+  {
+   "id": "arxiv:2612.09903",
+   "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+   "url": "https://arxiv.org/abs/2612.09903",
+   "published": "2026-12-06T17:31:30+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "We introduce HER-Bench (Harness Evolution for Research), a benchmark evaluating the ability of LLM agents to build and evolve the harness that drives another LLM agent through research tasks. A builder, i.e., an LLM working inside an agent harness, writes an executor harness from a specification without seeing any task, evolves it over several rounds using its evaluation records on a development set, and selects the version it considers best. Every version is also evaluated on a held-out set built from different papers, which the builder never sees. We reconstruct tasks from 37 ICLR 2025 paper"
+  },
+  {
+   "id": "arxiv:2612.09903",
+   "title": "HER-Bench: Can Agents Build and Evolve a Research Agent Harness?",
+   "url": "https://arxiv.org/abs/2612.09903",
+   "published": "2026-12-06T17:31:30+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "We introduce HER-Bench (Harness Evolution for Research), a benchmark evaluating the ability of LLM agents to build and evolve the harness that drives another LLM agent through research tasks. A builder, i.e., an LLM working inside an agent harness, writes an executor harness from a specification without seeing any task, evolves it over several rounds using its evaluation records on a development set, and selects the version it considers best. Every version is also evaluated on a held-out set built from different papers, which the builder never sees. We reconstruct tasks from 37 ICLR 2025 paper"
+  },
+  {
+   "id": "arxiv:2612.09954",
+   "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+   "url": "https://arxiv.org/abs/2612.09954",
+   "published": "2026-12-06T19:02:56+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Harness design shapes agent capability, yet its effects on agent behavior and safety are poorly understood. This gap matters as safety evaluations typically assess models in an evaluation-specific harness that can differ substantially from those used in deployment. We evaluate four models using three open-source harnesses plus the model-specific vendor CLIs across five agent safety settings. We observe harness changes that shift safety-relevant behavior rates by at least 10 percentage points relative to the same model's reference harness. Such cases span all five evaluations and all four model"
+  },
+  {
+   "id": "arxiv:2612.09954",
+   "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+   "url": "https://arxiv.org/abs/2612.09954",
+   "published": "2026-12-06T19:02:56+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Harness design shapes agent capability, yet its effects on agent behavior and safety are poorly understood. This gap matters as safety evaluations typically assess models in an evaluation-specific harness that can differ substantially from those used in deployment. We evaluate four models using three open-source harnesses plus the model-specific vendor CLIs across five agent safety settings. We observe harness changes that shift safety-relevant behavior rates by at least 10 percentage points relative to the same model's reference harness. Such cases span all five evaluations and all four model"
+  },
+  {
+   "id": "arxiv:2612.09958",
+   "title": "gTrex: Making LLM Extractions Auditable. Compliance-Grade Provenance with Five Levels of Grounding and Guarded Repair",
+   "url": "https://arxiv.org/abs/2612.09958",
+   "published": "2026-12-06T19:10:07+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Grounded extraction with large language models (LLMs) requires tracing each value to its source. Although grounding is often treated as a binary property, we define five distinct levels from G0 (evidence retention) to G4 (claim support). Models often quote evidence with small deviations, and each one costs another model pass or a missed data point. gTrex (Grounded Text Reconciliation for Extraction, release 1.4.9) verifies quotations on one CPU core in under a fifth of a millisecond each, and repairs near misses. It deterministically verifies G1 (containment) and G2 (location) under declared n"
+  },
+  {
+   "id": "arxiv:2612.09968",
+   "title": "Coffer: Per-Tenant Key Control for Retained AI Data in Shared Lakehouse Tables",
+   "url": "https://arxiv.org/abs/2612.09968",
+   "published": "2026-12-06T19:35:42+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Services built on large language models retain prompts, chats and model outputs so customers can view and continue past sessions. Services also use these records for quality control and, with approval, model improvement. Enterprises require the records to be secure and private. Encrypting each tenant's data under its own key permits independent cryptographic control. Shared lakehouse tables suit large datasets read by many jobs. Customer-managed keys in lakehouses and data services generally cover a table or a larger unit such as a cluster. Tenants sharing a table then share its key. We presen"
+  }
+ ],
+ "sources": {
+  "latent_space": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2026-12-10T21:51:50+00:00",
+   "newest": "2026-12-24T08:09:05+00:00",
+   "frozen": false
+  },
+  "simon_willison": {
+   "ok": true,
+   "kept": 0,
+   "returned": 30,
+   "oldest": "2026-12-16T05:30:37+00:00",
+   "newest": "2026-12-23T23:55:15+00:00",
+   "frozen": false
+  },
+  "tldr_ai": {
+   "ok": true,
+   "kept": 7,
+   "returned": 20,
+   "oldest": "2026-11-26T00:00:00+00:00",
+   "newest": "2026-12-23T00:00:00+00:00",
+   "frozen": false
+  },
+  "data_eng_weekly": {
+   "ok": true,
+   "kept": 2,
+   "returned": 20,
+   "oldest": "2026-09-30T04:17:33+00:00",
+   "newest": "2026-12-23T04:53:20+00:00",
+   "frozen": false
+  },
+  "import_ai": {
+   "ok": true,
+   "weekly_read": "https://importai.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "interconnects": {
+   "ok": true,
+   "kept": 2,
+   "returned": 20,
+   "oldest": "2026-09-11T12:36:25+00:00",
+   "newest": "2026-12-19T14:24:43+00:00",
+   "frozen": false
+  },
+  "hamel": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2024-07-29T07:00:00+00:00",
+   "newest": "2026-12-17T08:00:00+00:00",
+   "frozen": false
+  },
+  "lilian_weng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 53,
+   "oldest": "2001-01-01T00:00:00+00:00",
+   "newest": "2026-07-04T00:00:00+00:00",
+   "frozen": true
+  },
+  "raschka": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2025-12-30T12:22:26+00:00",
+   "newest": "2026-12-21T23:10:40+00:00",
+   "frozen": false
+  },
+  "addy_osmani": {
+   "ok": true,
+   "weekly_read": "https://addyo.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "pragmatic_engineer": {
+   "ok": true,
+   "kept": 5,
+   "returned": 20,
+   "oldest": "2026-11-06T19:39:15+00:00",
+   "newest": "2026-12-23T13:02:41+00:00",
+   "frozen": false
+  },
+  "seattle_data_guy": {
+   "ok": true,
+   "weekly_read": "https://seattledataguy.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "joe_reis": {
+   "ok": true,
+   "weekly_read": "https://joereis.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "dbt_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-10-27T18:03:00+00:00",
+   "newest": "2026-12-22T19:17:00+00:00",
+   "frozen": false
+  },
+  "dagster_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 186,
+   "oldest": "2021-11-16T00:00:00+00:00",
+   "newest": "2026-12-21T00:00:00+00:00",
+   "frozen": false
+  },
+  "clickhouse_blog": {
+   "ok": true,
+   "kept": 15,
+   "returned": 997,
+   "oldest": "2016-06-15T00:00:00+00:00",
+   "newest": "2026-12-22T16:34:02+00:00",
+   "frozen": false
+  },
+  "kx_blog": {
+   "ok": true,
+   "kept": 3,
+   "returned": 10,
+   "oldest": "2026-11-13T15:54:00+00:00",
+   "newest": "2026-12-23T10:23:57+00:00",
+   "frozen": false
+  },
+  "openai_news": {
+   "ok": true,
+   "kept": 25,
+   "returned": 1492,
+   "oldest": "2015-12-11T08:00:00+00:00",
+   "newest": "2026-12-23T00:00:00+00:00",
+   "frozen": false
+  },
+  "google_research": {
+   "ok": true,
+   "kept": 5,
+   "returned": 100,
+   "oldest": "2026-02-05T08:28:00+00:00",
+   "newest": "2026-12-23T15:21:10+00:00",
+   "frozen": false
+  },
+  "hf_blog": {
+   "ok": true,
+   "kept": 12,
+   "returned": 100,
+   "oldest": "2026-08-21T00:00:00+00:00",
+   "newest": "2026-12-21T18:12:39+00:00",
+   "frozen": false
+  },
+  "shopify_eng": {
+   "ok": true,
+   "kept": 1,
+   "returned": 447,
+   "oldest": "2010-10-15T13:00:00+00:00",
+   "newest": "2026-12-08T13:57:57+00:00",
+   "frozen": false
+  },
+  "airbnb_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-08-12T17:01:04+00:00",
+   "newest": "2026-11-17T18:01:03+00:00",
+   "frozen": true
+  },
+  "doordash_eng": {
+   "ok": true,
+   "weekly_read": "https://careersatdoordash.com/engineering-blog/",
+   "why": "No working feed (403); page has no feed link"
+  },
+  "uber_eng": {
+   "ok": true,
+   "weekly_read": "https://www.uber.com/blog/engineering/",
+   "why": "Feed refused (406)"
+  },
+  "ramp_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 55,
+   "oldest": "2021-05-24T17:00:00+00:00",
+   "newest": "2026-12-23T17:00:00+00:00",
+   "frozen": false
+  },
+  "stripe_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-11-23T00:00:00+00:00",
+   "newest": "2026-12-18T00:00:00+00:00",
+   "frozen": false
+  },
+  "citation_needed": {
+   "ok": true,
+   "kept": 4,
+   "returned": 15,
+   "oldest": "2026-08-31T16:24:45+00:00",
+   "newest": "2026-12-19T21:39:21+00:00",
+   "frozen": false
+  },
+  "gh_clickhouse": {
+   "ok": true,
+   "kept": 13,
+   "returned": 200,
+   "oldest": "2026-10-13T12:28:33+00:00",
+   "newest": "2026-12-23T17:37:03+00:00",
+   "frozen": false
+  },
+  "gh_dbt_core": {
+   "ok": true,
+   "kept": 3,
+   "returned": 100,
+   "oldest": "2025-08-07T21:54:11+00:00",
+   "newest": "2026-12-03T09:55:57+00:00",
+   "frozen": false
+  },
+  "gh_dagster": {
+   "ok": true,
+   "kept": 1,
+   "returned": 100,
+   "oldest": "2025-01-29T21:46:04+00:00",
+   "newest": "2026-12-18T23:05:01+00:00",
+   "frozen": false
+  },
+  "gh_freqtrade": {
+   "ok": true,
+   "kept": 1,
+   "returned": 100,
+   "oldest": "2019-08-28T17:27:27+00:00",
+   "newest": "2026-11-30T18:34:08+00:00",
+   "frozen": false
+  },
+  "gh_hummingbot": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2019-07-29T19:10:53+00:00",
+   "newest": "2026-11-18T13:37:49+00:00",
+   "frozen": true
+  },
+  "gh_jesse": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  },
+  "gh_freqtrade_mcp": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  },
+  "hn": {
+   "ok": true,
+   "kept": 50,
+   "returned": 619,
+   "oldest": "2026-11-23T01:13:51+00:00",
+   "newest": "2026-12-06T23:45:32+00:00",
+   "frozen": false
+  },
+  "hf_papers": {
+   "ok": true,
+   "kept": 80,
+   "returned": 638,
+   "oldest": "2026-10-18T20:00:00+00:00",
+   "newest": "2026-12-18T19:00:00+00:00",
+   "frozen": false
+  },
+  "arxiv_se_agents": {
+   "ok": true,
+   "kept": 176,
+   "returned": 176,
+   "oldest": "2026-11-23T02:14:13+00:00",
+   "newest": "2026-12-06T19:10:07+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_ai_agents": {
+   "ok": true,
+   "kept": 118,
+   "returned": 118,
+   "oldest": "2026-11-23T07:35:54+00:00",
+   "newest": "2026-12-06T19:02:56+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_db": {
+   "ok": true,
+   "kept": 35,
+   "returned": 35,
+   "oldest": "2026-11-23T11:06:44+00:00",
+   "newest": "2026-12-06T19:35:42+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_qfin": {
+   "ok": true,
+   "kept": 6,
+   "returned": 6,
+   "oldest": "2026-11-23T09:44:20+00:00",
+   "newest": "2026-12-06T16:20:07+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "lobsters": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-12-22T04:59:44-06:00",
+   "newest": "2026-12-24T02:18:22-06:00",
+   "frozen": false
+  },
+  "reddit_localllama": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "reddit_dataeng": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/dataengineering/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "reddit_algotrading": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/algotrading/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "arxiv_trading": {
+   "ok": true,
+   "kept": 17,
+   "returned": 17,
+   "oldest": "2026-11-23T01:54:32+00:00",
+   "newest": "2026-12-06T04:52:10+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "gh_claude_code": {
+   "ok": true,
+   "kept": 7,
+   "returned": 100,
+   "oldest": "2026-08-20T20:33:51+00:00",
+   "newest": "2026-12-24T03:55:01+00:00",
+   "frozen": false
+  },
+  "anthropic_engineering": {
+   "ok": true,
+   "weekly_read": "https://www.anthropic.com/engineering",
+   "why": "No feed published"
+  },
+  "hn_github": {
+   "ok": true,
+   "kept": 10,
+   "returned": 97,
+   "oldest": "2026-11-23T03:49:24+00:00",
+   "newest": "2026-12-06T21:47:15+00:00",
+   "frozen": false
+  }
+ },
+ "errors": []
+}
