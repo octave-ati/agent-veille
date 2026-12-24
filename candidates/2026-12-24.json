@@ -1,8 +1,8 @@
 {
  "date": "2026-12-24",
  "mode": "daily",
- "generated_at": "2026-12-24T10:16:39.549173+00:00",
- "votes_observed_at": "2026-12-24T10:16:39.549173+00:00",
+ "generated_at": "2026-12-24T21:59:31.445908+00:00",
+ "votes_observed_at": "2026-12-24T21:59:31.445908+00:00",
  "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
  "items": [
   {
@@ -16,8 +16,8 @@
    "topics": [
     "A"
    ],
-   "votes": 1755,
-   "comments": 523,
+   "votes": 1759,
+   "comments": 524,
    "discussion_url": "https://news.ycombinator.com/item?id=51002442",
    "excerpt": ""
   },
@@ -32,8 +32,8 @@
    "topics": [
     "A"
    ],
-   "votes": 1605,
-   "comments": 724,
+   "votes": 1629,
+   "comments": 733,
    "discussion_url": "https://news.ycombinator.com/item?id=51019938",
    "excerpt": ""
   },
@@ -48,8 +48,8 @@
    "topics": [
     "A"
    ],
-   "votes": 1576,
-   "comments": 330,
+   "votes": 1582,
+   "comments": 334,
    "discussion_url": "https://news.ycombinator.com/item?id=51008586",
    "excerpt": ""
   },
@@ -65,8 +65,8 @@
     "A",
     "B"
    ],
-   "votes": 1382,
-   "comments": 550,
+   "votes": 1388,
+   "comments": 557,
    "discussion_url": "https://news.ycombinator.com/item?id=51002896",
    "excerpt": ""
   },
@@ -81,8 +81,8 @@
    "topics": [
     "A"
    ],
-   "votes": 1229,
-   "comments": 655,
+   "votes": 1232,
+   "comments": 657,
    "discussion_url": "https://news.ycombinator.com/item?id=51000839",
    "excerpt": ""
   },
@@ -97,8 +97,8 @@
    "topics": [
     "A"
    ],
-   "votes": 931,
-   "comments": 183,
+   "votes": 934,
+   "comments": 184,
    "discussion_url": "https://news.ycombinator.com/item?id=51000756",
    "excerpt": ""
   },
@@ -113,8 +113,8 @@
    "topics": [
     "A"
    ],
-   "votes": 854,
-   "comments": 141,
+   "votes": 856,
+   "comments": 143,
    "discussion_url": "https://news.ycombinator.com/item?id=51000903",
    "excerpt": ""
   },
@@ -129,7 +129,7 @@
    "topics": [
     "A"
    ],
-   "votes": 718,
+   "votes": 719,
    "comments": 119,
    "discussion_url": "https://news.ycombinator.com/item?id=50999634",
    "excerpt": ""
@@ -145,9 +145,25 @@
    "topics": [
     "A"
    ],
-   "votes": 667,
-   "comments": 281,
+   "votes": 669,
+   "comments": 283,
    "discussion_url": "https://news.ycombinator.com/item?id=51009951",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://micjm.com/blog/opus-5.6-most-condescending",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending",
+   "published": "2026-12-23T23:53:32+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 631,
+   "comments": 282,
+   "discussion_url": "https://news.ycombinator.com/item?id=51030873",
    "excerpt": ""
   },
   {
@@ -161,8 +177,8 @@
    "topics": [
     "A"
    ],
-   "votes": 585,
-   "comments": 186,
+   "votes": 593,
+   "comments": 187,
    "discussion_url": "https://news.ycombinator.com/item?id=51022703",
    "excerpt": ""
   },
@@ -177,8 +193,8 @@
    "topics": [
     "A"
    ],
-   "votes": 531,
-   "comments": 533,
+   "votes": 532,
+   "comments": 535,
    "discussion_url": "https://news.ycombinator.com/item?id=51010756",
    "excerpt": ""
   },
@@ -193,73 +209,9 @@
    "topics": [
     "A"
    ],
-   "votes": 517,
-   "comments": 179,
+   "votes": 530,
+   "comments": 190,
    "discussion_url": "https://news.ycombinator.com/item?id=51019176",
-   "excerpt": ""
-  },
-  {
-   "id": "url:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-   "title": "Google got Gemini back to the frontier",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-   "published": "2026-12-22T19:47:35+00:00",
-   "source_id": "hn",
-   "source": "Hacker News",
-   "tier": 3,
-   "topics": [
-    "A"
-   ],
-   "votes": 486,
-   "comments": 255,
-   "discussion_url": "https://news.ycombinator.com/item?id=51012173",
-   "excerpt": ""
-  },
-  {
-   "id": "url:https://micjm.com/blog/opus-5.6-most-condescending",
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "url": "https://micjm.com/blog/opus-5.6-most-condescending",
-   "published": "2026-12-23T23:53:32+00:00",
-   "source_id": "hn",
-   "source": "Hacker News",
-   "tier": 3,
-   "topics": [
-    "A"
-   ],
-   "votes": 470,
-   "comments": 236,
-   "discussion_url": "https://news.ycombinator.com/item?id=51030873",
-   "excerpt": ""
-  },
-  {
-   "id": "url:https://mistral.ai/pricing",
-   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-   "url": "https://mistral.ai/pricing",
-   "published": "2026-12-22T22:02:33+00:00",
-   "source_id": "hn",
-   "source": "Hacker News",
-   "tier": 3,
-   "topics": [
-    "A"
-   ],
-   "votes": 407,
-   "comments": 128,
-   "discussion_url": "https://news.ycombinator.com/item?id=51014479",
-   "excerpt": ""
-  },
-  {
-   "id": "url:https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "title": "A sonnet for another machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "published": "2026-12-24T02:13:48+00:00",
-   "source_id": "hn",
-   "source": "Hacker News",
-   "tier": 3,
-   "topics": [
-    "A"
-   ],
-   "votes": 379,
-   "comments": 377,
-   "discussion_url": "https://news.ycombinator.com/item?id=51032133",
    "excerpt": ""
   },
   {
@@ -273,9 +225,57 @@
    "topics": [
     "A"
    ],
-   "votes": 348,
-   "comments": 120,
+   "votes": 522,
+   "comments": 186,
    "discussion_url": "https://news.ycombinator.com/item?id=51030851",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+   "published": "2026-12-22T19:47:35+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 489,
+   "comments": 255,
+   "discussion_url": "https://news.ycombinator.com/item?id=51012173",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "title": "A sonnet for another machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "published": "2026-12-24T02:13:48+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 438,
+   "comments": 453,
+   "discussion_url": "https://news.ycombinator.com/item?id=51032133",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://mistral.ai/pricing",
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing",
+   "published": "2026-12-22T22:02:33+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 415,
+   "comments": 128,
+   "discussion_url": "https://news.ycombinator.com/item?id=51014479",
    "excerpt": ""
   },
   {
@@ -289,9 +289,57 @@
    "topics": [
     "A"
    ],
-   "votes": 342,
+   "votes": 345,
    "comments": 69,
    "discussion_url": "https://news.ycombinator.com/item?id=51023701",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "title": "OpenAI has banned composing music in Codex",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "published": "2026-12-24T12:47:51+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 335,
+   "comments": 209,
+   "discussion_url": "https://news.ycombinator.com/item?id=51036911",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/openai/codex/issues/70477",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "published": "2026-12-24T20:02:13+00:00",
+   "source_id": "hn_github",
+   "source": "GitHub projects on Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 243,
+   "comments": 75,
+   "discussion_url": "https://news.ycombinator.com/item?id=51042083",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/openai/codex/issues/70477",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "published": "2026-12-24T20:02:13+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 242,
+   "comments": 72,
+   "discussion_url": "https://news.ycombinator.com/item?id=51042083",
    "excerpt": ""
   },
   {
@@ -305,8 +353,8 @@
    "topics": [
     "B"
    ],
-   "votes": 222,
-   "comments": 192,
+   "votes": 228,
+   "comments": 201,
    "discussion_url": "https://news.ycombinator.com/item?id=51019266",
    "excerpt": ""
   },
@@ -322,9 +370,25 @@
     "A",
     "B"
    ],
-   "votes": 214,
-   "comments": 128,
+   "votes": 225,
+   "comments": 130,
    "discussion_url": "https://news.ycombinator.com/item?id=51021542",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "published": "2026-12-23T19:56:25+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 208,
+   "comments": 98,
+   "discussion_url": "https://news.ycombinator.com/item?id=51028083",
    "excerpt": ""
   },
   {
@@ -338,42 +402,58 @@
    "topics": [
     "B"
    ],
-   "votes": 203,
+   "votes": 201,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.34628",
    "excerpt": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrato"
   },
   {
-   "id": "url:https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "published": "2026-12-23T19:56:25+00:00",
+   "id": "url:https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
+   "published": "2026-12-24T05:23:39+00:00",
    "source_id": "hn",
    "source": "Hacker News",
    "tier": 3,
    "topics": [
     "B"
    ],
-   "votes": 171,
-   "comments": 82,
-   "discussion_url": "https://news.ycombinator.com/item?id=51028083",
+   "votes": 198,
+   "comments": 74,
+   "discussion_url": "https://news.ycombinator.com/item?id=51033607",
    "excerpt": ""
   },
   {
-   "id": "arxiv:2612.18102",
-   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-   "url": "https://arxiv.org/abs/2612.18102",
-   "published": "2026-12-10T19:00:00+00:00",
+   "id": "arxiv:2612.39766",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "url": "https://arxiv.org/abs/2612.39766",
+   "published": "2026-12-22T19:00:00+00:00",
    "source_id": "hf_papers",
    "source": "Hugging Face daily papers",
    "tier": 3,
    "topics": [
     "B"
    ],
-   "votes": 167,
+   "votes": 192,
    "comments": null,
-   "discussion_url": "https://huggingface.co/papers/2612.18102",
-   "excerpt": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate reposi"
+   "discussion_url": "https://huggingface.co/papers/2612.39766",
+   "excerpt": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontie"
+  },
+  {
+   "id": "arxiv:2612.37536",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "url": "https://arxiv.org/abs/2612.37536",
+   "published": "2026-12-21T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 161,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.37536",
+   "excerpt": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-drive"
   },
   {
    "id": "url:https://github.com/day50-dev/unrefuse",
@@ -382,6 +462,23 @@
    "published": "2026-12-22T03:39:25+00:00",
    "source_id": "hn",
    "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": 142,
+   "comments": 27,
+   "discussion_url": "https://news.ycombinator.com/item?id=51001491",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/day50-dev/unrefuse",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "published": "2026-12-22T03:39:25+00:00",
+   "source_id": "hn_github",
+   "source": "GitHub projects on Hacker News",
    "tier": 3,
    "topics": [
     "A",
@@ -403,41 +500,9 @@
    "topics": [
     "A"
    ],
-   "votes": 108,
-   "comments": 32,
+   "votes": 126,
+   "comments": 36,
    "discussion_url": "https://news.ycombinator.com/item?id=51023360",
-   "excerpt": ""
-  },
-  {
-   "id": "arxiv:2612.37536",
-   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-   "url": "https://arxiv.org/abs/2612.37536",
-   "published": "2026-12-21T19:00:00+00:00",
-   "source_id": "hf_papers",
-   "source": "Hugging Face daily papers",
-   "tier": 3,
-   "topics": [
-    "B"
-   ],
-   "votes": 106,
-   "comments": null,
-   "discussion_url": "https://huggingface.co/papers/2612.37536",
-   "excerpt": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-drive"
-  },
-  {
-   "id": "url:https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-   "title": "Did OpenAI just ban Codex from composing music through code?",
-   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-   "published": "2026-12-24T05:23:39+00:00",
-   "source_id": "hn",
-   "source": "Hacker News",
-   "tier": 3,
-   "topics": [
-    "B"
-   ],
-   "votes": 104,
-   "comments": 41,
-   "discussion_url": "https://news.ycombinator.com/item?id=51033607",
    "excerpt": ""
   },
   {
@@ -452,7 +517,7 @@
     "A",
     "B"
    ],
-   "votes": 101,
+   "votes": 115,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.33656",
    "excerpt": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved"
@@ -468,26 +533,42 @@
    "topics": [
     "B"
    ],
-   "votes": 98,
+   "votes": 100,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.36899",
    "excerpt": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execu"
   },
   {
-   "id": "arxiv:2612.31362",
-   "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-   "url": "https://arxiv.org/abs/2612.31362",
-   "published": "2026-12-17T19:00:00+00:00",
+   "id": "url:https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+   "published": "2026-12-23T20:58:30+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 100,
+   "comments": 93,
+   "discussion_url": "https://news.ycombinator.com/item?id=51028795",
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.18102",
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+   "url": "https://arxiv.org/abs/2612.18102",
+   "published": "2026-12-10T19:00:00+00:00",
    "source_id": "hf_papers",
    "source": "Hugging Face daily papers",
    "tier": 3,
    "topics": [
     "B"
    ],
-   "votes": 96,
+   "votes": 91,
    "comments": null,
-   "discussion_url": "https://huggingface.co/papers/2612.31362",
-   "excerpt": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organi"
+   "discussion_url": "https://huggingface.co/papers/2612.18102",
+   "excerpt": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate reposi"
   },
   {
    "id": "arxiv:2612.35593",
@@ -500,7 +581,7 @@
    "topics": [
     "B"
    ],
-   "votes": 90,
+   "votes": 91,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.35593",
    "excerpt": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing"
@@ -516,16 +597,16 @@
    "topics": [
     "B"
    ],
-   "votes": 79,
+   "votes": 60,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.35514",
    "excerpt": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body moti"
   },
   {
-   "id": "arxiv:2612.30173",
-   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-   "url": "https://arxiv.org/abs/2612.30173",
-   "published": "2026-12-17T19:00:00+00:00",
+   "id": "arxiv:2612.35112",
+   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+   "url": "https://arxiv.org/abs/2612.35112",
+   "published": "2026-12-20T19:00:00+00:00",
    "source_id": "hf_papers",
    "source": "Hugging Face daily papers",
    "tier": 3,
@@ -534,8 +615,24 @@
    ],
    "votes": 56,
    "comments": null,
-   "discussion_url": "https://huggingface.co/papers/2612.30173",
-   "excerpt": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may"
+   "discussion_url": "https://huggingface.co/papers/2612.35112",
+   "excerpt": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through pl"
+  },
+  {
+   "id": "arxiv:2612.39625",
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+   "url": "https://arxiv.org/abs/2612.39625",
+   "published": "2026-12-22T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 53,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.39625",
+   "excerpt": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses "
   },
   {
    "id": "arxiv:2612.34550",
@@ -554,20 +651,36 @@
    "excerpt": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, a"
   },
   {
-   "id": "arxiv:2612.39625",
-   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-   "url": "https://arxiv.org/abs/2612.39625",
-   "published": "2026-12-22T19:00:00+00:00",
+   "id": "arxiv:2612.31362",
+   "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+   "url": "https://arxiv.org/abs/2612.31362",
+   "published": "2026-12-17T19:00:00+00:00",
    "source_id": "hf_papers",
    "source": "Hugging Face daily papers",
    "tier": 3,
    "topics": [
     "B"
    ],
-   "votes": 51,
+   "votes": 47,
    "comments": null,
-   "discussion_url": "https://huggingface.co/papers/2612.39625",
-   "excerpt": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses "
+   "discussion_url": "https://huggingface.co/papers/2612.31362",
+   "excerpt": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organi"
+  },
+  {
+   "id": "arxiv:2612.30173",
+   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+   "url": "https://arxiv.org/abs/2612.30173",
+   "published": "2026-12-17T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 45,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.30173",
+   "excerpt": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may"
   },
   {
    "id": "arxiv:2612.34577",
@@ -580,7 +693,7 @@
    "topics": [
     "B"
    ],
-   "votes": 46,
+   "votes": 45,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.34577",
    "excerpt": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints and compares the results with the source images to guide further revisions. We r"
@@ -596,7 +709,7 @@
    "topics": [
     "B"
    ],
-   "votes": 43,
+   "votes": 39,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.35234",
    "excerpt": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework fo"
@@ -612,27 +725,10 @@
    "topics": [
     "B"
    ],
-   "votes": 40,
+   "votes": 39,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.34071",
    "excerpt": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geom"
-  },
-  {
-   "id": "arxiv:2612.35428",
-   "title": "Intellect-4",
-   "url": "https://arxiv.org/abs/2612.35428",
-   "published": "2026-12-20T19:00:00+00:00",
-   "source_id": "hf_papers",
-   "source": "Hugging Face daily papers",
-   "tier": 3,
-   "topics": [
-    "A",
-    "B"
-   ],
-   "votes": 36,
-   "comments": null,
-   "discussion_url": "https://huggingface.co/papers/2612.35428",
-   "excerpt": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it ope"
   },
   {
    "id": "arxiv:2612.35410",
@@ -651,6 +747,23 @@
    "excerpt": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. We introduce BeyondDRC, an open benchmark of 30 SkyWater SKY130A analog circuits anchored by 248 hours of full-custom human-expert r"
   },
   {
+   "id": "arxiv:2612.35428",
+   "title": "INTELLECT-4: Technical Report",
+   "url": "https://arxiv.org/abs/2612.35428",
+   "published": "2026-12-21T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": 36,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.35428",
+   "excerpt": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it ope"
+  },
+  {
    "id": "arxiv:2612.29342",
    "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
    "url": "https://arxiv.org/abs/2612.29342",
@@ -667,38 +780,6 @@
    "excerpt": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances d"
   },
   {
-   "id": "arxiv:2612.35112",
-   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-   "url": "https://arxiv.org/abs/2612.35112",
-   "published": "2026-12-20T19:00:00+00:00",
-   "source_id": "hf_papers",
-   "source": "Hugging Face daily papers",
-   "tier": 3,
-   "topics": [
-    "B"
-   ],
-   "votes": 32,
-   "comments": null,
-   "discussion_url": "https://huggingface.co/papers/2612.35112",
-   "excerpt": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through pl"
-  },
-  {
-   "id": "arxiv:2612.37602",
-   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-   "url": "https://arxiv.org/abs/2612.37602",
-   "published": "2026-12-21T19:00:00+00:00",
-   "source_id": "hf_papers",
-   "source": "Hugging Face daily papers",
-   "tier": 3,
-   "topics": [
-    "B"
-   ],
-   "votes": 30,
-   "comments": null,
-   "discussion_url": "https://huggingface.co/papers/2612.37602",
-   "excerpt": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments a"
-  },
-  {
    "id": "arxiv:2612.34691",
    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
    "url": "https://arxiv.org/abs/2612.34691",
@@ -709,26 +790,10 @@
    "topics": [
     "B"
    ],
-   "votes": 28,
+   "votes": 31,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.34691",
    "excerpt": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved in"
-  },
-  {
-   "id": "arxiv:2612.39766",
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-   "url": "https://arxiv.org/abs/2612.39766",
-   "published": "2026-12-22T19:00:00+00:00",
-   "source_id": "hf_papers",
-   "source": "Hugging Face daily papers",
-   "tier": 3,
-   "topics": [
-    "B"
-   ],
-   "votes": 28,
-   "comments": null,
-   "discussion_url": "https://huggingface.co/papers/2612.39766",
-   "excerpt": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontie"
   },
   {
    "id": "arxiv:2612.38306",
@@ -741,10 +806,26 @@
    "topics": [
     "B"
    ],
-   "votes": 27,
+   "votes": 30,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.38306",
    "excerpt": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps t"
+  },
+  {
+   "id": "arxiv:2612.37602",
+   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+   "url": "https://arxiv.org/abs/2612.37602",
+   "published": "2026-12-21T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 29,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.37602",
+   "excerpt": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments a"
   },
   {
    "id": "arxiv:2612.33998",
@@ -757,10 +838,26 @@
    "topics": [
     "B"
    ],
-   "votes": 26,
+   "votes": 25,
    "comments": null,
    "discussion_url": "https://huggingface.co/papers/2612.33998",
    "excerpt": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the ru"
+  },
+  {
+   "id": "arxiv:2612.39200",
+   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+   "url": "https://arxiv.org/abs/2612.39200",
+   "published": "2026-12-22T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 22,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.39200",
+   "excerpt": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that satisfy professional requirements. We introduce See2Work, a benchmark of 120 visual working tasks across nine occupational domains and 24 scenarios. The tasks connect observations from images and videos to professional judgments and usable work products. Our construction pipeline b"
   },
   {
    "id": "arxiv:2612.31345",
@@ -927,6 +1024,23 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "LLM-driven discovery pairs a language model with a search harness that iteratively generates, executes, and evaluates candidate solutions. New harnesses are usually evaluated on different tasks, models, and budgets, making direct comparisons difficult. We compare eleven harnesses across five tasks in mathematical construction, GPU kernel optimization, and language-model training. The harnesses span search strategies, including independent sampling, greedy refinement, tree search, evolutionary search, and agent-directed search. We benchmark all harnesses with two model backbones and shared eval"
+  },
+  {
+   "id": "gh:anthropics/claude-code@v2.1.355",
+   "title": "anthropics/claude-code v2.1.355",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+   "published": "2026-12-22T05:55:45+00:00",
+   "source_id": "gh_claude_code",
+   "source": "Claude Code releases",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "## What's changed - Bug fixes and reliability improvements"
   },
   {
    "id": "arxiv:2612.36371",
@@ -1304,6 +1418,23 @@
    "excerpt": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develop"
   },
   {
+   "id": "gh:anthropics/claude-code@v2.1.356",
+   "title": "anthropics/claude-code v2.1.356",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+   "published": "2026-12-22T18:45:18+00:00",
+   "source_id": "gh_claude_code",
+   "source": "Claude Code releases",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "## What's changed - Bug fixes and reliability improvements"
+  },
+  {
    "id": "gh:clickhouse/clickhouse@v26.8.73.10-lts",
    "title": "ClickHouse/ClickHouse Release v26.8.73.10-lts",
    "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.73.10-lts",
@@ -1419,22 +1550,6 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "Software engineering agents are trained by distilling a teacher model into a student model. The teacher generates rollouts on executable tasks that hidden tests check, and its successful rollouts become the student's training examples. Existing training sets provide one problem statement per task, so the teacher spends its whole budget of k rollouts on the same statement. However, if this statement omits a requirement that the hidden tests check, the teacher can miss that requirement in every rollout, and lead to a failure trajectory. To address this problem, we propose Statement Portfolios, a"
-  },
-  {
-   "id": "url:https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom",
-   "title": "Bloom: a (wip) design language for agentic development",
-   "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom",
-   "published": "2026-12-22T23:29:27-06:00",
-   "source_id": "lobsters",
-   "source": "Lobsters",
-   "tier": 3,
-   "topics": [
-    "B"
-   ],
-   "votes": null,
-   "comments": null,
-   "discussion_url": null,
-   "excerpt": "Comments"
   },
   {
    "id": "arxiv:2612.38056",
@@ -1603,6 +1718,23 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "Reproducing system-level concurrency bugs is challenging because it requires failure-inducing inputs from multiple processes along with the system-call interleaving that triggers the bug. Recent work introduces semi-automated techniques that simplify reproduction, but these approaches still require substantial manual effort. In parallel, although LLM-based fully automated methods achieve strong performance in other software domains, their application to system-level concurrency bugs remains unexplored. To address this gap, we present SysConAgent, the first fully automated multi-agent framework"
+  },
+  {
+   "id": "gh:anthropics/claude-code@v2.1.357",
+   "title": "anthropics/claude-code v2.1.357",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+   "published": "2026-12-23T03:05:04+00:00",
+   "source_id": "gh_claude_code",
+   "source": "Claude Code releases",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "## What's changed - Bug fixes and reliability improvements"
   },
   {
    "id": "url:https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a",
@@ -2018,6 +2150,41 @@
    "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , yout"
   },
   {
+   "id": "url:https://tldr.tech/ai/2026-12-24",
+   "title": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐",
+   "url": "https://tldr.tech/ai/2026-12-24",
+   "published": "2026-12-24T00:00:00+00:00",
+   "source_id": "tldr_ai",
+   "source": "TLDR AI",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "gh:anthropics/claude-code@v2.1.358",
+   "title": "anthropics/claude-code v2.1.358",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "published": "2026-12-24T03:55:01+00:00",
+   "source_id": "gh_claude_code",
+   "source": "Claude Code releases",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "## What's changed - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing"
+  },
+  {
    "id": "url:https://latent.space/p/ainews-agent-oversight",
    "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
    "url": "https://latent.space/p/ainews-agent-oversight",
@@ -2034,15 +2201,50 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "December 23, 2026 — How three labs supervise the agents helping build their next models."
+  },
+  {
+   "id": "gh:clickhouse/clickhouse@v26.8.75.5-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.75.5-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.75.5-lts",
+   "published": "2026-12-24T17:28:41+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://latent.space/p/greptile",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "url": "https://latent.space/p/greptile",
+   "published": "2026-12-24T19:22:22+00:00",
+   "source_id": "latent_space",
+   "source": "Latent Space and AINews",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to..."
   }
  ],
  "sources": {
   "latent_space": {
    "ok": true,
-   "kept": 4,
+   "kept": 5,
    "returned": 20,
-   "oldest": "2026-12-10T21:51:50+00:00",
-   "newest": "2026-12-24T08:09:05+00:00",
+   "oldest": "2026-12-12T01:57:00+00:00",
+   "newest": "2026-12-24T19:22:22+00:00",
    "frozen": false
   },
   "simon_willison": {
@@ -2055,10 +2257,10 @@
   },
   "tldr_ai": {
    "ok": true,
-   "kept": 2,
+   "kept": 3,
    "returned": 20,
-   "oldest": "2026-11-26T00:00:00+00:00",
-   "newest": "2026-12-23T00:00:00+00:00",
+   "oldest": "2026-11-27T00:00:00+00:00",
+   "newest": "2026-12-24T00:00:00+00:00",
    "frozen": false
   },
   "data_eng_weekly": {
@@ -2237,10 +2439,10 @@
   },
   "gh_clickhouse": {
    "ok": true,
-   "kept": 2,
+   "kept": 3,
    "returned": 100,
-   "oldest": "2026-11-30T12:55:18+00:00",
-   "newest": "2026-12-23T17:37:03+00:00",
+   "oldest": "2026-12-01T12:55:26+00:00",
+   "newest": "2026-12-24T17:28:41+00:00",
    "frozen": false
   },
   "gh_dbt_core": {
@@ -2293,16 +2495,16 @@
   },
   "hn": {
    "ok": true,
-   "kept": 24,
-   "returned": 103,
+   "kept": 27,
+   "returned": 130,
    "oldest": "2026-12-22T00:09:39+00:00",
-   "newest": "2026-12-24T06:01:58+00:00",
+   "newest": "2026-12-24T20:02:13+00:00",
    "frozen": false
   },
   "hf_papers": {
    "ok": true,
-   "kept": 25,
-   "returned": 143,
+   "kept": 26,
+   "returned": 151,
    "oldest": "2026-11-06T19:00:00+00:00",
    "newest": "2026-12-22T19:00:00+00:00",
    "frozen": false
@@ -2345,10 +2547,10 @@
   },
   "lobsters": {
    "ok": true,
-   "kept": 1,
+   "kept": 0,
    "returned": 25,
-   "oldest": "2026-12-22T04:59:44-06:00",
-   "newest": "2026-12-24T02:18:22-06:00",
+   "oldest": "2026-12-22T12:05:54-06:00",
+   "newest": "2026-12-24T14:23:55-06:00",
    "frozen": false
   },
   "reddit_localllama": {
@@ -2373,6 +2575,27 @@
    "oldest": "2026-12-22T06:55:38+00:00",
    "newest": "2026-12-23T17:15:37+00:00",
    "capped": false,
+   "frozen": false
+  },
+  "gh_claude_code": {
+   "ok": true,
+   "kept": 4,
+   "returned": 100,
+   "oldest": "2026-08-20T20:33:51+00:00",
+   "newest": "2026-12-24T03:55:01+00:00",
+   "frozen": false
+  },
+  "anthropic_engineering": {
+   "ok": true,
+   "weekly_read": "https://www.anthropic.com/engineering",
+   "why": "No feed published"
+  },
+  "hn_github": {
+   "ok": true,
+   "kept": 2,
+   "returned": 20,
+   "oldest": "2026-12-22T03:39:25+00:00",
+   "newest": "2026-12-24T20:02:13+00:00",
    "frozen": false
   }
  },
