@@ -234,9 +234,26 @@ def fetch_github_releases(src, start, end):
 
 
 def fetch_hn(src, start, end):
+    """Hacker News stories. The API stops at 1,000 hits a query, so long windows are split."""
+    items, dates = [], []
+    lo = start
+    while lo < end:
+        hi = min(lo + timedelta(days=3), end)
+        got, seen = hn_window(src, lo, hi)
+        items.extend(got)
+        dates.extend(seen)
+        lo = hi
+    return items, depth_stats(dates)
+
+
+def hn_window(src, start, end):
     items, dates, page = [], [], 0
+    extra = {}
+    if src.get("url_contains"):  # for example github.com: only links to that site
+        extra = {"query": src["url_contains"], "restrictSearchableAttributes": "url"}
     while page < src.get("max_pages", 10):
         url = HN_API + "?" + urllib.parse.urlencode({
+            **extra,
             "tags": "story",
             "numericFilters": (f"created_at_i>={int(start.timestamp())},"
                                f"created_at_i<{int(end.timestamp())},"
@@ -262,7 +279,7 @@ def fetch_hn(src, start, end):
         if page >= data.get("nbPages", 0):
             break
         time.sleep(0.3)
-    return items, depth_stats(dates)
+    return items, dates
 
 
 def fetch_hf_papers(src, start, end):

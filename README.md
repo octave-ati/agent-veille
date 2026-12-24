@@ -10,7 +10,7 @@ It doesn't choose anything. Every day it gathers candidate items from about 45 s
 |---|---|
 | `sources.json` | Topics (A to F) with their keywords, and every source with its tier and type |
 | `collector/collect.py` | The collector, using Python's standard library only |
-| `.github/workflows/collect.yml` | Runs daily at 03:17 UTC; also runs by hand or for a backfill |
+| `.github/workflows/collect.yml` | Runs daily at 17:17 UTC; also runs by hand or for a backfill |
 | `candidates/` | One JSON file per day: candidates, per-source depth and errors |
 | `backfill-request.json` | Committing a change to this file starts a backfill for its date range |
 

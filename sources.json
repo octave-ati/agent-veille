@@ -598,6 +598,37 @@
       "topics": [
         "F"
       ]
+    },
+    {
+      "id": "gh_claude_code",
+      "name": "Claude Code releases",
+      "type": "github_releases",
+      "repo": "anthropics/claude-code",
+      "tier": 2,
+      "topics": [
+        "B"
+      ]
+    },
+    {
+      "id": "anthropic_engineering",
+      "name": "Anthropic engineering blog",
+      "type": "weekly_read",
+      "url": "https://www.anthropic.com/engineering",
+      "tier": 2,
+      "topics": [
+        "B"
+      ],
+      "why": "No feed published"
+    },
+    {
+      "id": "hn_github",
+      "name": "GitHub projects on Hacker News",
+      "type": "hn",
+      "url_contains": "github.com",
+      "min_points": 30,
+      "max_pages": 5,
+      "tier": 3,
+      "topics": "route"
     }
   ]
 }

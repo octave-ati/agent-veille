@@ -1,5 +1,5 @@
 {
-  "from": "2026-12-07",
-  "to": "2026-12-22",
-  "reason": "Rerun after source fixes: arXiv paging, GitHub releases API, weekly-read sources, new arXiv trading query."
+  "from": "2026-11-23",
+  "to": "2026-12-06",
+  "reason": "Two earlier pilot weeks, with the new sources."
 }

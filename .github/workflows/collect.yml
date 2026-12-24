@@ -2,7 +2,7 @@ name: collect
 
 on:
   schedule:
-    - cron: "17 3 * * *"          # every day at 03:17 UTC
+    - cron: "17 17 * * *"         # every day at 17:17 UTC, so a late start still lands before Monday 7:40 in Paris
   workflow_dispatch:
     inputs:
       from:
