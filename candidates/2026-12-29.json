@@ -1,0 +1,750 @@
+{
+ "date": "2026-12-29",
+ "mode": "daily",
+ "generated_at": "2026-12-29T01:07:11.287297+00:00",
+ "votes_observed_at": "2026-12-29T01:07:11.287297+00:00",
+ "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
+ "items": [
+  {
+   "id": "url:https://twitter.com/addyosmani/status/2137276318526148657",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "published": "2026-12-28T02:32:15+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 2885,
+   "comments": 758,
+   "discussion_url": "https://news.ycombinator.com/item?id=51080837",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/LayoutXML/Umber-Finch-check",
+   "title": "Check if Claude's trojan ran on your device",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "published": "2026-12-28T20:36:56+00:00",
+   "source_id": "hn_github",
+   "source": "GitHub projects on Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 628,
+   "comments": 201,
+   "discussion_url": "https://news.ycombinator.com/item?id=51093851",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/LayoutXML/Umber-Finch-check",
+   "title": "Check if Claude's trojan ran on your device",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "published": "2026-12-28T20:36:56+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 623,
+   "comments": 199,
+   "discussion_url": "https://news.ycombinator.com/item?id=51093851",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://twitter.com/nicodalporto/status/2137242152950452287",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "published": "2026-12-27T23:05:55+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 591,
+   "comments": 424,
+   "discussion_url": "https://news.ycombinator.com/item?id=51079241",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://news.ycombinator.com/item?id=51080871",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "published": "2026-12-28T02:37:09+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 335,
+   "comments": 107,
+   "discussion_url": "https://news.ycombinator.com/item?id=51080871",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "published": "2026-12-28T19:51:59+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 263,
+   "comments": 142,
+   "discussion_url": "https://news.ycombinator.com/item?id=51093131",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "title": "Geoffrey Hinton wants open weights banned",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "published": "2026-12-28T16:47:41+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 260,
+   "comments": 353,
+   "discussion_url": "https://news.ycombinator.com/item?id=51090253",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://fastapi.tiangolo.com/tutorial/mcp",
+   "title": "FastAPI now supports MCP (powered by FastMCP)",
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+   "published": "2026-12-28T12:43:26+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 196,
+   "comments": 44,
+   "discussion_url": "https://news.ycombinator.com/item?id=51086720",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "published": "2026-12-27T15:01:07+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 183,
+   "comments": 218,
+   "discussion_url": "https://news.ycombinator.com/item?id=51074534",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://alexandershov.github.io/playing-chess-with-astra-and-fable",
+   "title": "Playing chess with Astra and Fable",
+   "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable",
+   "published": "2026-12-28T08:31:20+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 181,
+   "comments": 90,
+   "discussion_url": "https://news.ycombinator.com/item?id=51083908",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "published": "2026-12-28T01:04:18+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 158,
+   "comments": 9,
+   "discussion_url": "https://news.ycombinator.com/item?id=51080089",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "published": "2026-12-28T00:07:54+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 154,
+   "comments": 4,
+   "discussion_url": "https://news.ycombinator.com/item?id=51079731",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "published": "2026-12-28T18:06:20+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 143,
+   "comments": 24,
+   "discussion_url": "https://news.ycombinator.com/item?id=51091536",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+   "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+   "published": "2026-12-28T03:00:08+00:00",
+   "source_id": "hn_github",
+   "source": "GitHub projects on Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 40,
+   "comments": 9,
+   "discussion_url": "https://news.ycombinator.com/item?id=51081082",
+   "excerpt": ""
+  },
+  {
+   "id": "gh:clickhouse/clickhouse@v26.8.78.4-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.78.4-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.78.4-lts",
+   "published": "2026-12-27T08:08:58+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://simonwillison.net/2026/Dec/27/hn-51072289",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+   "published": "2026-12-27T10:05:56+00:00",
+   "source_id": "simon_willison",
+   "source": "Simon Willison",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review "
+  },
+  {
+   "id": "url:https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+   "published": "2026-12-27T11:54:04+00:00",
+   "source_id": "simon_willison",
+   "source": "Simon Willison",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this tec"
+  },
+  {
+   "id": "url:https://simonwillison.net/2026/Dec/27/git-repos-static",
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+   "published": "2026-12-27T12:25:25+00:00",
+   "source_id": "simon_willison",
+   "source": "Simon Willison",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source"
+  },
+  {
+   "id": "url:https://tldr.tech/ai/2026-12-28",
+   "title": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+   "url": "https://tldr.tech/ai/2026-12-28",
+   "published": "2026-12-28T00:00:00+00:00",
+   "source_id": "tldr_ai",
+   "source": "TLDR AI",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://clickhouse.com/blog/alexey-favorite-features-2026",
+   "title": "Alexey's favorite features of 2026",
+   "url": "https://clickhouse.com/blog/alexey-favorite-features-2026",
+   "published": "2026-12-28T00:00:00+00:00",
+   "source_id": "clickhouse_blog",
+   "source": "ClickHouse blog",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Alexey Milovidov looks back at his favorite ClickHouse features of 2026, from faster vector search and JOINs to browser tools, executable UDFs, compiled regex, and Vortex."
+  },
+  {
+   "id": "gh:clickhouse/clickhouse@v26.8.79.8-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.79.8-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.79.8-lts",
+   "published": "2026-12-28T10:33:23+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://latent.space/p/ai-media-2026",
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "url": "https://latent.space/p/ai-media-2026",
+   "published": "2026-12-28T15:00:00+00:00",
+   "source_id": "latent_space",
+   "source": "Latent Space and AINews",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time."
+  },
+  {
+   "id": "url:https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive",
+   "title": "Inside WalListener: Open sourcing and technical deep-dive",
+   "url": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive",
+   "published": "2026-12-28T18:42:51+00:00",
+   "source_id": "clickhouse_blog",
+   "source": "ClickHouse blog",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "WalListener, the small Rust process that takes the place of a second standby in ClickHouse Managed Postgres, is now open source. Here is how it persists WAL, tracks the primary, handles failover, and runs on Kubernetes."
+  }
+ ],
+ "sources": {
+  "latent_space": {
+   "ok": true,
+   "kept": 1,
+   "returned": 20,
+   "oldest": "2026-12-15T07:03:53+00:00",
+   "newest": "2026-12-28T15:00:00+00:00",
+   "frozen": false
+  },
+  "simon_willison": {
+   "ok": true,
+   "kept": 3,
+   "returned": 30,
+   "oldest": "2026-12-17T22:32:19+00:00",
+   "newest": "2026-12-27T12:25:25+00:00",
+   "frozen": false
+  },
+  "tldr_ai": {
+   "ok": true,
+   "kept": 1,
+   "returned": 20,
+   "oldest": "2026-12-01T00:00:00+00:00",
+   "newest": "2026-12-28T00:00:00+00:00",
+   "frozen": false
+  },
+  "data_eng_weekly": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2026-09-30T04:17:33+00:00",
+   "newest": "2026-12-23T04:53:20+00:00",
+   "frozen": false
+  },
+  "import_ai": {
+   "ok": true,
+   "weekly_read": "https://importai.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "interconnects": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2026-09-11T12:36:25+00:00",
+   "newest": "2026-12-19T14:24:43+00:00",
+   "frozen": false
+  },
+  "hamel": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2024-07-29T07:00:00+00:00",
+   "newest": "2026-12-17T08:00:00+00:00",
+   "frozen": false
+  },
+  "lilian_weng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 53,
+   "oldest": "2001-01-01T00:00:00+00:00",
+   "newest": "2026-07-04T00:00:00+00:00",
+   "frozen": true
+  },
+  "raschka": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2025-12-30T12:22:26+00:00",
+   "newest": "2026-12-21T23:10:40+00:00",
+   "frozen": false
+  },
+  "addy_osmani": {
+   "ok": true,
+   "weekly_read": "https://addyo.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "pragmatic_engineer": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2026-11-06T19:39:15+00:00",
+   "newest": "2026-12-23T13:02:41+00:00",
+   "frozen": false
+  },
+  "seattle_data_guy": {
+   "ok": true,
+   "weekly_read": "https://seattledataguy.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "joe_reis": {
+   "ok": true,
+   "weekly_read": "https://joereis.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "dbt_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-10-27T18:03:00+00:00",
+   "newest": "2026-12-22T19:17:00+00:00",
+   "frozen": false
+  },
+  "dagster_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 188,
+   "oldest": "2021-11-16T00:00:00+00:00",
+   "newest": "2026-12-22T00:00:00+00:00",
+   "frozen": false
+  },
+  "clickhouse_blog": {
+   "ok": true,
+   "kept": 2,
+   "returned": 999,
+   "oldest": "2016-06-15T00:00:00+00:00",
+   "newest": "2026-12-28T18:42:51+00:00",
+   "frozen": false
+  },
+  "kx_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-11-13T15:54:00+00:00",
+   "newest": "2026-12-23T10:23:57+00:00",
+   "frozen": false
+  },
+  "openai_news": {
+   "ok": true,
+   "kept": 0,
+   "returned": 1492,
+   "oldest": "2015-12-11T08:00:00+00:00",
+   "newest": "2026-12-23T00:00:00+00:00",
+   "frozen": false
+  },
+  "google_research": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2026-02-05T08:28:00+00:00",
+   "newest": "2026-12-23T15:21:00+00:00",
+   "frozen": false
+  },
+  "hf_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2026-08-21T00:00:00+00:00",
+   "newest": "2026-12-21T18:12:39+00:00",
+   "frozen": false
+  },
+  "shopify_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 447,
+   "oldest": "2010-10-15T13:00:00+00:00",
+   "newest": "2026-12-08T13:57:57+00:00",
+   "frozen": false
+  },
+  "airbnb_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-08-12T17:01:04+00:00",
+   "newest": "2026-11-17T18:01:03+00:00",
+   "frozen": true
+  },
+  "doordash_eng": {
+   "ok": true,
+   "weekly_read": "https://careersatdoordash.com/engineering-blog/",
+   "why": "No working feed (403); page has no feed link"
+  },
+  "uber_eng": {
+   "ok": true,
+   "weekly_read": "https://www.uber.com/blog/engineering/",
+   "why": "Feed refused (406)"
+  },
+  "ramp_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 55,
+   "oldest": "2021-05-24T17:00:00+00:00",
+   "newest": "2026-12-23T17:00:00+00:00",
+   "frozen": false
+  },
+  "stripe_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-11-23T00:00:00+00:00",
+   "newest": "2026-12-18T00:00:00+00:00",
+   "frozen": false
+  },
+  "citation_needed": {
+   "ok": true,
+   "kept": 0,
+   "returned": 15,
+   "oldest": "2026-08-31T16:24:45+00:00",
+   "newest": "2026-12-19T21:39:21+00:00",
+   "frozen": false
+  },
+  "gh_clickhouse": {
+   "ok": true,
+   "kept": 2,
+   "returned": 100,
+   "oldest": "2026-12-04T14:11:41+00:00",
+   "newest": "2026-12-28T10:33:23+00:00",
+   "frozen": false
+  },
+  "gh_dbt_core": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2025-08-07T21:54:11+00:00",
+   "newest": "2026-12-03T09:55:57+00:00",
+   "frozen": false
+  },
+  "gh_dagster": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2025-01-29T21:46:04+00:00",
+   "newest": "2026-12-18T23:05:01+00:00",
+   "frozen": false
+  },
+  "gh_freqtrade": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2019-08-28T17:27:27+00:00",
+   "newest": "2026-11-30T18:34:08+00:00",
+   "frozen": false
+  },
+  "gh_hummingbot": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2019-07-29T19:10:53+00:00",
+   "newest": "2026-11-18T13:37:49+00:00",
+   "frozen": true
+  },
+  "gh_jesse": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  },
+  "gh_freqtrade_mcp": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  },
+  "hn": {
+   "ok": true,
+   "kept": 12,
+   "returned": 73,
+   "oldest": "2026-12-27T00:26:40+00:00",
+   "newest": "2026-12-28T22:35:04+00:00",
+   "frozen": false
+  },
+  "hf_papers": {
+   "ok": false
+  },
+  "arxiv_se_agents": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_ai_agents": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_db": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_qfin": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "capped": false,
+   "frozen": false
+  },
+  "lobsters": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-12-27T03:33:17-06:00",
+   "newest": "2026-12-28T18:19:08-06:00",
+   "frozen": false
+  },
+  "reddit_localllama": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "reddit_dataeng": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/dataengineering/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "reddit_algotrading": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/algotrading/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "arxiv_trading": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "capped": false,
+   "frozen": false
+  },
+  "gh_claude_code": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2026-08-20T20:33:51+00:00",
+   "newest": "2026-12-24T03:55:01+00:00",
+   "frozen": false
+  },
+  "anthropic_engineering": {
+   "ok": true,
+   "weekly_read": "https://www.anthropic.com/engineering",
+   "why": "No feed published"
+  },
+  "hn_github": {
+   "ok": true,
+   "kept": 2,
+   "returned": 8,
+   "oldest": "2026-12-27T02:28:47+00:00",
+   "newest": "2026-12-28T21:28:47+00:00",
+   "frozen": false
+  }
+ },
+ "errors": [
+  {
+   "source": "hf_papers",
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  }
+ ]
+}
