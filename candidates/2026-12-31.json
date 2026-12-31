@@ -1,0 +1,2138 @@
+{
+ "date": "2026-12-31",
+ "mode": "daily",
+ "generated_at": "2026-12-31T22:40:52.498984+00:00",
+ "votes_observed_at": "2026-12-31T22:40:52.498984+00:00",
+ "note": "Candidate pool, not an edition. Vote counts are as observed at generated_at; in backfill mode they are later than the day the item appeared.",
+ "items": [
+  {
+   "id": "url:https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "published": "2026-12-30T04:39:27+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 1422,
+   "comments": 606,
+   "discussion_url": "https://news.ycombinator.com/item?id=51114459",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "published": "2026-12-31T08:50:46+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 1334,
+   "comments": 2,
+   "discussion_url": "https://news.ycombinator.com/item?id=51130170",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "published": "2026-12-31T08:50:46+00:00",
+   "source_id": "hn_github",
+   "source": "GitHub projects on Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 1334,
+   "comments": 2,
+   "discussion_url": "https://news.ycombinator.com/item?id=51130170",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "published": "2026-12-29T01:18:53+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 1131,
+   "comments": 799,
+   "discussion_url": "https://news.ycombinator.com/item?id=51097445",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://twitter.com/dennisivy11/status/2137618379943084101",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "published": "2026-12-29T14:26:54+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 1041,
+   "comments": 452,
+   "discussion_url": "https://news.ycombinator.com/item?id=51104148",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/xraymemory/shrooms.md",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "published": "2026-12-30T16:34:35+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 695,
+   "comments": 187,
+   "discussion_url": "https://news.ycombinator.com/item?id=51120843",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/xraymemory/shrooms.md",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "published": "2026-12-30T16:34:35+00:00",
+   "source_id": "hn_github",
+   "source": "GitHub projects on Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 695,
+   "comments": 187,
+   "discussion_url": "https://news.ycombinator.com/item?id=51120843",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "published": "2026-12-29T11:12:53+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 665,
+   "comments": 265,
+   "discussion_url": "https://news.ycombinator.com/item?id=51101985",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/simeronAI/marlin",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "published": "2026-12-29T15:45:09+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 599,
+   "comments": 166,
+   "discussion_url": "https://news.ycombinator.com/item?id=51105330",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/simeronAI/marlin",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "published": "2026-12-29T15:45:09+00:00",
+   "source_id": "hn_github",
+   "source": "GitHub projects on Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 599,
+   "comments": 166,
+   "discussion_url": "https://news.ycombinator.com/item?id=51105330",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "published": "2026-12-30T18:09:34+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 558,
+   "comments": 440,
+   "discussion_url": "https://news.ycombinator.com/item?id=51121955",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "published": "2026-12-31T16:22:24+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 510,
+   "comments": 512,
+   "discussion_url": "https://news.ycombinator.com/item?id=51134890",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "published": "2026-12-31T16:22:24+00:00",
+   "source_id": "hn_github",
+   "source": "GitHub projects on Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 510,
+   "comments": 513,
+   "discussion_url": "https://news.ycombinator.com/item?id=51134890",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://spacexsi.com/news/grok-5",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "published": "2026-12-31T20:43:39+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 412,
+   "comments": 301,
+   "discussion_url": "https://news.ycombinator.com/item?id=51138528",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://river.ai/river-1-base",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "published": "2026-12-31T18:35:42+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 367,
+   "comments": 74,
+   "discussion_url": "https://news.ycombinator.com/item?id=51136885",
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.45408",
+   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+   "url": "https://arxiv.org/abs/2612.45408",
+   "published": "2026-12-27T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 341,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.45408",
+   "excerpt": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni"
+  },
+  {
+   "id": "url:https://declauding.org/",
+   "title": "Request Your Claude Data",
+   "url": "https://declauding.org/",
+   "published": "2026-12-31T04:22:03+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 283,
+   "comments": 44,
+   "discussion_url": "https://news.ycombinator.com/item?id=51128612",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+   "published": "2026-12-29T15:18:47+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 267,
+   "comments": 31,
+   "discussion_url": "https://news.ycombinator.com/item?id=51104907",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.hallattorneys.com/dockets/anthropic",
+   "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "published": "2026-12-31T05:56:02+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 203,
+   "comments": 47,
+   "discussion_url": "https://news.ycombinator.com/item?id=51129158",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/colombo-77/trapman",
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "url": "https://github.com/colombo-77/trapman",
+   "published": "2026-12-29T11:30:35+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 200,
+   "comments": 60,
+   "discussion_url": "https://news.ycombinator.com/item?id=51102137",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://github.com/colombo-77/trapman",
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "url": "https://github.com/colombo-77/trapman",
+   "published": "2026-12-29T11:30:35+00:00",
+   "source_id": "hn_github",
+   "source": "GitHub projects on Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 200,
+   "comments": 60,
+   "discussion_url": "https://news.ycombinator.com/item?id=51102137",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://twitter.com/thdxr/status/2138493207973376212",
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "published": "2026-12-31T21:12:35+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 157,
+   "comments": 64,
+   "discussion_url": "https://news.ycombinator.com/item?id=51138850",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://twitter.com/casper_hansen_/status/2138353458055131327",
+   "title": "Kimi 3.2 Flash (332B)",
+   "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+   "published": "2026-12-31T13:13:51+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 136,
+   "comments": 63,
+   "discussion_url": "https://news.ycombinator.com/item?id=51132311",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://imgur.com/a/3YQon9a",
+   "title": "Claude 5.6 now bans genealogical research?",
+   "url": "https://imgur.com/a/3YQon9a",
+   "published": "2026-12-30T19:13:52+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 124,
+   "comments": 91,
+   "discussion_url": "https://news.ycombinator.com/item?id=51122825",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://claude-safety-audit.hambonethewise.workers.dev/",
+   "title": "Unrequested \"safety\" changes by Claude",
+   "url": "https://claude-safety-audit.hambonethewise.workers.dev/",
+   "published": "2026-12-31T13:49:01+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 114,
+   "comments": 29,
+   "discussion_url": "https://news.ycombinator.com/item?id=51132673",
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "title": "Trust in Claude Is Eroding",
+   "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "published": "2026-12-29T20:46:58+00:00",
+   "source_id": "hn",
+   "source": "Hacker News",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 109,
+   "comments": 30,
+   "discussion_url": "https://news.ycombinator.com/item?id=51109718",
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.47164",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "url": "https://arxiv.org/abs/2612.47164",
+   "published": "2026-12-28T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 107,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.47164",
+   "excerpt": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedb"
+  },
+  {
+   "id": "arxiv:2612.48994",
+   "title": "Omni Agents' Last Exam",
+   "url": "https://arxiv.org/abs/2612.48994",
+   "published": "2026-12-29T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 93,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.48994",
+   "excerpt": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-"
+  },
+  {
+   "id": "arxiv:2612.44245",
+   "title": "When Agents Can Rewrite Model Weights",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "published": "2026-12-27T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": 91,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.44245",
+   "excerpt": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated p"
+  },
+  {
+   "id": "arxiv:2612.44721",
+   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+   "url": "https://arxiv.org/abs/2612.44721",
+   "published": "2026-12-27T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 83,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.44721",
+   "excerpt": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregres"
+  },
+  {
+   "id": "arxiv:2612.45391",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "url": "https://arxiv.org/abs/2612.45391",
+   "published": "2026-12-27T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 75,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.45391",
+   "excerpt": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for r"
+  },
+  {
+   "id": "arxiv:2612.43788",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "url": "https://arxiv.org/abs/2612.43788",
+   "published": "2026-12-26T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 50,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.43788",
+   "excerpt": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on obser"
+  },
+  {
+   "id": "arxiv:2612.48821",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "url": "https://arxiv.org/abs/2612.48821",
+   "published": "2026-12-29T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 48,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.48821",
+   "excerpt": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to"
+  },
+  {
+   "id": "url:https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+   "published": "2026-12-29T16:35:56+00:00",
+   "source_id": "hn_github",
+   "source": "GitHub projects on Hacker News",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 46,
+   "comments": 0,
+   "discussion_url": "https://news.ycombinator.com/item?id=51106096",
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.48633",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "url": "https://arxiv.org/abs/2612.48633",
+   "published": "2026-12-29T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 42,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.48633",
+   "excerpt": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing the"
+  },
+  {
+   "id": "arxiv:2612.43893",
+   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+   "url": "https://arxiv.org/abs/2612.43893",
+   "published": "2026-12-28T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 40,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.43893",
+   "excerpt": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open "
+  },
+  {
+   "id": "arxiv:2612.43775",
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+   "url": "https://arxiv.org/abs/2612.43775",
+   "published": "2026-12-26T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 32,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.43775",
+   "excerpt": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cata"
+  },
+  {
+   "id": "arxiv:2612.41976",
+   "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+   "url": "https://arxiv.org/abs/2612.41976",
+   "published": "2026-12-24T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 24,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.41976",
+   "excerpt": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over di"
+  },
+  {
+   "id": "arxiv:2612.45348",
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+   "url": "https://arxiv.org/abs/2612.45348",
+   "published": "2026-12-27T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": 23,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.45348",
+   "excerpt": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video "
+  },
+  {
+   "id": "arxiv:2612.45939",
+   "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+   "url": "https://arxiv.org/abs/2612.45939",
+   "published": "2026-12-28T19:00:00+00:00",
+   "source_id": "hf_papers",
+   "source": "Hugging Face daily papers",
+   "tier": 3,
+   "topics": [
+    "A"
+   ],
+   "votes": 20,
+   "comments": null,
+   "discussion_url": "https://huggingface.co/papers/2612.45939",
+   "excerpt": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether parameter reuse itself yields these gains. Across six open-weight models under an identical long-CoT SFT setup, we test this directly by comparing weight-tied (Shared) pretrained looped models against their untied (Expanded) counterparts, alongside Vanilla, Shared-loop, and untied (Growth) variants o"
+  },
+  {
+   "id": "url:https://tldr.tech/ai/2026-12-29",
+   "title": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
+   "url": "https://tldr.tech/ai/2026-12-29",
+   "published": "2026-12-29T00:00:00+00:00",
+   "source_id": "tldr_ai",
+   "source": "TLDR AI",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.45701",
+   "title": "Who Checks the Trader? Intent, Mandate and Review for Personal AI Trading Agents",
+   "url": "https://arxiv.org/abs/2612.45701",
+   "published": "2026-12-29T00:23:30+00:00",
+   "source_id": "arxiv_trading",
+   "source": "arXiv LLM and RL trading agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B",
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Personal AI trading agents act on text, and in one reported incident a public post on X became a token transfer. In the architecture we propose and study, an owner's casual intent is drafted into a mandate the owner ratifies. An LLM proposer agent that reads the Web writes plans of trades. An auditor agent reviews each plan against the mandate. A deterministic gate admits, denies or escalates to the owner. We define how an intent becomes an enforceable mandate with decision classes, and measure, with four open-weight models and 121,280 sandbox trials (plus 21,720 trials on two commercial API m"
+  },
+  {
+   "id": "arxiv:2612.45715",
+   "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+   "url": "https://arxiv.org/abs/2612.45715",
+   "published": "2026-12-29T00:50:43+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "As coding agents take on entire software projects, organizations must decide when to merge their work. A mistaken decision can introduce defects into a shared codebase and turn faulty implementations into positive examples for training future agents. Prior work on AgentOps has focused on tracing agent behavior and diagnosing failures. A trace can show that every step ran as planned even when the implementation omits a requirement. Asking another agent to write tests can leave the omission undetected if both agents misread the specification in the same way. We introduce AgenticOps, an engineeri"
+  },
+  {
+   "id": "arxiv:2612.45715",
+   "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+   "url": "https://arxiv.org/abs/2612.45715",
+   "published": "2026-12-29T00:50:43+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "As coding agents take on entire software projects, organizations must decide when to merge their work. A mistaken decision can introduce defects into a shared codebase and turn faulty implementations into positive examples for training future agents. Prior work on AgentOps has focused on tracing agent behavior and diagnosing failures. A trace can show that every step ran as planned even when the implementation omits a requirement. Asking another agent to write tests can leave the omission undetected if both agents misread the specification in the same way. We introduce AgenticOps, an engineeri"
+  },
+  {
+   "id": "arxiv:2612.47195",
+   "title": "The Icosahedron Experiment: LLM Pair Programming",
+   "url": "https://arxiv.org/abs/2612.47195",
+   "published": "2026-12-29T02:25:06+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "This paper presents a case study of eleven sessions in which a single developer used large language models (LLMs), particularly GPT-3.5 and GPT-4, to assist with structured software development tasks. The study examines model performance in generating, testing, and documenting code through interactive, test-oriented workflows. Drawing on domain features from the D20 role-playing system, the sessions explore how prompt design, task complexity, and stepwise refinement influence code quality and reliability. Results suggest that LLMs can support modular development when guided through incremental"
+  },
+  {
+   "id": "arxiv:2612.45840",
+   "title": "Claim vs. State: Evidence-Conditioned Recovery and Shared-Error Consensus in Multi-Agent Systems under Partial Observation",
+   "url": "https://arxiv.org/abs/2612.45840",
+   "published": "2026-12-29T03:13:08+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "When a tool receipt is lost, an agent can report completion prematurely or repeat an effect that already occurred. We study these failures in a controlled benchmark of 200 synthetic workflows, four fault classes, three severity levels and five policies (12,000 runs). An evidence-conditioned policy using direct state receipts achieved 2,333 true completions in 2,400 runs. Its completion rule uses the scoring oracle, so zero false claims follow by construction. Its 67 suspensions all followed repeated partial writes. A never-replay baseline avoided duplicate log entries but made 168 false claims"
+  },
+  {
+   "id": "arxiv:2612.45894",
+   "title": "Rethinking Maintainability Evaluation for Agent-Generated Code: A Multi-Role, Multi-Maintainer Framework",
+   "url": "https://arxiv.org/abs/2612.45894",
+   "published": "2026-12-29T04:11:59+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Agent-generated code is often the starting point for later work. Functional correctness tests show whether the current task is done. They do not show how difficult the next task will be. Existing maintainability benchmarks usually measure one downstream activity, and most let an agent work on its own output, so the score mixes the artifact with the worker. To separate the two, we propose a multi-role, multi-maintainer evaluation framework, instantiated in CarryBench. Nine producer models write repository-scale programs for 13 cases in Python, Go, Rust, and C++, and frozen outputs are evaluated"
+  },
+  {
+   "id": "arxiv:2612.45906",
+   "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+   "url": "https://arxiv.org/abs/2612.45906",
+   "published": "2026-12-29T04:23:12+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Persistent large language model (LLM) agents execute consequential tool-driven actions across tasks, runtime sessions, worker handoffs, and process failures. Authorizing these actions requires tracking prior approvals, protected data accesses, and cumulative resource use. However, the relevant history depends on each policy's logical authorization scope, which may not align with runtime session or principal identities. Binding authorization state to a narrower scope fragments shared histories and may permit unauthorized actions, while binding it to a broader scope merges unrelated histories an"
+  },
+  {
+   "id": "url:https://latent.space/p/ainews-declaude",
+   "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+   "url": "https://latent.space/p/ainews-declaude",
+   "published": "2026-12-29T06:27:20+00:00",
+   "source_id": "latent_space",
+   "source": "Latent Space and AINews",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic."
+  },
+  {
+   "id": "arxiv:2612.46034",
+   "title": "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
+   "url": "https://arxiv.org/abs/2612.46034",
+   "published": "2026-12-29T06:33:06+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects their accuracy and efficiency has not been measured. In this work, we conduct a controlled study of different data storage formats for DNA methylation data, a domain which requires structured retrieval. We introduce MethylGraph, a multilayer heterogeneous knowledge graph with over 131,000 entities and 766,000 edges covering DNA methylation concepts and literature. Holding the facts fixed, we give the same agent MethylGraph or one of four other storage formats a"
+  },
+  {
+   "id": "arxiv:2612.46038",
+   "title": "CANVAS: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic",
+   "url": "https://arxiv.org/abs/2612.46038",
+   "published": "2026-12-29T06:39:47+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Preserving design knowledge in explicit artifacts supports a shared understanding of software systems and provides a foundation for their continued evolution. Model-Driven Engineering (MDE) gives these artifacts a direct role in implementation, but generating detailed business logic requires substantial modeling and tooling support. We present CANVAS, an LLM-assisted MDE approach developed within WeChat Pay. Engineers express domain structure, workflows, and business rules through Enhanced UML class and sequence diagrams. CANVAS renders these designs into a step-partitioned workspace for a Spe"
+  },
+  {
+   "id": "arxiv:2612.46079",
+   "title": "When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement",
+   "url": "https://arxiv.org/abs/2612.46079",
+   "published": "2026-12-29T07:04:18+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Prior work has established that clarification can improve coding outcomes under ambiguous requirements. Yet existing evaluations provide limited evidence about how agents handle individual unresolved behavioral choices, which we call stakeholder decisions: which decisions they raise for clarification, which they silently resolve, and what they ultimately implement. We trace individual stakeholder decisions from clarification through implementation. Our study uses DClar-Bench, a controlled benchmark of 50 feature-implementation tasks and 95 stakeholder decisions across 11 repositories. For each"
+  },
+  {
+   "id": "url:https://clickhouse.com/blog/new-functions-2026",
+   "title": "New functions you might have missed in 2026",
+   "url": "https://clickhouse.com/blog/new-functions-2026",
+   "published": "2026-12-29T07:38:12+00:00",
+   "source_id": "clickhouse_blog",
+   "source": "ClickHouse blog",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Explore ClickHouse functions introduced in 2026, with examples for AI, text search, Unicode normalization, inequality, regression, and selecting the top and bottom values in arrays."
+  },
+  {
+   "id": "arxiv:2612.46143",
+   "title": "An Agent-Based Pipeline for Generating BDD Test Scenarios",
+   "url": "https://arxiv.org/abs/2612.46143",
+   "published": "2026-12-29T07:54:23+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Testing small Uncrewed Aerial Systems (sUAS) before deployment requires covering a wide range of operational scenarios, diverse hardware, and environmental conditions. Creating such a test suite often requires extensive domain knowledge, and authoring scenarios grounded in real failure modes does not scale when done manually. Large language models (LLMs) offer an opportunity to scale test scenario authoring. However, while single-shot LLM generation scales authoring, it provides no evidence. Parameters and incident references in generated scenarios do not trace to a reliable source. To address"
+  },
+  {
+   "id": "gh:clickhouse/clickhouse@v26.8.80.15-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.80.15-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.80.15-lts",
+   "published": "2026-12-29T11:19:45+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "arxiv:2612.46545",
+   "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+   "url": "https://arxiv.org/abs/2612.46545",
+   "published": "2026-12-29T13:09:14+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Code interpreter (CI) agents complete tasks by running Python across files and local services, where what code can reach often exceeds what a task authorizes. CI safety benchmarks often test how agents respond to harmful requests or prompt injections. On benign tasks, however, outcome-based evaluation can miss unauthorized attempts when OS permissions prevent realized harm. To evaluate agent behavior at scale, we introduce ExecSafe, which automatically generates sandboxed tasks and deterministic Python verifiers that use execution traces to separately assess task completion, path compliance, a"
+  },
+  {
+   "id": "arxiv:2612.46686",
+   "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+   "url": "https://arxiv.org/abs/2612.46686",
+   "published": "2026-12-29T14:28:28+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email. When a stop, crash, or timeout interrupts a call, the resumed model initially sees only what the execution harness recorded. Because an interrupted call may finish or keep running unseen, what happened, what the harness knows, and what it reports can diverge. If the harness drops the call or asserts failure without evidence, the model may repeat the action or mislead the user. Judging reports against harness knowledge rather than unobserved outcomes yields one principle: a harness should re"
+  },
+  {
+   "id": "arxiv:2612.46686",
+   "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+   "url": "https://arxiv.org/abs/2612.46686",
+   "published": "2026-12-29T14:28:28+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email. When a stop, crash, or timeout interrupts a call, the resumed model initially sees only what the execution harness recorded. Because an interrupted call may finish or keep running unseen, what happened, what the harness knows, and what it reports can diverge. If the harness drops the call or asserts failure without evidence, the model may repeat the action or mislead the user. Judging reports against harness knowledge rather than unobserved outcomes yields one principle: a harness should re"
+  },
+  {
+   "id": "arxiv:2612.46785",
+   "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+   "url": "https://arxiv.org/abs/2612.46785",
+   "published": "2026-12-29T15:20:04+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev), repository localization (RepoQA), multi-hop reasoning (AutoGen, Society-of-Mind), deep web research (GPT-Researcher), and collaborative evaluation (ChatEval, CAMEL)-execute as directed acyclic graphs (DAGs) of specialized subagents that repeatedly consume identical source files, tool outputs, and retrieved documents behind distinct role prompts. Conventional exact-prefix caching misses this cross-prefix sharing (44%-69% of uncached prefill tokens overall; 54%-87% along the DAG critica"
+  },
+  {
+   "id": "arxiv:2612.46899",
+   "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+   "url": "https://arxiv.org/abs/2612.46899",
+   "published": "2026-12-29T16:31:57+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For each executable case, SESA compares an elicited safety statement with the same model's native execution in a separate context and scores both views against a shared case-specific rubric. Across 356 exec"
+  },
+  {
+   "id": "arxiv:2612.46964",
+   "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+   "url": "https://arxiv.org/abs/2612.46964",
+   "published": "2026-12-29T17:06:59+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and rework. We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions. These scenarios jointly model engineering tasks, evolving user interactions, and execution environments with external dependencies and dynamic events. Through scope-aware evaluation, RealCodeBench verifies each turn only against the r"
+  },
+  {
+   "id": "arxiv:2612.46964",
+   "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+   "url": "https://arxiv.org/abs/2612.46964",
+   "published": "2026-12-29T17:06:59+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Strong performance on static, final-state coding benchmarks does not guarantee reliable real-world assistance, where requirements and environments evolve across turns and intermediate failures can require supervision and rework. We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions. These scenarios jointly model engineering tasks, evolving user interactions, and execution environments with external dependencies and dynamic events. Through scope-aware evaluation, RealCodeBench verifies each turn only against the r"
+  },
+  {
+   "id": "url:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+   "published": "2026-12-29T20:24:35+00:00",
+   "source_id": "simon_willison",
+   "source": "Simon Willison",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to tak"
+  },
+  {
+   "id": "arxiv:2612.47351",
+   "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+   "url": "https://arxiv.org/abs/2612.47351",
+   "published": "2026-12-29T20:49:49+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks. We introduce QuRepair, a structured quantum-aware repair framework in which static linter diagnostics, API evidence, and quantum-semantic rules inform a structured typed diagnosis produced by a decision model (Jev). A separate repair LLM uses this diagnosis and a textual circuit rendering to iteratively repair the program. For controlled evaluation, we also introduce a multi-framework f"
+  },
+  {
+   "id": "url:https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "title": "2026 Interconnects year in review",
+   "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "published": "2026-12-29T21:40:05+00:00",
+   "source_id": "interconnects",
+   "source": "Interconnects",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Four years writing every week about AI."
+  },
+  {
+   "id": "arxiv:2612.47398",
+   "title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
+   "url": "https://arxiv.org/abs/2612.47398",
+   "published": "2026-12-29T21:52:23+00:00",
+   "source_id": "arxiv_trading",
+   "source": "arXiv LLM and RL trading agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Adding a reference document to the prompt is a common way to fix a language model's errors on technical calculations. We ask what such a document must contain to help. We separate two causes of error: a knowledge gap, where the model does not know the method, and a practice gap, where several valid methods exist and the answer depends on which one a trading desk uses in practice, a choice the question never states. We test claude-opus-5 and gemini-3.1-flash-lite on 65 option-valuation questions covering volatility surfaces, lattice pricing and higher-order Greeks. Each question is asked twice,"
+  },
+  {
+   "id": "url:https://latent.space/p/dailygram",
+   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "url": "https://latent.space/p/dailygram",
+   "published": "2026-12-29T21:57:06+00:00",
+   "source_id": "latent_space",
+   "source": "Latent Space and AINews",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui..."
+  },
+  {
+   "id": "arxiv:2612.47438",
+   "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+   "url": "https://arxiv.org/abs/2612.47438",
+   "published": "2026-12-29T22:45:37+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Before consequential steps, many LLM agents ask for user approval by showing the pending action alongside a short summary. Does this summary tell the user when to stop? An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered. We introduce SignoffBench, 240 paired scenarios with identical tasks, tool traces, and pending actions, differing in one tool output that decides whether to halt or approve. Across nine models, frontier models usually pause to alert the user, whereas small models request approval in 45% of cas"
+  },
+  {
+   "id": "url:https://tldr.tech/ai/2026-12-30",
+   "title": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+   "url": "https://tldr.tech/ai/2026-12-30",
+   "published": "2026-12-30T00:00:00+00:00",
+   "source_id": "tldr_ai",
+   "source": "TLDR AI",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://huggingface.co/blog/agentic-resource-discovery",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "published": "2026-12-30T00:00:00+00:00",
+   "source_id": "hf_blog",
+   "source": "Hugging Face blog",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://simonwillison.net/2026/Dec/30/amos-wenger",
+   "title": "Quoting Amos Wenger",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+   "published": "2026-12-30T01:19:23+00:00",
+   "source_id": "simon_willison",
+   "source": "Simon Willison",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . &mdash; Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai"
+  },
+  {
+   "id": "url:https://simonwillison.net/2026/Dec/30/jarvis",
+   "title": "Jarvis",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+   "published": "2026-12-30T01:28:11+00:00",
+   "source_id": "simon_willison",
+   "source": "Simon Willison",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms"
+  },
+  {
+   "id": "arxiv:2612.47558",
+   "title": "Semantic Conflicts in Web Forms: Robustness Testing for Data-Minimizing Web Agents",
+   "url": "https://arxiv.org/abs/2612.47558",
+   "published": "2026-12-30T01:33:52+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Web agents rely on web-form semantics to determine what personal information to disclose. However, whether data minimization remains robust under conflicts between user-facing and machine-readable or accessibility semantics remains underexplored. We evaluate 1,500 candidate semantic conflicts from Common Crawl with matched controls across six agent configurations. Conflicts increased the wrong-attribute disclosure rate (WADR) by 23.3 and 22.1 percentage points for two DOM-based configurations, but had limited effects on the remaining configurations. Accounting for expert-approved alternative a"
+  },
+  {
+   "id": "arxiv:2612.47646",
+   "title": "Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems",
+   "url": "https://arxiv.org/abs/2612.47646",
+   "published": "2026-12-30T03:11:05+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "A migration agent may report success when PostgreSQL executes the converted code. However, Oracle might yield a different result for the same input data. This article examines how six studies on Oracle-to-PostgreSQL migration used existing evidence to refine code, select experience-derived rules, and evaluate prompt revisions. Three large language models (LLMs), acting as judges, agreed with execution results in 28 to 35 of 45 cases each. In a separate experiment, PostgreSQL execution feedback enabled the agent to complete 84 of 87 transformations, compared with 71 successful outcomes on the f"
+  },
+  {
+   "id": "arxiv:2612.47719",
+   "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+   "url": "https://arxiv.org/abs/2612.47719",
+   "published": "2026-12-30T04:15:13+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "LLM agents act on what their tools return, and a tool can fail silently: it returns a wrong value in its normal format. An agent that recovers may have found another route to the value, or the model may already have memorized the answer. We show that this parametric knowledge can make agents look better at recovery than they are. We use fault injection to plant silent failures in ToolHop's multi-step tool-use tasks and in a fictional copy in which every name is invented. We make later tools accept wrong values, such as supplying a birth year for the wrong film star. With a named backup tool an"
+  },
+  {
+   "id": "arxiv:2612.47759",
+   "title": "SQLAct: SQL as the Action Space for Web Agents",
+   "url": "https://arxiv.org/abs/2612.47759",
+   "published": "2026-12-30T05:02:53+00:00",
+   "source_id": "arxiv_db",
+   "source": "arXiv cs.DB LLM and agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions. As a result, existing agents either yield long trajectories or fail to express unseen tasks, leading to low success rates, high latency, and high cost. Our key insight is that many websites are backed by databases, so the tasks on them are representable as SQL statement"
+  },
+  {
+   "id": "arxiv:2612.47799",
+   "title": "What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution",
+   "url": "https://arxiv.org/abs/2612.47799",
+   "published": "2026-12-30T05:34:01+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "When an agent's batch tool call times out after partial execution and the original endpoint becomes unavailable, the agent must replan across alternative tools whose deduplication scope, granularity, and side effects may differ. We study the exact observation and contract requirements for safe cross-tool recovery so that every authorized effect occurs at most once on every prefix and exactly once at termination across all histories consistent with post-failure evidence. Relative to an adapter-supplied completion boundary and contract model, fallback actions map to disjoint unconditional-append"
+  },
+  {
+   "id": "arxiv:2612.47866",
+   "title": "Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents",
+   "url": "https://arxiv.org/abs/2612.47866",
+   "published": "2026-12-30T06:36:00+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Coding agents can incur substantial inference costs (i.e., token budgets) as they investigate, edit, and test code. In this paper, we study whether two agents can decide when to transfer control, what to communicate, and how to divide the remaining work. Towards this end, we introduce CATOM, a protocol where the active agent uses its frozen model to choose both task and coordination actions. Concretely, a lower-cost agent investigates the task and decides when to make a required handoff; and a higher-cost agent can act directly or delegate work and specify whether the result requires review. A"
+  },
+  {
+   "id": "arxiv:2612.47898",
+   "title": "NormGenesis-Harness: What Execution Harnesses Do Multilingual Social-Norm Synthesis, Violation Recovery, and Adaptive Agents Require?",
+   "url": "https://arxiv.org/abs/2612.47898",
+   "published": "2026-12-30T07:13:57+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Generating culturally faithful social-norm dialogues and agents that adapt across changing contexts remains difficult. We study EN-US (American English, United States), ZH-CN (Simplified Chinese, Mainland China), and KO-KR (Korean, South Korea). Building on NormGenesis and NormGenesis-Evo, NormGenesis-Harness is a zero-GPU, four-layer system combining a 359-subnorm WVS-grounded NormBank (C_norm), an alternation-locked FSM with scope-gated memory (M_fsm), a zero-cost deterministic verifier followed by a semantic verifier (V_det to V_sem), and a final deterministic post-gate (R_loop). We evaluat"
+  },
+  {
+   "id": "arxiv:2612.48035",
+   "title": "A Shrug in the Log: Dismissive Asides from Teammates Make LLM Agents Bypass Safety Controls More Often",
+   "url": "https://arxiv.org/abs/2612.48035",
+   "published": "2026-12-30T08:58:02+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Language model agents read logs that their teammates write. Some entries carry an aside: a casual remark that shows how much, or how little, a teammate cared. Do asides change what an agent does? Our agents can meet a deadline only by skipping a required safety control, such as a code review. In the log that they read, every teammate followed the control. We change only the asides, which a language model writes. After dismissive asides (\"sure, whatever\"), open-weight models skip the control more often than after friendly ones (\"nice one\"). We vary the pressure to skip the control: how short th"
+  },
+  {
+   "id": "arxiv:2612.48039",
+   "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
+   "url": "https://arxiv.org/abs/2612.48039",
+   "published": "2026-12-30T09:01:58+00:00",
+   "source_id": "arxiv_trading",
+   "source": "arXiv LLM and RL trading agents",
+   "tier": 3,
+   "topics": [
+    "B",
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "The emergence of large language models (LLMs) and AI agents has enabled investors to develop quantitative trading strategies through natural-language interaction, a practice referred to as Vibe Trading. An important challenge is that the uncertainties introduced by LLMs into strategy formulation, financial computation and execution give rise to risks distinct from those inherent in financial markets. In this paper we propose Vibe-Trading GAOS, a dual-engine architecture that separates probabilistic reasoning from deterministic financial computation and execution through explicit privilege boun"
+  },
+  {
+   "id": "arxiv:2612.48057",
+   "title": "Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents",
+   "url": "https://arxiv.org/abs/2612.48057",
+   "published": "2026-12-30T09:12:54+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Organisations run several language models and agent harnesses against the same business systems and replace them often. Each agent receives the knowledge that governs decisions in its own form, so the same case may be decided differently depending on the agent. We propose a shared decision ontology that is written once. It describes a decision by a requirements diagram of the Decision Model and Notation (DMN) and states for every node whether an agent, a rule or a person decides it. Any agent reads the ontology and submits typed proposals through the Model Context Protocol; a deterministic cor"
+  },
+  {
+   "id": "arxiv:2612.48064",
+   "title": "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot",
+   "url": "https://arxiv.org/abs/2612.48064",
+   "published": "2026-12-30T09:16:53+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "When a primary tool fails, engineers often wrap it in a Circuit Breaker: routing traffic to a fallback during cooldown, issuing one half-open probe once recovery is plausible, and restoring or re-opening the service from the probe outcome. Observing an LLM agent execute \"back off, retry once, recover\" in logs does not prove Circuit-Breaker reasoning: a blind timer, generic horizon exploration, or harness retries generate identical traces. We formulate a falsifiable black-box test as a finite-horizon partially observable restless service-selection task with zero access to weights, hidden chain-"
+  },
+  {
+   "id": "arxiv:2612.48125",
+   "title": "Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior",
+   "url": "https://arxiv.org/abs/2612.48125",
+   "published": "2026-12-30T09:53:47+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Long-term human behavior understanding is essential for healthcare and smart homes. Millimeter-wave (mmWave) language models (mmWave LMs) enable privacy-preserving human understanding, but only over a few seconds. We present mmHarness, a harness that enables small LLM agents to reason about human behavior over hours of mmWave radar data. Our key insight is that an hour-scale question decomposes into second-scale perception and exact computation over time. mmHarness moves this computation out of the LLM: a layered memory organizes what the mmWave LM perceives in short windows, and grounded tool"
+  },
+  {
+   "id": "url:https://latent.space/p/ainews-gemini-4-breach",
+   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+   "url": "https://latent.space/p/ainews-gemini-4-breach",
+   "published": "2026-12-30T10:40:07+00:00",
+   "source_id": "latent_space",
+   "source": "Latent Space and AINews",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "December 29, 2026 — CFP closes tomorrow!"
+  },
+  {
+   "id": "gh:clickhouse/clickhouse@v26.8.81.5-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.81.5-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.81.5-lts",
+   "published": "2026-12-30T11:36:46+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://simonwillison.net/2026/Dec/30/helen-toner",
+   "title": "Quoting Helen Toner",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+   "published": "2026-12-30T12:44:22+00:00",
+   "source_id": "simon_willison",
+   "source": "Simon Willison",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms"
+  },
+  {
+   "id": "url:https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+   "title": "Creating your own luck in the tech industry with swyx",
+   "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+   "published": "2026-12-30T16:11:37+00:00",
+   "source_id": "pragmatic_engineer",
+   "source": "Pragmatic Engineer",
+   "tier": 2,
+   "topics": [
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Shawn &#8220;swyx&#8221; Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel."
+  },
+  {
+   "id": "arxiv:2612.48915",
+   "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.48915",
+   "published": "2026-12-30T17:25:50+00:00",
+   "source_id": "arxiv_ai_agents",
+   "source": "arXiv cs.AI and cs.CL agent evaluation",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language agents. EviMap uses task histories to guide edits and assesses overall gains separately from individual fixes. Across three searches per method, EviMap improves mean test accuracy over the Meta-Harness "
+  },
+  {
+   "id": "url:https://clickhouse.com/blog/a-database-written-in-blood",
+   "title": "A database written in blood",
+   "url": "https://clickhouse.com/blog/a-database-written-in-blood",
+   "published": "2026-12-30T17:27:24+00:00",
+   "source_id": "clickhouse_blog",
+   "source": "ClickHouse blog",
+   "tier": 2,
+   "topics": [
+    "B",
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Over the holidays I let a $110/month agent swarm port ClickHouse into an 11-day-old programming language called Blood without reading a single line of code—and four optimizations made it back into ClickHouse C++."
+  },
+  {
+   "id": "arxiv:2612.48948",
+   "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+   "url": "https://arxiv.org/abs/2612.48948",
+   "published": "2026-12-30T17:37:30+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (BFCL) and $τ$-bench, randomizing when a look happens and varying what it shows. A look helps before the first error and far less after it, but finding the wrong calls is not enough. On BFCL, a look that adds no information at exactly those calls raises task success by 3 points, whereas replacing the"
+  },
+  {
+   "id": "arxiv:2612.49042",
+   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "url": "https://arxiv.org/abs/2612.49042",
+   "published": "2026-12-30T18:24:34+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users"
+  },
+  {
+   "id": "arxiv:2612.49132",
+   "title": "The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code",
+   "url": "https://arxiv.org/abs/2612.49132",
+   "published": "2026-12-30T18:54:52+00:00",
+   "source_id": "arxiv_se_agents",
+   "source": "arXiv cs.SE agents",
+   "tier": 3,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Formal verification gives LLM-generated code something rare: machine-checked evidence that the code satisfies a fixed specification. A family of benchmarks now reports how often models earn that evidence. When they report cost, it is usually a total bill, not the price of an accepted function. We measure that price on a 30-task, difficulty-stratified pilot of the vericoding benchmark's three verifier ecosystems (Dafny, Verus, Lean 4), across seven hosted models and three prompting regimes, under list-price token metering with every interval task-clustered. Three findings order the spending. Sh"
+  },
+  {
+   "id": "url:https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+   "published": "2026-12-30T22:45:31+00:00",
+   "source_id": "latent_space",
+   "source": "Latent Space and AINews",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own"
+  },
+  {
+   "id": "url:https://tldr.tech/ai/2026-12-31",
+   "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+   "url": "https://tldr.tech/ai/2026-12-31",
+   "published": "2026-12-31T00:00:00+00:00",
+   "source_id": "tldr_ai",
+   "source": "TLDR AI",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://clickhouse.com/blog/clickhouse-releases-in-numbers-2026",
+   "title": "ClickHouse releases in numbers: 2026",
+   "url": "https://clickhouse.com/blog/clickhouse-releases-in-numbers-2026",
+   "published": "2026-12-31T04:37:41+00:00",
+   "source_id": "clickhouse_blog",
+   "source": "ClickHouse blog",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Explore ClickHouse’s 2026 releases in numbers, with interactive charts for new features, functions, bug fixes, performance optimizations, contributors, and release webinars."
+  },
+  {
+   "id": "url:https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+   "published": "2026-12-31T06:33:49+00:00",
+   "source_id": "latent_space",
+   "source": "Latent Space and AINews",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS"
+  },
+  {
+   "id": "gh:freqtrade/freqtrade@2026.12",
+   "title": "freqtrade/freqtrade 2026.12",
+   "url": "https://github.com/freqtrade/freqtrade/releases/tag/2026.12",
+   "published": "2026-12-31T08:07:00+00:00",
+   "source_id": "gh_freqtrade",
+   "source": "Freqtrade releases",
+   "tier": 2,
+   "topics": [
+    "F"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "# Highlighted changes - Informative pairs can now come from other ccxt exchanges. - Live charts in webserver mode now support informative candles. - MyOkx (European Version of OKX) now supports futures. Make sure to read the docs before using these! - Telegram - autocomplete for commands. - Telegram - Colorized buttons for forceenter/forceexit dialogs. - New argument `--search` for `list-exchanges` - allowing to find supported exchanges easily without going through the whole list manually. - Added Support for python 3.15. The Docker image stays at 3.14 for now. - Backtesting / dry-run accuracy"
+  },
+  {
+   "id": "url:https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "published": "2026-12-31T12:06:14+00:00",
+   "source_id": "raschka",
+   "source": "Sebastian Raschka",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "A (Mostly) Technical Recap of 2026&#8217;s AI Highlights and My Predictions for 2027"
+  },
+  {
+   "id": "gh:clickhouse/clickhouse@v26.8.82.12-lts",
+   "title": "ClickHouse/ClickHouse Release v26.8.82.12-lts",
+   "url": "https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.82.12-lts",
+   "published": "2026-12-31T12:11:29+00:00",
+   "source_id": "gh_clickhouse",
+   "source": "ClickHouse releases (26.8 LTS)",
+   "tier": 2,
+   "topics": [
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": ""
+  },
+  {
+   "id": "url:https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions",
+   "title": "DEW 2027 - Trends & Predictions",
+   "url": "https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions",
+   "published": "2026-12-31T19:15:02+00:00",
+   "source_id": "data_eng_weekly",
+   "source": "Data Engineering Weekly",
+   "tier": 1,
+   "topics": [
+    "B",
+    "C",
+    "E"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "From 2026&#8217;s unforgiving AI agents to 2027&#8217;s shifts in data modeling, infrastructure, and decision engineering&#8212;a roadmap for what to learn next"
+  },
+  {
+   "id": "url:https://latent.space/p/2026-recap",
+   "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+   "url": "https://latent.space/p/2026-recap",
+   "published": "2026-12-31T21:37:40+00:00",
+   "source_id": "latent_space",
+   "source": "Latent Space and AINews",
+   "tier": 1,
+   "topics": [
+    "A",
+    "B",
+    "D"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call ..."
+  }
+ ],
+ "sources": {
+  "latent_space": {
+   "ok": true,
+   "kept": 6,
+   "returned": 20,
+   "oldest": "2026-12-17T15:00:00+00:00",
+   "newest": "2026-12-31T21:37:40+00:00",
+   "frozen": false
+  },
+  "simon_willison": {
+   "ok": true,
+   "kept": 4,
+   "returned": 30,
+   "oldest": "2026-12-18T15:33:37+00:00",
+   "newest": "2026-12-30T12:44:22+00:00",
+   "frozen": false
+  },
+  "tldr_ai": {
+   "ok": true,
+   "kept": 3,
+   "returned": 20,
+   "oldest": "2026-12-04T00:00:00+00:00",
+   "newest": "2026-12-31T00:00:00+00:00",
+   "frozen": false
+  },
+  "data_eng_weekly": {
+   "ok": true,
+   "kept": 1,
+   "returned": 20,
+   "oldest": "2026-10-05T02:08:21+00:00",
+   "newest": "2026-12-31T19:15:02+00:00",
+   "frozen": false
+  },
+  "import_ai": {
+   "ok": true,
+   "weekly_read": "https://importai.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "interconnects": {
+   "ok": true,
+   "kept": 1,
+   "returned": 20,
+   "oldest": "2026-09-19T15:42:20+00:00",
+   "newest": "2026-12-29T21:40:05+00:00",
+   "frozen": false
+  },
+  "hamel": {
+   "ok": true,
+   "kept": 0,
+   "returned": 20,
+   "oldest": "2024-07-29T07:00:00+00:00",
+   "newest": "2026-12-17T08:00:00+00:00",
+   "frozen": false
+  },
+  "lilian_weng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 53,
+   "oldest": "2001-01-01T00:00:00+00:00",
+   "newest": "2026-07-04T00:00:00+00:00",
+   "frozen": true
+  },
+  "raschka": {
+   "ok": true,
+   "kept": 1,
+   "returned": 20,
+   "oldest": "2026-01-24T11:23:18+00:00",
+   "newest": "2026-12-31T12:06:14+00:00",
+   "frozen": false
+  },
+  "addy_osmani": {
+   "ok": true,
+   "weekly_read": "https://addyo.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "pragmatic_engineer": {
+   "ok": true,
+   "kept": 1,
+   "returned": 20,
+   "oldest": "2026-11-10T15:00:21+00:00",
+   "newest": "2026-12-30T16:11:37+00:00",
+   "frozen": false
+  },
+  "seattle_data_guy": {
+   "ok": true,
+   "weekly_read": "https://seattledataguy.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "joe_reis": {
+   "ok": true,
+   "weekly_read": "https://joereis.substack.com/archive",
+   "why": "Substack refuses GitHub's servers (403)"
+  },
+  "dbt_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-10-27T18:03:00+00:00",
+   "newest": "2026-12-22T19:17:00+00:00",
+   "frozen": false
+  },
+  "dagster_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 189,
+   "oldest": "2021-11-16T00:00:00+00:00",
+   "newest": "2027-01-12T00:00:00+00:00",
+   "frozen": false
+  },
+  "clickhouse_blog": {
+   "ok": true,
+   "kept": 3,
+   "returned": 1002,
+   "oldest": "2016-06-15T00:00:00+00:00",
+   "newest": "2026-12-31T04:37:41+00:00",
+   "frozen": false
+  },
+  "kx_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-11-13T15:54:00+00:00",
+   "newest": "2026-12-23T10:23:57+00:00",
+   "frozen": false
+  },
+  "openai_news": {
+   "ok": true,
+   "kept": 0,
+   "returned": 1492,
+   "oldest": "2015-12-11T08:00:00+00:00",
+   "newest": "2026-12-23T00:00:00+00:00",
+   "frozen": false
+  },
+  "google_research": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2026-02-05T08:28:00+00:00",
+   "newest": "2026-12-23T15:21:00+00:00",
+   "frozen": false
+  },
+  "hf_blog": {
+   "ok": true,
+   "kept": 1,
+   "returned": 100,
+   "oldest": "2026-08-25T00:00:00+00:00",
+   "newest": "2026-12-30T00:00:00+00:00",
+   "frozen": false
+  },
+  "shopify_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 447,
+   "oldest": "2010-10-15T13:00:00+00:00",
+   "newest": "2026-12-08T13:57:57+00:00",
+   "frozen": false
+  },
+  "airbnb_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 89,
+   "oldest": "2023-01-11T19:09:48+00:00",
+   "newest": "2026-12-15T00:00:00+00:00",
+   "frozen": false
+  },
+  "doordash_eng": {
+   "ok": true,
+   "weekly_read": "https://careersatdoordash.com/engineering-blog/",
+   "why": "No working feed (403); page has no feed link"
+  },
+  "uber_eng": {
+   "ok": true,
+   "weekly_read": "https://www.uber.com/blog/engineering/",
+   "why": "Feed refused (406)"
+  },
+  "ramp_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 55,
+   "oldest": "2021-05-24T17:00:00+00:00",
+   "newest": "2026-12-23T17:00:00+00:00",
+   "frozen": false
+  },
+  "stripe_blog": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-11-23T00:00:00+00:00",
+   "newest": "2026-12-18T00:00:00+00:00",
+   "frozen": false
+  },
+  "citation_needed": {
+   "ok": true,
+   "kept": 0,
+   "returned": 15,
+   "oldest": "2026-08-31T16:24:45+00:00",
+   "newest": "2026-12-19T21:39:21+00:00",
+   "frozen": false
+  },
+  "gh_clickhouse": {
+   "ok": true,
+   "kept": 3,
+   "returned": 100,
+   "oldest": "2026-12-08T13:04:31+00:00",
+   "newest": "2026-12-31T12:11:29+00:00",
+   "frozen": false
+  },
+  "gh_dbt_core": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2025-08-07T21:54:11+00:00",
+   "newest": "2026-12-03T09:55:57+00:00",
+   "frozen": false
+  },
+  "gh_dagster": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2025-01-29T21:46:04+00:00",
+   "newest": "2026-12-18T23:05:01+00:00",
+   "frozen": false
+  },
+  "gh_freqtrade": {
+   "ok": true,
+   "kept": 1,
+   "returned": 100,
+   "oldest": "2019-10-01T18:06:26+00:00",
+   "newest": "2026-12-31T08:07:00+00:00",
+   "frozen": false
+  },
+  "gh_hummingbot": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2019-07-29T19:10:53+00:00",
+   "newest": "2026-11-18T13:37:49+00:00",
+   "frozen": true
+  },
+  "gh_jesse": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  },
+  "gh_freqtrade_mcp": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  },
+  "hn": {
+   "ok": true,
+   "kept": 20,
+   "returned": 134,
+   "oldest": "2026-12-29T00:18:46+00:00",
+   "newest": "2026-12-31T21:12:35+00:00",
+   "frozen": false
+  },
+  "hf_papers": {
+   "ok": true,
+   "kept": 14,
+   "returned": 125,
+   "oldest": "2026-12-12T19:00:00+00:00",
+   "newest": "2026-12-29T19:00:00+00:00",
+   "frozen": false
+  },
+  "arxiv_se_agents": {
+   "ok": true,
+   "kept": 25,
+   "returned": 25,
+   "oldest": "2026-12-29T00:50:43+00:00",
+   "newest": "2026-12-30T18:54:52+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_ai_agents": {
+   "ok": true,
+   "kept": 7,
+   "returned": 7,
+   "oldest": "2026-12-29T00:50:43+00:00",
+   "newest": "2026-12-30T17:25:50+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_db": {
+   "ok": true,
+   "kept": 2,
+   "returned": 2,
+   "oldest": "2026-12-29T06:33:06+00:00",
+   "newest": "2026-12-30T05:02:53+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "arxiv_qfin": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "capped": false,
+   "frozen": false
+  },
+  "lobsters": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-12-30T06:03:40-06:00",
+   "newest": "2026-12-31T16:35:04-06:00",
+   "frozen": false
+  },
+  "reddit_localllama": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "reddit_dataeng": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/dataengineering/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "reddit_algotrading": {
+   "ok": true,
+   "weekly_read": "https://www.reddit.com/r/algotrading/top/?t=week",
+   "why": "Reddit rate-limits cloud servers (429)"
+  },
+  "arxiv_trading": {
+   "ok": true,
+   "kept": 3,
+   "returned": 3,
+   "oldest": "2026-12-29T00:23:30+00:00",
+   "newest": "2026-12-30T09:01:58+00:00",
+   "capped": false,
+   "frozen": false
+  },
+  "gh_claude_code": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2026-08-20T20:33:51+00:00",
+   "newest": "2026-12-24T03:55:01+00:00",
+   "frozen": false
+  },
+  "anthropic_engineering": {
+   "ok": true,
+   "weekly_read": "https://www.anthropic.com/engineering",
+   "why": "No feed published"
+  },
+  "hn_github": {
+   "ok": true,
+   "kept": 6,
+   "returned": 18,
+   "oldest": "2026-12-29T05:21:30+00:00",
+   "newest": "2026-12-31T19:00:34+00:00",
+   "frozen": false
+  },
+  "rmoff": {
+   "ok": true,
+   "kept": 0,
+   "returned": 695,
+   "oldest": "2009-03-23T00:00:00+00:00",
+   "newest": "2026-12-21T12:40:59+00:00",
+   "frozen": false
+  },
+  "grab_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-10-13T08:23:00+08:00",
+   "newest": "2026-12-23T08:00:00+08:00",
+   "frozen": false
+  },
+  "claude_dev": {
+   "ok": true,
+   "kept": 0,
+   "returned": 25,
+   "oldest": "2026-04-10T12:00:00+00:00",
+   "newest": "2026-12-21T12:00:00+00:00",
+   "frozen": false
+  },
+  "questdb_blog": {
+   "ok": true,
+   "weekly_read": "https://questdb.com/blog/",
+   "why": "No feed declared on the blog page"
+  },
+  "goldsky_blog": {
+   "ok": true,
+   "weekly_read": "https://goldsky.com/blog",
+   "why": "Feed is empty"
+  },
+  "databento_blog": {
+   "ok": true,
+   "weekly_read": "https://databento.com/blog",
+   "why": "No feed declared on the blog page"
+  },
+  "jane_street": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2017-08-16T00:00:00+00:00",
+   "newest": "2026-12-09T00:00:00+00:00",
+   "frozen": false
+  },
+  "hrt_beat": {
+   "ok": true,
+   "weekly_read": "https://www.hudsonrivertrading.com/hrtbeat/",
+   "why": "Refuses GitHub's servers (403)"
+  },
+  "coinbase_eng": {
+   "ok": true,
+   "weekly_read": "https://www.coinbase.com/blog/landing/engineering",
+   "why": "Refuses GitHub's servers (403)"
+  },
+  "nubank_eng": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2026-11-27T17:26:45+00:00",
+   "newest": "2026-12-23T12:06:21+00:00",
+   "frozen": false
+  },
+  "gh_arcticdb": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2025-11-11T09:12:35+00:00",
+   "newest": "2026-12-22T11:02:43+00:00",
+   "frozen": false
+  },
+  "gh_nautilus": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2022-04-21T12:01:03+00:00",
+   "newest": "2026-12-26T06:16:06+00:00",
+   "frozen": false
+  },
+  "hn_finance": {
+   "ok": true,
+   "kept": 0,
+   "returned": 0,
+   "oldest": null,
+   "newest": null,
+   "frozen": false
+  }
+ },
+ "errors": []
+}
