@@ -528,22 +528,6 @@
    "excerpt": "Coding agents are increasingly used to implement features and repair defects in existing software projects. Game projects make this work especially demanding: a single requirement often spans player input, physics, gameplay rules, object lifecycles, and visual feedback, so meeting it requires these systems to work together through shared runtime state and event sequences. To test whether coding agents can meet such complete game-development requirements, we introduce GRACE-Bench: 60 extension and repair tasks in existing Godot 2D projects, with 1,268 scored executable checks organized into gat"
   },
   {
-   "id": "gh:man-group/arcticdb@v7.5.0%2Bman0",
-   "title": "man-group/ArcticDB v7.5.0+man0",
-   "url": "https://github.com/man-group/ArcticDB/releases/tag/v7.5.0%2Bman0",
-   "published": "2026-12-21T07:23:38+00:00",
-   "source_id": "gh_arcticdb",
-   "source": "ArcticDB releases",
-   "tier": 2,
-   "topics": [
-    "G"
-   ],
-   "votes": null,
-   "comments": null,
-   "discussion_url": null,
-   "excerpt": "## 🚀 Features - Introduce new storage type backed by a plain file system (#3582) - Enhancement 13298093665: Arrow streaming reads POC (#3540) - New default `OutputFormat.AUTO` - reads dataframes in the format they were written in (#3625) ## 🐛 Fixes - Fix crash at interpreter exit when a worker releases handler data (#3585) - Fix bug in QueryBuilder with binary operation with sparse column (#3664) - Release GIL on all user facing APIs doing IO (#3646) --- > The wheels are on [PyPI](https://pypi.org/project/arcticdb/). Below are for debugging:"
-  },
-  {
    "id": "arxiv:2612.34216",
    "title": "A Dual-loop Agentic Framework for Automated Generation of Industrial FBD Programs",
    "url": "https://arxiv.org/abs/2612.34216",
@@ -1456,16 +1440,19 @@
    "frozen": false
   },
   "questdb_blog": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://questdb.com/blog/",
+   "why": "No feed declared on the blog page"
   },
   "goldsky_blog": {
-   "ok": false
-  },
-  "dune_blog": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://goldsky.com/blog",
+   "why": "Feed is empty"
   },
   "databento_blog": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://databento.com/blog",
+   "why": "No feed declared on the blog page"
   },
   "jane_street": {
    "ok": true,
@@ -1476,24 +1463,14 @@
    "frozen": false
   },
   "hrt_beat": {
-   "ok": false
-  },
-  "data_intellect": {
-   "ok": false
-  },
-  "timestored": {
    "ok": true,
-   "kept": 0,
-   "returned": 10,
-   "oldest": "2025-05-12T18:53:57+00:00",
-   "newest": "2026-04-18T16:37:31+00:00",
-   "frozen": true
-  },
-  "kraken_blog": {
-   "ok": false
+   "weekly_read": "https://www.hudsonrivertrading.com/hrtbeat/",
+   "why": "Refuses GitHub's servers (403)"
   },
   "coinbase_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.coinbase.com/blog/landing/engineering",
+   "why": "Refuses GitHub's servers (403)"
   },
   "nubank_eng": {
    "ok": true,
@@ -1528,40 +1505,7 @@
    "frozen": false
   }
  },
- "errors": [
-  {
-   "source": "questdb_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "goldsky_blog",
-   "error": "ValueError: parsed 0 entries"
-  },
-  {
-   "source": "dune_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "databento_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "hrt_beat",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "data_intellect",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "source": "kraken_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "coinbase_eng",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  }
- ],
+ "errors": [],
  "merged_at": "2026-12-31T14:56:09.600303+00:00",
  "merged_sources": [
   "airbnb_eng",

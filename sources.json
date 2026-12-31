@@ -709,42 +709,35 @@
     {
       "id": "questdb_blog",
       "name": "QuestDB blog",
-      "type": "feed",
+      "type": "weekly_read",
       "url": "https://questdb.com/blog/",
       "tier": 2,
       "topics": [
         "G"
-      ]
+      ],
+      "why": "No feed declared on the blog page"
     },
     {
       "id": "goldsky_blog",
       "name": "Goldsky blog",
-      "type": "feed",
+      "type": "weekly_read",
       "url": "https://goldsky.com/blog",
       "tier": 2,
       "topics": [
         "G"
-      ]
-    },
-    {
-      "id": "dune_blog",
-      "name": "Dune blog",
-      "type": "feed",
-      "url": "https://dune.com/blog",
-      "tier": 2,
-      "topics": [
-        "G"
-      ]
+      ],
+      "why": "Feed is empty"
     },
     {
       "id": "databento_blog",
       "name": "Databento blog",
-      "type": "feed",
+      "type": "weekly_read",
       "url": "https://databento.com/blog",
       "tier": 2,
       "topics": [
         "G"
-      ]
+      ],
+      "why": "No feed declared on the blog page"
     },
     {
       "id": "jane_street",
@@ -757,46 +750,20 @@
     {
       "id": "hrt_beat",
       "name": "Hudson River Trading tech blog",
-      "type": "feed",
+      "type": "weekly_read",
       "url": "https://www.hudsonrivertrading.com/hrtbeat/",
       "tier": 2,
-      "topics": "route"
-    },
-    {
-      "id": "data_intellect",
-      "name": "Data Intellect (kdb and market data)",
-      "type": "feed",
-      "url": "https://dataintellect.com/feed/",
-      "tier": 2,
-      "topics": [
-        "G"
-      ]
-    },
-    {
-      "id": "timestored",
-      "name": "TimeStored (kdb and tick databases)",
-      "type": "feed",
-      "url": "https://www.timestored.com/b/",
-      "tier": 2,
-      "topics": [
-        "G"
-      ]
-    },
-    {
-      "id": "kraken_blog",
-      "name": "Kraken blog",
-      "type": "feed",
-      "url": "https://blog.kraken.com/",
-      "tier": 2,
-      "topics": "route"
+      "topics": "route",
+      "why": "Refuses GitHub's servers (403)"
     },
     {
       "id": "coinbase_eng",
       "name": "Coinbase Engineering",
-      "type": "feed",
+      "type": "weekly_read",
       "url": "https://www.coinbase.com/blog/landing/engineering",
       "tier": 2,
-      "topics": "route"
+      "topics": "route",
+      "why": "Refuses GitHub's servers (403)"
     },
     {
       "id": "nubank_eng",
@@ -814,7 +781,8 @@
       "tier": 2,
       "topics": [
         "G"
-      ]
+      ],
+      "tag_filter": "/v\\d+\\.\\d+\\.\\d+$"
     },
     {
       "id": "gh_nautilus",

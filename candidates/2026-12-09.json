@@ -316,22 +316,6 @@
    "excerpt": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop"
   },
   {
-   "id": "gh:man-group/arcticdb@v7.3.0%2Bman2",
-   "title": "man-group/ArcticDB v7.3.0+man2",
-   "url": "https://github.com/man-group/ArcticDB/releases/tag/v7.3.0%2Bman2",
-   "published": "2026-12-09T13:12:36+00:00",
-   "source_id": "gh_arcticdb",
-   "source": "ArcticDB releases",
-   "tier": 2,
-   "topics": [
-    "G"
-   ],
-   "votes": null,
-   "comments": null,
-   "discussion_url": null,
-   "excerpt": "## 🚀 Features - Add LibraryTool.batch_dedup_ratios to report per-version segment sharing (#3489) ## 🐛 Fixes - Fix heap corruption on Windows in Arrow reads ending inside a later segment (#3563) --- > The wheels are on [PyPI](https://pypi.org/project/arcticdb/). Below are for debugging:"
-  },
-  {
    "id": "arxiv:2612.15051",
    "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
    "url": "https://arxiv.org/abs/2612.15051",
@@ -981,16 +965,19 @@
    "frozen": false
   },
   "questdb_blog": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://questdb.com/blog/",
+   "why": "No feed declared on the blog page"
   },
   "goldsky_blog": {
-   "ok": false
-  },
-  "dune_blog": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://goldsky.com/blog",
+   "why": "Feed is empty"
   },
   "databento_blog": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://databento.com/blog",
+   "why": "No feed declared on the blog page"
   },
   "jane_street": {
    "ok": true,
@@ -1001,24 +988,14 @@
    "frozen": false
   },
   "hrt_beat": {
-   "ok": false
-  },
-  "data_intellect": {
-   "ok": false
-  },
-  "timestored": {
    "ok": true,
-   "kept": 0,
-   "returned": 10,
-   "oldest": "2025-05-12T18:53:57+00:00",
-   "newest": "2026-04-18T16:37:31+00:00",
-   "frozen": true
-  },
-  "kraken_blog": {
-   "ok": false
+   "weekly_read": "https://www.hudsonrivertrading.com/hrtbeat/",
+   "why": "Refuses GitHub's servers (403)"
   },
   "coinbase_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.coinbase.com/blog/landing/engineering",
+   "why": "Refuses GitHub's servers (403)"
   },
   "nubank_eng": {
    "ok": true,
@@ -1053,40 +1030,7 @@
    "frozen": false
   }
  },
- "errors": [
-  {
-   "source": "questdb_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "goldsky_blog",
-   "error": "ValueError: parsed 0 entries"
-  },
-  {
-   "source": "dune_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "databento_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "hrt_beat",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "data_intellect",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "source": "kraken_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "coinbase_eng",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  }
- ],
+ "errors": [],
  "merged_at": "2026-12-31T14:56:09.600303+00:00",
  "merged_sources": [
   "airbnb_eng",

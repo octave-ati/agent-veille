@@ -467,22 +467,6 @@
    "excerpt": "Continual self-improvement requires agents to use accumulated experience on subsequent tasks, yet failures may arise from limited executor capability or from inadequate planning, tool use, and execution control in the harness. We introduce HarnessWeaver, a two-timescale framework for continual self-improvement through task-conditioned model routing and harness composition without training model parameters. At task time, the Weaver uses accumulated evidence to select an executor and compatible components from a typed Living Pool. Between rounds, it proposes model, harness, or joint revisions ac"
   },
   {
-   "id": "gh:man-group/arcticdb@v7.3.0%2Bman3",
-   "title": "man-group/ArcticDB v7.3.0+man3",
-   "url": "https://github.com/man-group/ArcticDB/releases/tag/v7.3.0%2Bman3",
-   "published": "2026-12-10T08:27:40+00:00",
-   "source_id": "gh_arcticdb",
-   "source": "ArcticDB releases",
-   "tier": 2,
-   "topics": [
-    "G"
-   ],
-   "votes": null,
-   "comments": null,
-   "discussion_url": null,
-   "excerpt": "## 🚀 Features - Add LibraryTool.batch_dedup_ratios to report per-version segment sharing (#3489) ## 🐛 Fixes - Fix heap corruption on Windows in Arrow reads ending inside a later segment (#3563)"
-  },
-  {
    "id": "url:https://huggingface.co/blog/qvac/transcribepsy2",
    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -1198,16 +1182,19 @@
    "frozen": false
   },
   "questdb_blog": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://questdb.com/blog/",
+   "why": "No feed declared on the blog page"
   },
   "goldsky_blog": {
-   "ok": false
-  },
-  "dune_blog": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://goldsky.com/blog",
+   "why": "Feed is empty"
   },
   "databento_blog": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://databento.com/blog",
+   "why": "No feed declared on the blog page"
   },
   "jane_street": {
    "ok": true,
@@ -1218,24 +1205,14 @@
    "frozen": false
   },
   "hrt_beat": {
-   "ok": false
-  },
-  "data_intellect": {
-   "ok": false
-  },
-  "timestored": {
    "ok": true,
-   "kept": 0,
-   "returned": 10,
-   "oldest": "2025-05-12T18:53:57+00:00",
-   "newest": "2026-04-18T16:37:31+00:00",
-   "frozen": true
-  },
-  "kraken_blog": {
-   "ok": false
+   "weekly_read": "https://www.hudsonrivertrading.com/hrtbeat/",
+   "why": "Refuses GitHub's servers (403)"
   },
   "coinbase_eng": {
-   "ok": false
+   "ok": true,
+   "weekly_read": "https://www.coinbase.com/blog/landing/engineering",
+   "why": "Refuses GitHub's servers (403)"
   },
   "nubank_eng": {
    "ok": true,
@@ -1270,40 +1247,7 @@
    "frozen": false
   }
  },
- "errors": [
-  {
-   "source": "questdb_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "goldsky_blog",
-   "error": "ValueError: parsed 0 entries"
-  },
-  {
-   "source": "dune_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "databento_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "hrt_beat",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
-   "source": "data_intellect",
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
-   "source": "kraken_blog",
-   "error": "ValueError: not a feed, and the page declares none"
-  },
-  {
-   "source": "coinbase_eng",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  }
- ],
+ "errors": [],
  "merged_at": "2026-12-31T14:56:09.600303+00:00",
  "merged_sources": [
   "airbnb_eng",

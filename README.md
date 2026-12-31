@@ -1,14 +1,14 @@
 # agent-veille
 
-The collector for a weekly veille, a reading list on AI agents, data engineering and AI crypto trading.
+The collector for a weekly veille, a reading list on AI agents, data engineering, AI crypto trading and finance data stacks.
 
-It doesn't choose anything. Every day it gathers candidate items from about 45 sources and commits them to `candidates/YYYY-MM-DD.json`. Once a week, a Claude scheduled run reads those files, reads the finalists in full, and writes the edition.
+It doesn't choose anything. Every day it gathers candidate items from about 60 sources and commits them to `candidates/YYYY-MM-DD.json`. Once a week, a Claude scheduled run reads those files, reads the finalists in full, and writes the edition.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `sources.json` | Topics (A to F) with their keywords, and every source with its tier and type |
+| `sources.json` | Topics (A to G) with their keywords, and every source with its tier and type |
 | `collector/collect.py` | The collector, using Python's standard library only |
 | `.github/workflows/collect.yml` | Runs daily at 17:17 UTC; also runs by hand or for a backfill |
 | `candidates/` | One JSON file per day: candidates, per-source depth and errors |
@@ -28,7 +28,7 @@ Vote counts are as observed when the file was generated. In backfill files they'
 
 - **Daily:** automatic.
 - **By hand:** Actions → collect → Run workflow, with no dates.
-- **Backfill:** Actions → collect → Run workflow, with a start and end date. Or edit `backfill-request.json` and commit it.
+- **Backfill:** Actions → collect → Run workflow, with a start and end date. Or edit `backfill-request.json` and commit it. Its optional `only` list collects just those sources and merges them into the existing files; without it, a backfill replaces the files for its dates.
 - **Check sources:** `python collector/collect.py --validate`
 
 ## Limits
@@ -43,4 +43,4 @@ Parts of `collector/collect.py` are adapted from [joyce04/ai-curation-skills](ht
 
 ## Weekly-read sources
 
-Some sites refuse requests from GitHub's servers (Substack, Reddit) or have no working feed (Uber, DoorDash). They are listed in `sources.json` with `"type": "weekly_read"`. The collector does not fetch them; it records them in each day's `sources` block, and the weekly curation run reads those pages directly.
+Some sites refuse requests from GitHub's servers (Substack, Reddit) or have no working feed (Uber, DoorDash, Coinbase, QuestDB). They are listed in `sources.json` with `"type": "weekly_read"`. The collector does not fetch them; it records them in each day's `sources` block, and the weekly curation run reads those pages directly.
