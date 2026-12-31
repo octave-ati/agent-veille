@@ -1,5 +1,25 @@
 {
-  "from": "2026-11-23",
-  "to": "2026-12-06",
-  "reason": "Two earlier pilot weeks, with the new sources."
+  "from": "2026-12-01",
+  "to": "2026-12-30",
+  "only": [
+    "airbnb_eng",
+    "rmoff",
+    "grab_eng",
+    "claude_dev",
+    "questdb_blog",
+    "goldsky_blog",
+    "dune_blog",
+    "databento_blog",
+    "jane_street",
+    "hrt_beat",
+    "data_intellect",
+    "timestored",
+    "kraken_blog",
+    "coinbase_eng",
+    "nubank_eng",
+    "gh_arcticdb",
+    "gh_nautilus",
+    "hn_finance"
+  ],
+  "reason": "New finance and crypto data stack topic (G) and four approved sources. Merged into the existing files."
 }

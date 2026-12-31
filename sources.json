@@ -1,5 +1,5 @@
 {
-  "_doc": "Sources and topics for the veille collector. Topics A-F match the design. 'topics': 'route' means the item is kept only if it matches a topic's keywords. A fixed list means every item is kept with those topics. Every address is checked by each run: failures appear in errors[], and stale feeds are flagged as frozen.",
+  "_doc": "Sources and topics for the veille collector. Topics A-G match the design. 'topics': 'route' means the item is kept only if it matches a topic's keywords. A fixed list means every item is kept with those topics. Every address is checked by each run: failures appear in errors[], and stale feeds are flagged as frozen.",
   "daily_lookback_days": 3,
   "frozen_after_days": 30,
   "topics": {
@@ -137,6 +137,54 @@
         "onchain agent",
         "llm trading",
         "quantitative trading"
+      ]
+    },
+    "G": {
+      "name": "Finance and crypto data stack",
+      "keywords": [
+        "market data",
+        "tick data",
+        "tick store",
+        "tickerplant",
+        "order book",
+        "orderbook",
+        "trading firm",
+        "trading firms",
+        "trading system",
+        "trading systems",
+        "trading platform",
+        "trading infrastructure",
+        "hedge fund",
+        "hedge funds",
+        "capital markets",
+        "quant research",
+        "quant platform",
+        "backtesting platform",
+        "risk engine",
+        "matching engine",
+        "trade surveillance",
+        "post-trade",
+        "onchain data",
+        "on-chain data",
+        "blockchain data",
+        "blockchain analytics",
+        "blockchain indexing",
+        "blockchain indexer",
+        "evm indexing",
+        "crypto data",
+        "crypto exchange",
+        "fintech",
+        "payments platform",
+        "payments data",
+        "double-entry",
+        "kdb",
+        "kdb+",
+        "kdb-x",
+        "questdb",
+        "arcticdb",
+        "databento",
+        "nautilustrader",
+        "nautilus_trader"
       ]
     }
   },
@@ -373,7 +421,7 @@
       "id": "airbnb_eng",
       "name": "Airbnb Tech",
       "type": "feed",
-      "url": "https://medium.com/feed/airbnb-engineering",
+      "url": "https://airbnb.tech/",
       "tier": 2,
       "topics": "route"
     },
@@ -627,6 +675,176 @@
       "url_contains": "github.com",
       "min_points": 30,
       "max_pages": 5,
+      "tier": 3,
+      "topics": "route"
+    },
+    {
+      "id": "rmoff",
+      "name": "Robin Moffatt (monthly links and posts)",
+      "type": "feed",
+      "url": "https://rmoff.net/",
+      "tier": 1,
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "id": "grab_eng",
+      "name": "Grab Engineering",
+      "type": "feed",
+      "url": "https://engineering.grab.com/feed",
+      "tier": 2,
+      "topics": "route"
+    },
+    {
+      "id": "claude_dev",
+      "name": "Anthropic developer blog",
+      "type": "feed",
+      "url": "https://claude.dev/blog",
+      "tier": 2,
+      "topics": [
+        "B"
+      ]
+    },
+    {
+      "id": "questdb_blog",
+      "name": "QuestDB blog",
+      "type": "feed",
+      "url": "https://questdb.com/blog/",
+      "tier": 2,
+      "topics": [
+        "G"
+      ]
+    },
+    {
+      "id": "goldsky_blog",
+      "name": "Goldsky blog",
+      "type": "feed",
+      "url": "https://goldsky.com/blog",
+      "tier": 2,
+      "topics": [
+        "G"
+      ]
+    },
+    {
+      "id": "dune_blog",
+      "name": "Dune blog",
+      "type": "feed",
+      "url": "https://dune.com/blog",
+      "tier": 2,
+      "topics": [
+        "G"
+      ]
+    },
+    {
+      "id": "databento_blog",
+      "name": "Databento blog",
+      "type": "feed",
+      "url": "https://databento.com/blog",
+      "tier": 2,
+      "topics": [
+        "G"
+      ]
+    },
+    {
+      "id": "jane_street",
+      "name": "Jane Street tech blog",
+      "type": "feed",
+      "url": "https://blog.janestreet.com/",
+      "tier": 2,
+      "topics": "route"
+    },
+    {
+      "id": "hrt_beat",
+      "name": "Hudson River Trading tech blog",
+      "type": "feed",
+      "url": "https://www.hudsonrivertrading.com/hrtbeat/",
+      "tier": 2,
+      "topics": "route"
+    },
+    {
+      "id": "data_intellect",
+      "name": "Data Intellect (kdb and market data)",
+      "type": "feed",
+      "url": "https://dataintellect.com/feed/",
+      "tier": 2,
+      "topics": [
+        "G"
+      ]
+    },
+    {
+      "id": "timestored",
+      "name": "TimeStored (kdb and tick databases)",
+      "type": "feed",
+      "url": "https://www.timestored.com/b/",
+      "tier": 2,
+      "topics": [
+        "G"
+      ]
+    },
+    {
+      "id": "kraken_blog",
+      "name": "Kraken blog",
+      "type": "feed",
+      "url": "https://blog.kraken.com/",
+      "tier": 2,
+      "topics": "route"
+    },
+    {
+      "id": "coinbase_eng",
+      "name": "Coinbase Engineering",
+      "type": "feed",
+      "url": "https://www.coinbase.com/blog/landing/engineering",
+      "tier": 2,
+      "topics": "route"
+    },
+    {
+      "id": "nubank_eng",
+      "name": "Building Nubank",
+      "type": "feed",
+      "url": "https://building.nu.com/",
+      "tier": 2,
+      "topics": "route"
+    },
+    {
+      "id": "gh_arcticdb",
+      "name": "ArcticDB releases",
+      "type": "github_releases",
+      "repo": "man-group/ArcticDB",
+      "tier": 2,
+      "topics": [
+        "G"
+      ]
+    },
+    {
+      "id": "gh_nautilus",
+      "name": "NautilusTrader releases",
+      "type": "github_releases",
+      "repo": "nautechsystems/nautilus_trader",
+      "tier": 2,
+      "topics": [
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": "hn_finance",
+      "name": "Finance data stack on Hacker News",
+      "type": "hn",
+      "queries": [
+        "market data",
+        "tick data",
+        "kdb",
+        "order book",
+        "trading system",
+        "hedge fund",
+        "QuestDB",
+        "ArcticDB",
+        "blockchain data",
+        "onchain"
+      ],
+      "min_points": 10,
+      "max_pages": 1,
       "tier": 3,
       "topics": "route"
     }

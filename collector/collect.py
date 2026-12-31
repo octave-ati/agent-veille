@@ -181,8 +181,33 @@ def depth_stats(dates):
     }
 
 
+LINK_RE = re.compile(r"<link\b[^>]*>", re.I)
+
+
+def discover_feed(html, base):
+    """The feed a blog page declares in its <link rel="alternate"> tags, or None."""
+    for tag in LINK_RE.findall(html):
+        if re.search(r"application/(rss|atom)\+xml", tag, re.I):
+            href = re.search(r"""href=["']?([^"'\s>]+)""", tag, re.I)
+            if href:
+                return urllib.parse.urljoin(base, href.group(1).replace("&amp;", "&"))
+    return None
+
+
+def get_feed_entries(url):
+    """Parse a feed address, or a blog page that declares its feed."""
+    raw = http_get(url)
+    try:
+        return parse_feed(raw)
+    except ET.ParseError:
+        found = discover_feed(raw.decode("utf-8", "replace"), url)
+        if not found or found == url:
+            raise ValueError("not a feed, and the page declares none") from None
+        return parse_feed(http_get(found))
+
+
 def fetch_feed(src, start, end):
-    entries = parse_feed(http_get(src["url"]))
+    entries = get_feed_entries(src["url"])
     stats = depth_stats([e["date"] for e in entries])
     if not entries:
         raise ValueError("parsed 0 entries")
@@ -235,6 +260,14 @@ def fetch_github_releases(src, start, end):
 
 def fetch_hn(src, start, end):
     """Hacker News stories. The API stops at 1,000 hits a query, so long windows are split."""
+    if src.get("queries"):  # one search per phrase over the whole window
+        found, dates = {}, []
+        for phrase in src["queries"]:
+            got, seen = hn_window(src, start, end, phrase)
+            found.update({it["discussion_url"]: it for it in got})
+            dates.extend(seen)
+            time.sleep(0.3)
+        return list(found.values()), depth_stats(dates)
     items, dates = [], []
     lo = start
     while lo < end:
@@ -246,11 +279,13 @@ def fetch_hn(src, start, end):
     return items, depth_stats(dates)
 
 
-def hn_window(src, start, end):
+def hn_window(src, start, end, phrase=None):
     items, dates, page = [], [], 0
     extra = {}
     if src.get("url_contains"):  # for example github.com: only links to that site
         extra = {"query": src["url_contains"], "restrictSearchableAttributes": "url"}
+    if phrase:
+        extra = {"query": f'"{phrase}"', "advancedSyntax": "true", "restrictSearchableAttributes": "title"}
     while page < src.get("max_pages", 10):
         url = HN_API + "?" + urllib.parse.urlencode({
             **extra,
@@ -404,7 +439,22 @@ def collect(config, start, end):
     return items, sources, errors
 
 
-def write_day_files(items, sources, errors, days, mode, out_dir):
+def merge_existing(path, payload, only):
+    """Add the results of a few sources to a day file without touching the others."""
+    if not os.path.exists(path):
+        return payload
+    with open(path, encoding="utf-8") as fh:
+        old = json.load(fh)
+    kept = [i for i in old["items"] if i["source_id"] not in only]
+    old["items"] = sorted(kept + payload["items"], key=lambda i: (-(i["votes"] or 0), i["published"] or ""))
+    old["sources"] = {**old["sources"], **payload["sources"]}
+    old["errors"] = [e for e in old["errors"] if e["source"] not in only] + payload["errors"]
+    old["merged_at"] = payload["generated_at"]
+    old["merged_sources"] = sorted(set(old.get("merged_sources", [])) | set(only))
+    return old
+
+
+def write_day_files(items, sources, errors, days, mode, out_dir, only=None):
     """Write one file per day. An item goes in the file of its publication day."""
     os.makedirs(out_dir, exist_ok=True)
     now = datetime.now(timezone.utc).isoformat()
@@ -429,6 +479,8 @@ def write_day_files(items, sources, errors, days, mode, out_dir):
             "sources": sources,
             "errors": errors,
         }
+        if only:
+            payload = merge_existing(path, payload, only)
         with open(path, "w", encoding="utf-8") as fh:
             json.dump(payload, fh, indent=1, ensure_ascii=False)
         written.append((path, len(day_items)))
@@ -445,11 +497,21 @@ def main():
     ap.add_argument("--from", dest="date_from", help="backfill start date, YYYY-MM-DD")
     ap.add_argument("--to", dest="date_to", help="backfill end date, YYYY-MM-DD (inclusive)")
     ap.add_argument("--out", default=os.path.join(ROOT, "candidates"))
+    ap.add_argument("--only", help="comma-separated source ids: collect these and merge them into existing files")
     ap.add_argument("--validate", action="store_true", help="check every source over 30 days")
     args = ap.parse_args()
 
     with open(args.config, encoding="utf-8") as fh:
         config = json.load(fh)
+
+    only = [x.strip() for x in (args.only or "").split(",") if x.strip()]
+    if only:
+        unknown = set(only) - {s["id"] for s in config["sources"]}
+        if unknown:
+            ap.error(f"unknown source ids: {', '.join(sorted(unknown))}")
+        if not args.date_from:
+            ap.error("--only needs --from")
+        config["sources"] = [s for s in config["sources"] if s["id"] in only]
 
     today = datetime.now(timezone.utc).date()
     if args.validate:
@@ -476,7 +538,7 @@ def main():
         days = [today]
 
     items, sources, errors = collect(config, start, end)
-    written = write_day_files(items, sources, errors, days, mode, args.out)
+    written = write_day_files(items, sources, errors, days, mode, args.out, only)
     ok = sum(1 for s in sources.values() if s.get("ok"))
     print(f"mode={mode} items={len(items)} sources_ok={ok}/{len(sources)} errors={len(errors)}")
     for path, n in written:
