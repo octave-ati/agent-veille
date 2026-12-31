@@ -528,6 +528,22 @@
    "excerpt": "Coding agents are increasingly used to implement features and repair defects in existing software projects. Game projects make this work especially demanding: a single requirement often spans player input, physics, gameplay rules, object lifecycles, and visual feedback, so meeting it requires these systems to work together through shared runtime state and event sequences. To test whether coding agents can meet such complete game-development requirements, we introduce GRACE-Bench: 60 extension and repair tasks in existing Godot 2D projects, with 1,268 scored executable checks organized into gat"
   },
   {
+   "id": "gh:man-group/arcticdb@v7.5.0%2Bman0",
+   "title": "man-group/ArcticDB v7.5.0+man0",
+   "url": "https://github.com/man-group/ArcticDB/releases/tag/v7.5.0%2Bman0",
+   "published": "2026-12-21T07:23:38+00:00",
+   "source_id": "gh_arcticdb",
+   "source": "ArcticDB releases",
+   "tier": 2,
+   "topics": [
+    "G"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "## 🚀 Features - Introduce new storage type backed by a plain file system (#3582) - Enhancement 13298093665: Arrow streaming reads POC (#3540) - New default `OutputFormat.AUTO` - reads dataframes in the format they were written in (#3625) ## 🐛 Fixes - Fix crash at interpreter exit when a worker releases handler data (#3585) - Fix bug in QueryBuilder with binary operation with sparse column (#3664) - Release GIL on all user facing APIs doing IO (#3646) --- > The wheels are on [PyPI](https://pypi.org/project/arcticdb/). Below are for debugging:"
+  },
+  {
    "id": "arxiv:2612.34216",
    "title": "A Dual-loop Agentic Framework for Automated Generation of Industrial FBD Programs",
    "url": "https://arxiv.org/abs/2612.34216",
@@ -657,6 +673,23 @@
    "excerpt": "Background: AI coding agents now open pull requests at scale in open-source projects, while merge authority remains with humans. It is unknown whether this formal authority is matched by observable human participation. Objective: We examine whether human gatekeeping in agent-assisted open-source development is substantive or nominal. Method: We propose a longitudinal mining study of how oversight work is distributed among contributors (RQ1), whether core gatekeepers identified before agent adoption remain engaged (RQ2), who resolves, delegates, or abandons merge conflicts in agent pull request"
   },
   {
+   "id": "url:https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+   "title": "Getting the most out of Opus 5.6",
+   "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+   "published": "2026-12-21T12:00:00+00:00",
+   "source_id": "claude_dev",
+   "source": "Anthropic developer blog",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check."
+  },
+  {
    "id": "arxiv:2612.34655",
    "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
    "url": "https://arxiv.org/abs/2612.34655",
@@ -687,6 +720,22 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "Software vulnerabilities pose a significant security risk, and large language models (LLMs) have shown promise for detecting them. In-context learning (ICL) enables LLMs to perform vulnerability detection using relevant examples without additional model training. However, sequence-based ICL methods rely primarily on textual code representations and may overlook the structural and semantic relationships needed to identify complex vulnerabilities. Objective: This study introduces Graph-Augmented In-Context Learning (GA-ICL), an approach that combines source-code structure and semantic representa"
+  },
+  {
+   "id": "url:https://rmoff.net/2026/12/21/interesting-links-december-2026",
+   "title": "Interesting links - December 2026",
+   "url": "https://rmoff.net/2026/12/21/interesting-links-december-2026",
+   "published": "2026-12-21T12:40:59+00:00",
+   "source_id": "rmoff",
+   "source": "Robin Moffatt (monthly links and posts)",
+   "tier": 1,
+   "topics": [
+    "C"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Ho Ho Ho-ly crap it’s that time of year already, when everyone labours bad puns and starts looking forward to the holiday season. My little early Christmas present was seeing the 500th subscriber to the Substack version of this newsletter arrive just before shipping this :) I launched the Substack a year ago, and it’s been nice to see the audience grow over there whilst also on rmoff.net —nett new FTW, no cannibalisation!"
   },
   {
    "id": "arxiv:2612.34681",
@@ -1202,11 +1251,11 @@
   },
   "airbnb_eng": {
    "ok": true,
-   "kept": 0,
-   "returned": 10,
-   "oldest": "2026-08-12T17:01:04+00:00",
-   "newest": "2026-11-17T18:01:03+00:00",
-   "frozen": true
+   "kept": 1,
+   "returned": 89,
+   "oldest": "2023-01-11T19:09:48+00:00",
+   "newest": "2026-12-15T00:00:00+00:00",
+   "frozen": false
   },
   "doordash_eng": {
    "ok": true,
@@ -1381,7 +1430,157 @@
    "newest": "2026-12-21T08:40:23+00:00",
    "capped": false,
    "frozen": false
+  },
+  "rmoff": {
+   "ok": true,
+   "kept": 1,
+   "returned": 695,
+   "oldest": "2009-03-23T00:00:00+00:00",
+   "newest": "2026-12-21T12:40:59+00:00",
+   "frozen": false
+  },
+  "grab_eng": {
+   "ok": true,
+   "kept": 1,
+   "returned": 10,
+   "oldest": "2026-10-13T08:23:00+08:00",
+   "newest": "2026-12-23T08:00:00+08:00",
+   "frozen": false
+  },
+  "claude_dev": {
+   "ok": true,
+   "kept": 4,
+   "returned": 25,
+   "oldest": "2026-04-10T12:00:00+00:00",
+   "newest": "2026-12-21T12:00:00+00:00",
+   "frozen": false
+  },
+  "questdb_blog": {
+   "ok": false
+  },
+  "goldsky_blog": {
+   "ok": false
+  },
+  "dune_blog": {
+   "ok": false
+  },
+  "databento_blog": {
+   "ok": false
+  },
+  "jane_street": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2017-08-16T00:00:00+00:00",
+   "newest": "2026-12-09T00:00:00+00:00",
+   "frozen": false
+  },
+  "hrt_beat": {
+   "ok": false
+  },
+  "data_intellect": {
+   "ok": false
+  },
+  "timestored": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2025-05-12T18:53:57+00:00",
+   "newest": "2026-04-18T16:37:31+00:00",
+   "frozen": true
+  },
+  "kraken_blog": {
+   "ok": false
+  },
+  "coinbase_eng": {
+   "ok": false
+  },
+  "nubank_eng": {
+   "ok": true,
+   "kept": 2,
+   "returned": 10,
+   "oldest": "2026-11-27T17:26:45+00:00",
+   "newest": "2026-12-23T12:06:21+00:00",
+   "frozen": false
+  },
+  "gh_arcticdb": {
+   "ok": true,
+   "kept": 9,
+   "returned": 100,
+   "oldest": "2025-11-11T09:12:35+00:00",
+   "newest": "2026-12-22T11:02:43+00:00",
+   "frozen": false
+  },
+  "gh_nautilus": {
+   "ok": true,
+   "kept": 2,
+   "returned": 100,
+   "oldest": "2022-04-21T12:01:03+00:00",
+   "newest": "2026-12-26T06:16:06+00:00",
+   "frozen": false
+  },
+  "hn_finance": {
+   "ok": true,
+   "kept": 1,
+   "returned": 1,
+   "oldest": "2026-12-16T19:34:37+00:00",
+   "newest": "2026-12-16T19:34:37+00:00",
+   "frozen": false
   }
  },
- "errors": []
+ "errors": [
+  {
+   "source": "questdb_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "goldsky_blog",
+   "error": "ValueError: parsed 0 entries"
+  },
+  {
+   "source": "dune_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "databento_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "hrt_beat",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "data_intellect",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "kraken_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "coinbase_eng",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  }
+ ],
+ "merged_at": "2026-12-31T14:56:09.600303+00:00",
+ "merged_sources": [
+  "airbnb_eng",
+  "claude_dev",
+  "coinbase_eng",
+  "data_intellect",
+  "databento_blog",
+  "dune_blog",
+  "gh_arcticdb",
+  "gh_nautilus",
+  "goldsky_blog",
+  "grab_eng",
+  "hn_finance",
+  "hrt_beat",
+  "jane_street",
+  "kraken_blog",
+  "nubank_eng",
+  "questdb_blog",
+  "rmoff",
+  "timestored"
+ ]
 }

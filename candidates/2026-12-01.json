@@ -462,6 +462,22 @@
    "excerpt": "Can coding agents autonomously train useful text embedding models? We introduce \\textsc{AutoEmbed}, a configurable framework and benchmark for developing and evaluating embedding models under fixed budgets. Each run provides a base model, one H100, and ten hours. We split every evaluation task in half: the agent develops on one half and is scored on the other. Across 58 runs by four agents, six settings test building from a raw encoder, improving a strong embedder, and adapting an embedder to legal, financial, medical, and code retrieval. The base model's headroom dominates performance. All fo"
   },
   {
+   "id": "gh:man-group/arcticdb@v7.1.1",
+   "title": "man-group/ArcticDB v7.1.1",
+   "url": "https://github.com/man-group/ArcticDB/releases/tag/v7.1.1",
+   "published": "2026-12-01T08:26:42+00:00",
+   "source_id": "gh_arcticdb",
+   "source": "ArcticDB releases",
+   "tier": 2,
+   "topics": [
+    "G"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Includes all changes since v7.0.0; v7.1.0 was not released. ## 🚀 Features - S3: retry GET requests on response checksum mismatch (#3510) - Make merge updates work with sparse data. Both sparse targets and sparse source are implemented. (#3492) - Create only one AwsEventLoop thread by default (#3594) ## 🐛 Fixes - Refactor merge updates to use SegmentInMemory for source data (#3513) - Hash based matching for merge (#3525) - Bump aws-sdk-cpp to 1.11.920 in vcpkg build (#3550) - Keep moto mock connections alive to stop Windows port exhaustion (#3561) - Keep the version add_to_snapshot re-adds to i"
+  },
+  {
    "id": "arxiv:2612.01313",
    "title": "Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning",
    "url": "https://arxiv.org/abs/2612.01313",
@@ -803,6 +819,22 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+  },
+  {
+   "id": "url:https://building.nu.com/nuspot-from-finding-information-to-getting-things-done-with-ai-2",
+   "title": "NuSpot: from finding information to getting things done with AI",
+   "url": "https://building.nu.com/nuspot-from-finding-information-to-getting-things-done-with-ai-2",
+   "published": "2026-12-01T17:13:39+00:00",
+   "source_id": "nubank_eng",
+   "source": "Building Nubank",
+   "tier": 2,
+   "topics": [
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "How Nubank turned AskNu's knowledge search into an agentic orchestrator that resolves Nubankers' requests end-to-end The post NuSpot: from finding information to getting things done with AI appeared first on Building Nubank ."
   },
   {
    "id": "arxiv:2612.02273",
@@ -1176,11 +1208,11 @@
   },
   "airbnb_eng": {
    "ok": true,
-   "kept": 0,
-   "returned": 10,
-   "oldest": "2026-08-12T17:01:04+00:00",
-   "newest": "2026-11-17T18:01:03+00:00",
-   "frozen": true
+   "kept": 1,
+   "returned": 89,
+   "oldest": "2023-01-11T19:09:48+00:00",
+   "newest": "2026-12-15T00:00:00+00:00",
+   "frozen": false
   },
   "doordash_eng": {
    "ok": true,
@@ -1376,7 +1408,157 @@
    "oldest": "2026-11-23T03:49:24+00:00",
    "newest": "2026-12-06T21:47:15+00:00",
    "frozen": false
+  },
+  "rmoff": {
+   "ok": true,
+   "kept": 1,
+   "returned": 695,
+   "oldest": "2009-03-23T00:00:00+00:00",
+   "newest": "2026-12-21T12:40:59+00:00",
+   "frozen": false
+  },
+  "grab_eng": {
+   "ok": true,
+   "kept": 1,
+   "returned": 10,
+   "oldest": "2026-10-13T08:23:00+08:00",
+   "newest": "2026-12-23T08:00:00+08:00",
+   "frozen": false
+  },
+  "claude_dev": {
+   "ok": true,
+   "kept": 4,
+   "returned": 25,
+   "oldest": "2026-04-10T12:00:00+00:00",
+   "newest": "2026-12-21T12:00:00+00:00",
+   "frozen": false
+  },
+  "questdb_blog": {
+   "ok": false
+  },
+  "goldsky_blog": {
+   "ok": false
+  },
+  "dune_blog": {
+   "ok": false
+  },
+  "databento_blog": {
+   "ok": false
+  },
+  "jane_street": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2017-08-16T00:00:00+00:00",
+   "newest": "2026-12-09T00:00:00+00:00",
+   "frozen": false
+  },
+  "hrt_beat": {
+   "ok": false
+  },
+  "data_intellect": {
+   "ok": false
+  },
+  "timestored": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2025-05-12T18:53:57+00:00",
+   "newest": "2026-04-18T16:37:31+00:00",
+   "frozen": true
+  },
+  "kraken_blog": {
+   "ok": false
+  },
+  "coinbase_eng": {
+   "ok": false
+  },
+  "nubank_eng": {
+   "ok": true,
+   "kept": 2,
+   "returned": 10,
+   "oldest": "2026-11-27T17:26:45+00:00",
+   "newest": "2026-12-23T12:06:21+00:00",
+   "frozen": false
+  },
+  "gh_arcticdb": {
+   "ok": true,
+   "kept": 9,
+   "returned": 100,
+   "oldest": "2025-11-11T09:12:35+00:00",
+   "newest": "2026-12-22T11:02:43+00:00",
+   "frozen": false
+  },
+  "gh_nautilus": {
+   "ok": true,
+   "kept": 2,
+   "returned": 100,
+   "oldest": "2022-04-21T12:01:03+00:00",
+   "newest": "2026-12-26T06:16:06+00:00",
+   "frozen": false
+  },
+  "hn_finance": {
+   "ok": true,
+   "kept": 1,
+   "returned": 1,
+   "oldest": "2026-12-16T19:34:37+00:00",
+   "newest": "2026-12-16T19:34:37+00:00",
+   "frozen": false
   }
  },
- "errors": []
+ "errors": [
+  {
+   "source": "questdb_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "goldsky_blog",
+   "error": "ValueError: parsed 0 entries"
+  },
+  {
+   "source": "dune_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "databento_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "hrt_beat",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "data_intellect",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "kraken_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "coinbase_eng",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  }
+ ],
+ "merged_at": "2026-12-31T14:56:09.600303+00:00",
+ "merged_sources": [
+  "airbnb_eng",
+  "claude_dev",
+  "coinbase_eng",
+  "data_intellect",
+  "databento_blog",
+  "dune_blog",
+  "gh_arcticdb",
+  "gh_nautilus",
+  "goldsky_blog",
+  "grab_eng",
+  "hn_finance",
+  "hrt_beat",
+  "jane_street",
+  "kraken_blog",
+  "nubank_eng",
+  "questdb_blog",
+  "rmoff",
+  "timestored"
+ ]
 }

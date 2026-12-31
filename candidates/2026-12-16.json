@@ -119,6 +119,24 @@
    "excerpt": ""
   },
   {
+   "id": "url:https://github.com/ClickHouse/ClickHouse/pull/140426",
+   "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+   "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+   "published": "2026-12-16T19:34:37+00:00",
+   "source_id": "hn_finance",
+   "source": "Finance data stack on Hacker News",
+   "tier": 3,
+   "topics": [
+    "C",
+    "E",
+    "G"
+   ],
+   "votes": 56,
+   "comments": 26,
+   "discussion_url": "https://news.ycombinator.com/item?id=50924795",
+   "excerpt": ""
+  },
+  {
    "id": "arxiv:2612.28863",
    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
    "url": "https://arxiv.org/abs/2612.28863",
@@ -515,6 +533,23 @@
    "excerpt": "Reverse-mode automatic differentiation is central to optimisation, inverse problems and gradient-based inference. Handwritten adjoints offer control over execution time, memory use and parallel execution but require specialist effort to construct, verify and maintain. We present agent-written tapeless adjoints for automating source-level adjoint construction and maintenance. A header-only C++20/CUDA library shares expression text between forward and reverse assignments. Nine construction rules govern reversal, control flow, intermediate storage and execution semantics. Separate writer and revi"
   },
   {
+   "id": "url:https://claude.dev/blog/rethinking-claude-code-best-practices",
+   "title": "Rethinking Claude Code best practices",
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+   "published": "2026-12-16T12:00:00+00:00",
+   "source_id": "claude_dev",
+   "source": "Anthropic developer blog",
+   "tier": 2,
+   "topics": [
+    "A",
+    "B"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks."
+  },
+  {
    "id": "url:https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "title": "Hugging Face Memo Series",
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
@@ -562,6 +597,22 @@
    "comments": null,
    "discussion_url": null,
    "excerpt": "Whether code LLMs solve programming problems through genuine understanding or by memorizing training examples remains an open question. Existing diagnostics approach this problem from two directions, input-side prompt perturbations and generation-side likelihood probes. We evaluate synonym fuzzing on the input side and CoDeC on the generation side across model families and scales. We find that the effectiveness of these probes is inconsistent. We then use invertible I/O transformations to keep the core task fixed while adding contract requirements on both the input and output sides. This lets "
+  },
+  {
+   "id": "gh:man-group/arcticdb@v7.3.0",
+   "title": "man-group/ArcticDB v7.3.0",
+   "url": "https://github.com/man-group/ArcticDB/releases/tag/v7.3.0",
+   "published": "2026-12-16T14:01:55+00:00",
+   "source_id": "gh_arcticdb",
+   "source": "ArcticDB releases",
+   "tier": 2,
+   "topics": [
+    "G"
+   ],
+   "votes": null,
+   "comments": null,
+   "discussion_url": null,
+   "excerpt": "## 🚀 Features - Add LibraryTool.batch_dedup_ratios to report per-version segment sharing (#3489) ## 🐛 Fixes - Fix heap corruption on Windows in Arrow reads ending inside a later segment (#3563) --- > The wheels are on [PyPI](https://pypi.org/project/arcticdb/). Below are for debugging:"
   },
   {
    "id": "arxiv:2612.26652",
@@ -1119,11 +1170,11 @@
   },
   "airbnb_eng": {
    "ok": true,
-   "kept": 0,
-   "returned": 10,
-   "oldest": "2026-08-12T17:01:04+00:00",
-   "newest": "2026-11-17T18:01:03+00:00",
-   "frozen": true
+   "kept": 1,
+   "returned": 89,
+   "oldest": "2023-01-11T19:09:48+00:00",
+   "newest": "2026-12-15T00:00:00+00:00",
+   "frozen": false
   },
   "doordash_eng": {
    "ok": true,
@@ -1298,7 +1349,157 @@
    "newest": "2026-12-21T08:40:23+00:00",
    "capped": false,
    "frozen": false
+  },
+  "rmoff": {
+   "ok": true,
+   "kept": 1,
+   "returned": 695,
+   "oldest": "2009-03-23T00:00:00+00:00",
+   "newest": "2026-12-21T12:40:59+00:00",
+   "frozen": false
+  },
+  "grab_eng": {
+   "ok": true,
+   "kept": 1,
+   "returned": 10,
+   "oldest": "2026-10-13T08:23:00+08:00",
+   "newest": "2026-12-23T08:00:00+08:00",
+   "frozen": false
+  },
+  "claude_dev": {
+   "ok": true,
+   "kept": 4,
+   "returned": 25,
+   "oldest": "2026-04-10T12:00:00+00:00",
+   "newest": "2026-12-21T12:00:00+00:00",
+   "frozen": false
+  },
+  "questdb_blog": {
+   "ok": false
+  },
+  "goldsky_blog": {
+   "ok": false
+  },
+  "dune_blog": {
+   "ok": false
+  },
+  "databento_blog": {
+   "ok": false
+  },
+  "jane_street": {
+   "ok": true,
+   "kept": 0,
+   "returned": 100,
+   "oldest": "2017-08-16T00:00:00+00:00",
+   "newest": "2026-12-09T00:00:00+00:00",
+   "frozen": false
+  },
+  "hrt_beat": {
+   "ok": false
+  },
+  "data_intellect": {
+   "ok": false
+  },
+  "timestored": {
+   "ok": true,
+   "kept": 0,
+   "returned": 10,
+   "oldest": "2025-05-12T18:53:57+00:00",
+   "newest": "2026-04-18T16:37:31+00:00",
+   "frozen": true
+  },
+  "kraken_blog": {
+   "ok": false
+  },
+  "coinbase_eng": {
+   "ok": false
+  },
+  "nubank_eng": {
+   "ok": true,
+   "kept": 2,
+   "returned": 10,
+   "oldest": "2026-11-27T17:26:45+00:00",
+   "newest": "2026-12-23T12:06:21+00:00",
+   "frozen": false
+  },
+  "gh_arcticdb": {
+   "ok": true,
+   "kept": 9,
+   "returned": 100,
+   "oldest": "2025-11-11T09:12:35+00:00",
+   "newest": "2026-12-22T11:02:43+00:00",
+   "frozen": false
+  },
+  "gh_nautilus": {
+   "ok": true,
+   "kept": 2,
+   "returned": 100,
+   "oldest": "2022-04-21T12:01:03+00:00",
+   "newest": "2026-12-26T06:16:06+00:00",
+   "frozen": false
+  },
+  "hn_finance": {
+   "ok": true,
+   "kept": 1,
+   "returned": 1,
+   "oldest": "2026-12-16T19:34:37+00:00",
+   "newest": "2026-12-16T19:34:37+00:00",
+   "frozen": false
   }
  },
- "errors": []
+ "errors": [
+  {
+   "source": "questdb_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "goldsky_blog",
+   "error": "ValueError: parsed 0 entries"
+  },
+  {
+   "source": "dune_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "databento_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "hrt_beat",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "data_intellect",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "source": "kraken_blog",
+   "error": "ValueError: not a feed, and the page declares none"
+  },
+  {
+   "source": "coinbase_eng",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  }
+ ],
+ "merged_at": "2026-12-31T14:56:09.600303+00:00",
+ "merged_sources": [
+  "airbnb_eng",
+  "claude_dev",
+  "coinbase_eng",
+  "data_intellect",
+  "databento_blog",
+  "dune_blog",
+  "gh_arcticdb",
+  "gh_nautilus",
+  "goldsky_blog",
+  "grab_eng",
+  "hn_finance",
+  "hrt_beat",
+  "jane_street",
+  "kraken_blog",
+  "nubank_eng",
+  "questdb_blog",
+  "rmoff",
+  "timestored"
+ ]
 }
